@@ -52,7 +52,7 @@ export default function App() {
   };
 
   return (
-    <AgentivityProvider baseUrl={baseUrl} apiKey={import.meta.env.VITE_AGENTIVITY_API_KEY} waitNotice={false}>
+    <AgentivityProvider baseUrl={baseUrl} apiKey={import.meta.env.VITE_AGENTIVITY_API_KEY} demoAppId={import.meta.env.VITE_AGENTIVITY_DEMO_APP || undefined} waitNotice={false}>
       <ArtifactsThemeProvider theme={theme}>
         <div className="stage">
           <main className="phone">
