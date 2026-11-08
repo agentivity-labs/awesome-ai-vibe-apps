@@ -77,10 +77,10 @@ Copy `.env.example` to `.env.local` and fill it in:
 ```
 VITE_AGENTIVITY_BASE_URL=<your workspace URL>
 VITE_COACH_TEAM_ID=<the id of the imported team>
-VITE_AGENTIVITY_API_KEY=<a key for a website (agp_...), only if your workspace asks to sign in>
+VITE_AGENTIVITY_DEMO_APP=<the id of a demo App, only if your workspace asks to sign in>
 ```
 
-Use a **Key for a website** (`agp_…`), which is limited to the sites you list. When you create it, list `http://localhost:5173` as a site while you develop. Never put a secret key (`agv_…`) in a web app: anything in `.env.local` ends up in the browser.
+On a workspace that asks to sign in, declare an **App** whose users are *Visitors of a demo* (Administration › Apps), opening the coach team, with `http://localhost:5173` among its sites while you develop. Each browser gets an anonymous visitor of its own, with their own conversations. Never put a secret key (`agv_…`) in a web app: anything in `.env.local` ends up in the browser.
 
 ### 5. Start
 
