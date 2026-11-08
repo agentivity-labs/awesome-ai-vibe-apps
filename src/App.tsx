@@ -7,6 +7,8 @@ import { ExerciseDetail, FoodScreen, Home, PlanScreen, Progression, ProfileScree
 import { useApp, type PlanExercise } from './plan';
 
 const baseUrl = import.meta.env.VITE_AGENTIVITY_BASE_URL;
+// On a workspace that asks to sign in: a visitor of the demo, asked of this demo's server, which keeps the API key.
+const demoVisitor = () => fetch('/agentivity/visitor', { method: 'POST' }).then((r) => r.json());
 const theme = { ...light, colors: { ...light.colors, primary: '#7A5CFA' }, fontFamily: '"Plus Jakarta Sans", system-ui, sans-serif' };
 
 export default function App() {
@@ -52,7 +54,7 @@ export default function App() {
   };
 
   return (
-    <AgentivityProvider baseUrl={baseUrl} demoAppId={import.meta.env.VITE_AGENTIVITY_DEMO_APP || undefined} waitNotice={false}>
+    <AgentivityProvider baseUrl={baseUrl} getDemoVisitor={__AGENTIVITY_DEMO__ ? demoVisitor : undefined} waitNotice={false}>
       <ArtifactsThemeProvider theme={theme}>
         <div className="stage">
           <main className="phone">

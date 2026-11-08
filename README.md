@@ -77,10 +77,10 @@ Copy `.env.example` to `.env.local` and fill it in:
 ```
 VITE_AGENTIVITY_BASE_URL=<your workspace URL>
 VITE_COACH_TEAM_ID=<the id of the imported team>
-VITE_AGENTIVITY_DEMO_APP=<the id of a demo App, only if your workspace asks to sign in>
+AGENTIVITY_API_KEY=<an API key for visitors of a demo, only if your workspace asks to sign in>
 ```
 
-On a workspace that asks to sign in, declare an **App** whose users are *Visitors of a demo* (Administration › Apps), opening the coach team, with `http://localhost:5173` among its sites while you develop. Each browser gets an anonymous visitor of its own, with their own conversations. Never put a secret key (`agv_…`) in a web app: anything in `.env.local` ends up in the browser.
+On a workspace that asks to sign in, make an **API key** (Administration › API keys) with the permissions *Run* and *Users*, for *Visitors of a demo*, opening the coach team, and put it in `AGENTIVITY_API_KEY`. It stays on the demo's server (`agentivity-key-server.ts`, inside `npm run dev` and `npm run preview`), which asks a new anonymous visitor for each browser: each has their own conversations. Never give a key a `VITE_` name: anything named so ends up in the browser.
 
 ### 5. Start
 
