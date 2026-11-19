@@ -41,7 +41,7 @@ export function ExerciseFigure({ id }: { id: string }) {
   );
 }
 
-const TINTS = ['#E7E0FF', '#CFF3E3', '#FFE1D2', '#D7ECFF', '#FFF0BF'];
+const TINTS = ['#2A2350', '#173A2E', '#3D261C', '#173250', '#3A3318'];
 export const tintOf = (id: string) => TINTS[Object.keys(EXERCISES).indexOf(id) % 5];
 
 /** A still of the exercise, for long lists. */

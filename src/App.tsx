@@ -1,7 +1,7 @@
 import '@agentivity-labs/sdk-react/styles.css';
 import './app.css';
 import { useMemo, useState } from 'react';
-import { AgentivityProvider, ArtifactsThemeProvider, light } from '@agentivity-labs/sdk-react';
+import { AgentivityProvider, ArtifactsThemeProvider, dark } from '@agentivity-labs/sdk-react';
 import { CoachChat, type ChatContext } from './screens/CoachChat';
 import { ExerciseDetail, FoodScreen, Home, PlanScreen, Progression, ProfileScreen, SessionRunner, Today, Welcome, type Nav, type Screen } from './screens/Screens';
 import { useApp, type PlanExercise } from './plan';
@@ -9,7 +9,8 @@ import { useApp, type PlanExercise } from './plan';
 const baseUrl = import.meta.env.VITE_AGENTIVITY_BASE_URL;
 // On a workspace that asks to sign in: a visitor of the demo, asked of this demo's server, which keeps the API key.
 const demoVisitor = () => fetch('/agentivity/visitor', { method: 'POST' }).then((r) => r.json());
-const theme = { ...light, colors: { ...light.colors, primary: '#7A5CFA' }, fontFamily: '"Plus Jakarta Sans", system-ui, sans-serif' };
+// The SDK's dark theme, in the violet of the app (a little brighter than on white, so it carries on black).
+const theme = { ...dark, colors: { ...dark.colors, primary: '#8B70FF' }, fontFamily: '"Plus Jakarta Sans", system-ui, sans-serif' };
 
 export default function App() {
   const app = useApp();

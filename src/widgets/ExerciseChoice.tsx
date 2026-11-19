@@ -28,7 +28,7 @@ export function ExerciseChoice(props: Record<string, unknown>) {
               <ExerciseFigure id={o.id} />
             </div>
             <b>{EXERCISES[o.id].n}</b>
-            <span className="q" style={{ color: '#D9592E' }}>{musclesOf(o.id)}</span>
+            <span className="q" style={{ color: '#FF8A5C' }}>{musclesOf(o.id)}</span>
             {o.why && <span className="q">{o.why}</span>}
             {options.length > 1 && (
             <button

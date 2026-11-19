@@ -296,7 +296,7 @@ function Conversation({ context, onBack, canGoBack, sent, draft, onNew }: ChatPr
         </div>
       )}
       {streamUrl && <ConnectionStatusBanner state={connectionState} />}
-      {error && online && <p className="mu" style={{ color: '#c8452b', padding: '0 16px 10px' }}>{error}</p>}
+      {error && online && <p className="mu" style={{ color: '#FF7A5C', padding: '0 16px 10px' }}>{error}</p>}
     </div>
   );
 }

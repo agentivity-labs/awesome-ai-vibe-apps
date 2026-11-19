@@ -36,7 +36,7 @@ export function PlanWeek(props: Record<string, unknown>) {
               </div>
               <b>{EXERCISES[e.id].n}</b>
               <span className="q">{[e.sets && e.reps ? `${e.sets} × ${e.reps}` : undefined, e.load].filter(Boolean).join(' · ')}</span>
-              <span className="q" style={{ color: '#D9592E' }}>{musclesOf(e.id)}</span>
+              <span className="q" style={{ color: '#FF8A5C' }}>{musclesOf(e.id)}</span>
             </div>
           ))}
         </Carousel>

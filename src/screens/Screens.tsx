@@ -35,8 +35,8 @@ const Spark = () => (
 );
 const Plate = ({ a = '#7ED6A5', b = '#FFC46B', c = '#FF8E72' }) => (
   <svg viewBox="0 0 64 64" aria-hidden="true">
-    <circle cx="32" cy="32" r="30" fill="#F1F0F8" />
-    <circle cx="32" cy="32" r="24" fill="#fff" />
+    <circle cx="32" cy="32" r="30" fill="#24232F" />
+    <circle cx="32" cy="32" r="24" fill="#1A1924" />
     <path d="M32 32L32 9A23 23 0 0 1 54 38Z" fill={a} />
     <path d="M32 32L54 38A23 23 0 0 1 14 46Z" fill={b} />
     <path d="M32 32L14 46A23 23 0 0 1 32 9Z" fill={c} />
@@ -146,7 +146,7 @@ function MomentHero({ nav }: { nav: Nav }) {
 
 export function Welcome({ onBegin }: { onBegin: () => void }) {
   return (
-    <div className="s" style={{ background: 'linear-gradient(170deg,#EFEAFF 0%,#FFE9DF 100%)' }}>
+    <div className="s" style={{ background: 'linear-gradient(170deg,#1D1740 0%,#2A1812 100%)' }}>
       <div style={{ padding: '14px 26px 0' }}>
         <div className="lb">Momentum</div>
         <h1 className="h h1" style={{ marginTop: 12 }}>Four coaches.<br /><span className="ac">One plan.</span></h1>
@@ -322,7 +322,7 @@ export function PlanScreen({ nav, start }: { nav: Nav; start?: string }) {
         )}
         {seg === 'plans' && (
           <>
-            <div className="c" style={{ borderColor: 'rgba(122,92,250,.5)' }}>
+            <div className="c" style={{ borderColor: 'rgba(139,112,255,.55)' }}>
               <div className="lb ac">Active</div>
               <h2 className="h h3" style={{ marginTop: 4 }}>{app.plan?.title}</h2>
               {(app.plan?.goal ?? app.profile?.goal) && <p className="mu" style={{ margin: '4px 0 8px' }}>{app.plan?.goal ?? app.profile?.goal}</p>}
@@ -568,9 +568,9 @@ export function Progression({ nav }: { nav: Nav }) {
             <div className="lb">Road to your goal</div>
             <p style={{ margin: '5px 0 8px', fontSize: 14 }}>{goal}</p>
             <svg viewBox="0 0 280 110" style={{ width: '100%', display: 'block' }} role="img" aria-label="The planned road to your goal">
-              <path d="M6 92C90 86 190 54 272 16" stroke="#C9C7DA" strokeWidth="2.500" strokeDasharray="3 7" fill="none" />
-              <circle cx="6" cy="92" r="5.500" fill="#7A5CFA" />
-              <circle cx="272" cy="16" r="5.500" fill="#17161F" />
+              <path d="M6 92C90 86 190 54 272 16" stroke="#4A4960" strokeWidth="2.500" strokeDasharray="3 7" fill="none" />
+              <circle cx="6" cy="92" r="5.500" fill="#8B70FF" />
+              <circle cx="272" cy="16" r="5.500" fill="#F3F2F8" />
             </svg>
           </div>
         )}
@@ -580,8 +580,8 @@ export function Progression({ nav }: { nav: Nav }) {
             <>
               <p style={{ margin: '5px 0 8px', fontSize: 14 }}>{EXERCISES[trend.id].n}: {kg[0]} kg to {kg[kg.length - 1]} kg</p>
               <svg viewBox="0 0 280 110" style={{ width: '100%', display: 'block' }} role="img" aria-label={`Load on ${EXERCISES[trend.id].n}, session by session`}>
-                <polyline points={line.map((p) => p.join(',')).join(' ')} stroke="#7A5CFA" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" fill="none" />
-                {line.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r="4.500" fill="#7A5CFA" />)}
+                <polyline points={line.map((p) => p.join(',')).join(' ')} stroke="#8B70FF" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" fill="none" />
+                {line.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r="4.500" fill="#8B70FF" />)}
               </svg>
             </>
           ) : (

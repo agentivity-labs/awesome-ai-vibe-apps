@@ -17,9 +17,9 @@ export function LoadChart(props: Record<string, unknown>) {
       <div className="h h3" style={{ marginBottom: 2 }}>{typeof props['title'] === 'string' ? props['title'] : 'Your load'}</div>
       <p className="mu" style={{ margin: '0 0 8px' }}>{values[0]} kg to {values[values.length - 1]} kg</p>
       <svg viewBox="0 0 280 110" style={{ width: '100%', display: 'block' }} role="img" aria-label={`Load from ${values[0]} to ${values[values.length - 1]} kg`}>
-        <polygon points={`14,104 ${path} 266,104`} fill="#7A5CFA" opacity="0.12" />
-        <polyline points={path} stroke="#7A5CFA" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" fill="none" />
-        {points.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r="4.500" fill="#7A5CFA" />)}
+        <polygon points={`14,104 ${path} 266,104`} fill="#8B70FF" opacity="0.12" />
+        <polyline points={path} stroke="#8B70FF" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round" fill="none" />
+        {points.map((p, i) => <circle key={i} cx={p[0]} cy={p[1]} r="4.500" fill="#8B70FF" />)}
       </svg>
       <div style={{ display: 'flex', justifyContent: 'space-between' }}>
         <span className="mu" style={{ fontSize: 11.5 }}>{labels[0]}</span>
