@@ -146,7 +146,7 @@ function MomentHero({ nav }: { nav: Nav }) {
 
 export function Welcome({ onBegin }: { onBegin: () => void }) {
   return (
-    <div className="s" style={{ background: 'linear-gradient(170deg,#1D1740 0%,#2A1812 100%)' }}>
+    <div className="s" style={{ background: 'linear-gradient(170deg,#1D1740 0%,#101A33 100%)' }}>
       <div style={{ padding: '14px 26px 0' }}>
         <div className="lb">Momentum</div>
         <h1 className="h h1" style={{ marginTop: 12 }}>Four coaches.<br /><span className="ac">One plan.</span></h1>

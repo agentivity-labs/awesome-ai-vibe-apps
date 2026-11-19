@@ -1,8 +1,8 @@
 /* Momentum is dark: a near-black ground, raised cards, the violet of the brand a little brighter so it carries on black.
    The 3D figure is light: it stands on deep tints, one hue per exercise. */
-:root{--bg:#0E0D14;--c1:#1A1924;--c2:#24232F;--ln:#2C2B39;--tx:#F3F2F8;--mu:#9C9BAE;--ac:#8B70FF;--ac2:#A28CFF;--ok:#2BC48A;--okt:#7FE6B9;--mint:#16382C;--peach:#3B241B;--lilac:#28224A;--sky:#16304A;--sun:#3A3216;--shadow:rgba(0,0,0,.45);color-scheme:dark}
+:root{--bg:#0E0D14;--c1:#1A1924;--c2:#24232F;--ln:#2C2B39;--tx:#F3F2F8;--mu:#9C9BAE;--ac:#8B70FF;--ac2:#A28CFF;--ok:#2BC48A;--okt:#7FE6B9;--mint:#16382C;--peach:#33204D;--lilac:#28224A;--sky:#16304A;--sun:#2B2A55;--shadow:rgba(0,0,0,.45);color-scheme:dark}
 *{box-sizing:border-box}html,body{margin:0}
-body{background:linear-gradient(170deg,#15122A,#1C1311);color:var(--tx);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:linear-gradient(170deg,#15122A,#0F1222);color:var(--tx);font-family:"Plus Jakarta Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 button,input,textarea{font-family:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
 button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 .phone{width:100%;max-width:386px;height:min(816px,calc(100dvh - 76px));min-height:600px;border-radius:54px;border:10px solid #22212C;background:var(--bg);overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:0 30px 70px rgba(0,0,0,.55)}
@@ -114,7 +114,8 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-off
 .chat .xr{margin:10px -14px 0}
 @media (max-width:520px){.stage{padding:0;gap:0;justify-content:flex-start}.phone{max-width:none;height:100dvh;min-height:0;border:0;border-radius:0}.note{display:none}}
 /* The chat uses the whole width of the phone */
-.chat .ag-chat-discussion__messages{padding-left:12px;padding-right:12px}
+.chat .ag-chat-discussion__messages{padding-left:12px;padding-right:12px;scrollbar-width:none}
+.chat .ag-chat-discussion__messages::-webkit-scrollbar{display:none}
 .chat .ag-chat-bubble--assistant,.chat .ag-chat-bubble-row--assistant{max-width:100%;width:100%}
 .chat .ag-chat-widget-block{width:100%}
 .chat .ag-chat-bubble--user{max-width:88%}
@@ -159,7 +160,7 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ac);outline-off
 /* Tiles: a soft gradient inside one hue, an icon on white */
 .tile:nth-child(1){background:linear-gradient(150deg,#1A4234,#12291F)}
 .tile:nth-child(2){background:linear-gradient(150deg,#2E2756,#1E1939)}
-.tile:nth-child(3){background:linear-gradient(150deg,#43291D,#2B1A13)}
+.tile:nth-child(3){background:linear-gradient(150deg,#3F2459,#28173A)}
 .tile:nth-child(4){background:linear-gradient(150deg,#1A3858,#112339)}
 .ring::after{background:#163A2D}
 .ti{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.09);display:grid;place-items:center;color:var(--tx)}

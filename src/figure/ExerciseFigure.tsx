@@ -41,7 +41,8 @@ export function ExerciseFigure({ id }: { id: string }) {
   );
 }
 
-const TINTS = ['#2A2350', '#173A2E', '#3D261C', '#173250', '#3A3318'];
+// Deep, cool tints that sit with the black and the violet of the app; no warm brown or olive under the light figure.
+const TINTS = ['#2C2560', '#103B3C', '#15335A', '#3A2154', '#1E2B55'];
 export const tintOf = (id: string) => TINTS[Object.keys(EXERCISES).indexOf(id) % 5];
 
 /** A still of the exercise, for long lists. */
