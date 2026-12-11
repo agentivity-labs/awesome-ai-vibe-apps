@@ -1,5 +1,5 @@
 {
-  "name": "agentivity_sdk_showcase_coach",
+  "name": "momentum",
   "private": true,
   "license": "MIT",
   "version": "0.0.0",
@@ -11,7 +11,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@agentivity-labs/sdk-react": "file:../agentivity_sdk_react",
+    "@agentivity-labs/sdk-react": "^0.1.187",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "three": "0.160.0"
