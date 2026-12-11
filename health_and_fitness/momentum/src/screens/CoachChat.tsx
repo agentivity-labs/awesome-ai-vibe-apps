@@ -18,6 +18,7 @@ import {
   type TeamStructure,
 } from '@agentivity-labs/sdk-react';
 import { COACH_TEAM_ID } from '../config';
+import { coachPortrait } from '../coaches';
 import { rateLastSession, teamContext, useApp } from '../plan';
 import { Back } from './Screens';
 import { ChangeCard } from '../widgets/ChangeCard';
@@ -131,7 +132,7 @@ function Conversation({ context, onBack, canGoBack, sent, draft, onNew }: ChatPr
   const transcribe = (audio: Blob, mimeType: string) => client.voice.transcribe(audio, mimeType);
 
   const members = useMemo(() => (team ? teamMembersFromStructure(team) : []), [team]);
-  const resolveAvatar = useMemo(() => teamAvatarResolver(members), [members]);
+  const resolveAvatar = useMemo(() => teamAvatarResolver(members, coachPortrait), [members]);
   const controller = useMemo(() => new PersonChat({ contextId: COACH_TEAM_ID }), []);
   const { events, connectionState } = useRunStream(streamUrl);
   const { members: statuses, running } = useExecutionStatuses(executionId, { controller });
@@ -202,7 +203,7 @@ function Conversation({ context, onBack, canGoBack, sent, draft, onNew }: ChatPr
           {canGoBack && <button type="button" className="bk" onClick={onBack} aria-label="Back"><Back /></button>}
           <div>
             <div style={{ fontWeight: 700, fontSize: 15.5 }}>Your team</div>
-            <TeamRoster controller={controller} members={members} statuses={statuses} />
+            <TeamRoster controller={controller} members={members} statuses={statuses} resolveMemberAvatar={coachPortrait} />
           </div>
         </div>
         {context.about && <span className="ctx">{context.about}</span>}
