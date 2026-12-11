@@ -1,0 +1,30 @@
+{
+  "schema": "agentivity.app",
+  "schemaVersion": 1,
+  "id": "momentum",
+  "version": "1.0.0",
+  "name": "Momentum",
+  "tagline": "A team of AI coaches builds your training plan with you, in the chat.",
+  "description": "Momentum is an app whose screens are built around a conversation with a team of AI coaches. You tell them about your body, your time and your gear. They answer with widgets right in the chat, such as animated 3D exercises, a week of sessions, a meal plan and choice cards, and they build a first plan for you. When something changes (the machine is taken, your shoulder hurts), you say it, and the team adapts the plan. Every change comes as a card you approve before it applies. Momentum is a demo, not a coaching or medical service.",
+  "tags": ["fitness", "health", "coaching", "chat"],
+  "language": "en",
+  "author": { "name": "Agentivity Labs", "url": "https://www.agentivity.io" },
+  "links": {
+    "code": "https://github.com/agentivity-labs/awesome-ai-vibe-apps/tree/main/health_and_fitness/momentum",
+    "page": "https://www.agentivity.io/apps/momentum/"
+  },
+  "codeLicense": "MIT",
+  "sdk": "react",
+  "template": "momentum-coaches",
+  "media": {
+    "cover": { "file": "docs/app/cover.png", "alt": "Momentum: today's session, an exercise drawn in 3D and a change card to approve in the chat" },
+    "screenshots": [
+      { "file": "docs/screenshots/home.png", "alt": "Home screen with today's session" },
+      { "file": "docs/screenshots/exercise-3d.png", "alt": "An exercise drawn in 3D with the muscles at work" },
+      { "file": "docs/screenshots/change-card.png", "alt": "A change card to approve in the chat" },
+      { "file": "docs/screenshots/plan-changed.png", "alt": "The plan after a change, with changed and new exercises marked" },
+      { "file": "docs/screenshots/food-week.png", "alt": "A week of meals" },
+      { "file": "docs/screenshots/unsafe-request.png", "alt": "The Head Coach declines an unsafe request and offers choices" }
+    ]
+  }
+}
