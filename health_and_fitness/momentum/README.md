@@ -2,6 +2,10 @@
 
 **A team of AI coaches builds your training plan with you, in the chat.**
 
+<a href="https://www.agentivity.io/apps/momentum/"><img src="docs/app/promo/promo-16x9.gif" width="820" alt="Momentum: five AI coaches, one plan that follows your week"></a>
+
+**[See the app](https://www.agentivity.io/apps/momentum/)** · **[Run it](#run-it)** · **[Template on Synergi](https://synergi.agentivity.io/templates/momentum-coaches)** · **[⭐ Star the repository](https://github.com/agentivity-labs/awesome-ai-vibe-apps)**
+
 Momentum is a showcase of a VibeApp: an application whose screens are built around a conversation with a team of AI agents. You tell the coaches about your body, your time and your gear. They answer with widgets right in the chat, such as animated 3D exercises, a week of sessions, a meal plan and choice cards, and they build a first plan for you. When something changes ("the machine is taken", "my shoulder hurts"), you say it, and the team adapts the plan.
 
 Built with the [Agentivity React SDK](https://github.com/agentivity-labs/agentivity_sdk_react). The coaches run in an [Agentivity](https://github.com/agentivity-labs/agentivity) workspace.
@@ -33,13 +37,13 @@ Built with the [Agentivity React SDK](https://github.com/agentivity-labs/agentiv
 
 The coaches come from the **Momentum Coaches** Template:
 
-| Coach | Role |
-| --- | --- |
-| Head Coach | The only one who talks to you. Asks what it needs in a few short questions and hands the work to the others. |
-| Training Coach | Picks the exercises, only from the catalogue, for your goal, level, place and equipment. |
-| Load Coach | Sets the sets, reps, weight and rest for each exercise. |
-| Nutrition Coach | Builds simple food rules and example meals around your goal, habits and allergies. |
-| Safety Coach | Checks the whole plan against injuries, pain, age and allergies before it reaches you. |
+| | Coach | Role |
+| --- | --- | --- |
+| <img src="public/coaches/head.webp" width="56" alt="Head Coach"> | **Head Coach** | The only one who talks to you. Asks what it needs in a few short questions and hands the work to the others. |
+| <img src="public/coaches/training.webp" width="56" alt="Training Coach"> | **Training Coach** | Picks the exercises, only from the catalogue, for your goal, level, place and equipment. |
+| <img src="public/coaches/load.webp" width="56" alt="Load Coach"> | **Load Coach** | Sets the sets, reps, weight and rest for each exercise. |
+| <img src="public/coaches/nutrition.webp" width="56" alt="Nutrition Coach"> | **Nutrition Coach** | Builds simple food rules and example meals around your goal, habits and allergies. |
+| <img src="public/coaches/safety.webp" width="56" alt="Safety Coach"> | **Safety Coach** | Checks the whole plan against injuries, pain, age and allergies before it reaches you. |
 
 ## Run it
 
@@ -96,4 +100,4 @@ agentivity/
 
 ## Licence
 
-[MIT](LICENSE)
+[MIT](../../LICENSE)

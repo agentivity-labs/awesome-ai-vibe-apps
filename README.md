@@ -12,9 +12,17 @@ optimise them without touching the app's code.
 
 <br>
 
-<a href="health_and_fitness/momentum/"><img src="health_and_fitness/momentum/docs/screenshots/exercise-3d.png" width="260" alt="Momentum: an exercise drawn in 3D, chosen by a team of AI coaches"></a>
+<a href="https://www.agentivity.io/apps/momentum/"><img src="health_and_fitness/momentum/docs/app/promo/promo-16x9.gif" width="820" alt="Momentum: five AI coaches, one plan that follows your week"></a>
 
-<sub><b>Momentum</b>: a team of AI coaches builds your training plan with you, in the chat.</sub>
+<sub><b>Momentum</b>, the first app: five AI coaches, one plan that follows your week. <a href="https://www.agentivity.io/apps/momentum/">See the app</a> · <a href="health_and_fitness/momentum/">Get the code</a></sub>
+
+<br><br>
+
+<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-7c5cff" alt="MIT licence"></a>
+<a href="https://www.npmjs.com/package/@agentivity-labs/sdk-react"><img src="https://img.shields.io/npm/v/@agentivity-labs/sdk-react?label=React%20SDK&color=7c5cff" alt="React SDK on npm"></a>
+<a href="https://github.com/agentivity-labs/awesome-ai-vibe-apps/stargazers"><img src="https://img.shields.io/github/stars/agentivity-labs/awesome-ai-vibe-apps?style=social" alt="Stars"></a>
+
+**⭐ Star the repository to get each new app as it lands.**
 
 </div>
 
@@ -60,11 +68,29 @@ npm run dev
 
 ### 🏋️ Health and fitness
 
-| App | What it does | Agents |
-| --- | --- | --- |
-| [**Momentum**](health_and_fitness/momentum/) | A team of AI coaches builds your training plan in the chat, draws each exercise in 3D, and adapts the plan when your week changes. | 5 coaches, a catalogue of 32 exercises |
+<table>
+  <tr>
+    <td width="46%"><a href="https://www.agentivity.io/apps/momentum/"><img src="health_and_fitness/momentum/docs/app/promo/promo-1x1.gif" alt="Momentum in motion"></a></td>
+    <td>
+      <h3><a href="health_and_fitness/momentum/">Momentum</a></h3>
+      Five AI coaches build your training and food plan with you, in the chat. Every move is drawn in 3D, the plan follows
+      your week, and you approve each change before it applies.
+      <br><br>
+      <img src="health_and_fitness/momentum/public/coaches/head.webp" width="44" alt="Head Coach">
+      <img src="health_and_fitness/momentum/public/coaches/training.webp" width="44" alt="Training Coach">
+      <img src="health_and_fitness/momentum/public/coaches/load.webp" width="44" alt="Load Coach">
+      <img src="health_and_fitness/momentum/public/coaches/nutrition.webp" width="44" alt="Nutrition Coach">
+      <img src="health_and_fitness/momentum/public/coaches/safety.webp" width="44" alt="Safety Coach">
+      <br><sub>5 coaches · 32 exercises in 3D · React SDK · MIT</sub>
+      <br><br>
+      <a href="https://www.agentivity.io/apps/momentum/"><b>See the app</b></a> ·
+      <a href="health_and_fitness/momentum/"><b>Code</b></a> ·
+      <a href="https://synergi.agentivity.io/templates/momentum-coaches"><b>Template</b></a>
+    </td>
+  </tr>
+</table>
 
-More apps are on the way, in these folders:
+More apps are on the way. **Which one should we build next?** [Tell us in an issue](https://github.com/agentivity-labs/awesome-ai-vibe-apps/issues/new?title=App%20idea:%20). They go in these folders:
 
 | Folder | For apps about |
 | --- | --- |
