@@ -64,6 +64,19 @@ npm install
 npm run dev
 ```
 
+**About the team ID**
+
+An app starts its team of agents by the team's **ID**. Importing a Template creates a new team in your workspace, with an
+ID of its own, so every workspace has a different one and no app can ship with it: you copy it once, after the import.
+
+- **Where:** open the team in the Studio. The ID is at the top of its **Info** panel, with a copy button. Or, in
+  **Studio > Agents & Workflows**, open the menu of its line and choose **Copy ID**.
+- **What it does:** it tells the app which team to start. It stays the same if you rename the team or move it to
+  another folder.
+- **Where it goes:** in the app's `.env.local`, under the name its README gives (for Momentum, `VITE_COACH_TEAM_ID`).
+
+The guide: [The ID of what the app starts](https://www.agentivity.io/docs/vibeapps/connect-a-vibeapp-to-a-hosted-workspace/#the-id-of-what-the-app-starts).
+
 ## 📂 All apps
 
 ### 🏋️ Health and fitness

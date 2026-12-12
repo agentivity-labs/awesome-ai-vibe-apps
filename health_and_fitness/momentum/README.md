@@ -56,7 +56,8 @@ In your workspace, open **Templates > Import from file** and choose
 [`agentivity/momentum-coaches.template.json`](agentivity/momentum-coaches.template.json). It brings the five coaches and
 the catalogue of 32 exercises. The same Template is also on [Synergi](https://synergi.agentivity.io/templates/momentum-coaches).
 
-Then open the team in the Studio and copy the ID at the top of its **Info** panel.
+Then open the team in the Studio and copy the ID at the top of its **Info** panel. Each workspace gives the imported
+team its own ID, so you copy it once, here. What it is and where to find it: [The ID of what the app starts](https://www.agentivity.io/docs/vibeapps/connect-a-vibeapp-to-a-hosted-workspace/#the-id-of-what-the-app-starts).
 
 ### 2. Configure
 
