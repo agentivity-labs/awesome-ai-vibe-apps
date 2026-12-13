@@ -2,7 +2,7 @@
 
 **A shopping app where a team of 9 AI agents compares the stores for you.**
 
-[![Shopping Lab: say what you want, the team asks what is missing, then compares the stores](docs/cover.jpg)](https://www.agentivity.io/apps/shopping-lab/)
+[![Shopping Lab: buy the right one, with a team of 9 AI agents](docs/cover.jpg)](https://www.agentivity.io/apps/shopping-lab/)
 
 **[See the app](https://www.agentivity.io/apps/shopping-lab/)** · **[Run it](#run-it)** · **[⭐ Star the repository](https://github.com/agentivity-labs/awesome-ai-vibe-apps)**
 
