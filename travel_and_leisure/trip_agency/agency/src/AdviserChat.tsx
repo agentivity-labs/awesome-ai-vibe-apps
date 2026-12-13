@@ -4,6 +4,7 @@ import {
   useStreamResync, type AgentivityClient, type ChatHilGate, type ChatMessage,
 } from '@agentivity-labs/sdk-react';
 import { TEAM_ID, firstLine, fullName, text, valuesFor, type Row } from './agentivity';
+import { AGENTS, avatar } from './data';
 import type { Adviser } from './SignIn';
 
 // The standard components the agents show (choice cards, forms, tables…): the trip team uses no widget of its own.
@@ -47,6 +48,14 @@ async function readBack(client: AgentivityClient, controller: ChatController, ex
  * The adviser's own conversation with the team about a client's trip: the cards the agents show (choices, forms) are answered
  * here. With no conversation yet, the adviser's first message starts one, its first line naming the client (and the trip).
  */
+/** Each agent's portrait in the chat, found by its name as the workspace gives it (case, '&' and spacing aside). */
+const plain = (s: string) => s.toLowerCase().replace(/&/g, 'and').replace(/[^a-z]/g, '');
+const PORTRAITS = new Map(AGENTS.map((a) => [plain(a.name), avatar(a.key)]));
+const portraitOf = (m: { displayName?: string }) => {
+  const url = m.displayName ? PORTRAITS.get(plain(m.displayName)) : undefined;
+  return url ? { imageUrl: url } : undefined;
+};
+
 export function AdviserChat({ executionId: given, client: who, trip, me, started, hint }: {
   executionId?: string; client?: Row; trip?: Row; me: Adviser; started?: (executionId: string) => void; hint?: string;
 }) {
@@ -116,6 +125,7 @@ export function AdviserChat({ executionId: given, client: who, trip, me, started
         widgetRegistry={widgets}
         showSpeakerLabels
         showActiveMemberIndicator
+        resolveMemberAvatar={portraitOf}
         inputHint="Message the team…"
         hilInputHint="Answer for your client…"
         enableVoice={false}
