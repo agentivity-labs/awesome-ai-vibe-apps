@@ -103,6 +103,31 @@ The guide: [The ID of what the app starts](https://www.agentivity.io/docs/vibeap
   </tr>
 </table>
 
+### ✈️ Travel and leisure
+
+<table>
+  <tr>
+    <td width="46%"><a href="https://www.agentivity.io/apps/trip-agency/"><img src="travel_and_leisure/trip_agency/docs/agency-ask.jpg" alt="Trip Agency: the adviser asks the team for a client's trip"></a></td>
+    <td>
+      <h3><a href="travel_and_leisure/trip_agency/">Trip Agency</a></h3>
+      The desktop app of a travel agency's advisers. They say a client's trip in a few words; a team of 13 AI agents
+      proposes flights, hotels and tables as cards to pick, files the trip, and helps the clients on the road.
+      <br><br>
+      <img src="travel_and_leisure/trip_agency/agency/public/img/avatars/trip-manager.webp" width="44" alt="Trip Manager">
+      <img src="travel_and_leisure/trip_agency/agency/public/img/avatars/flights.webp" width="44" alt="Flight Specialist">
+      <img src="travel_and_leisure/trip_agency/agency/public/img/avatars/hotels.webp" width="44" alt="Hotel Specialist">
+      <img src="travel_and_leisure/trip_agency/agency/public/img/avatars/dining.webp" width="44" alt="Restaurants &amp; Dining">
+      <img src="travel_and_leisure/trip_agency/agency/public/img/avatars/activities.webp" width="44" alt="Activity Planner">
+      <img src="travel_and_leisure/trip_agency/agency/public/img/avatars/on-trip.webp" width="44" alt="On-Trip Assistant">
+      <br><sub>13 agents · 6 tables · React SDK · MIT</sub>
+      <br><br>
+      <a href="https://www.agentivity.io/apps/trip-agency/"><b>See the app</b></a> ·
+      <a href="travel_and_leisure/trip_agency/"><b>Code</b></a> ·
+      <a href="https://synergi.agentivity.io/templates/trip-agency"><b>Template</b></a>
+    </td>
+  </tr>
+</table>
+
 More apps are on the way. **Which one should we build next?** [Tell us in an issue](https://github.com/agentivity-labs/awesome-ai-vibe-apps/issues/new?title=App%20idea:%20). They go in these folders:
 
 | Folder | For apps about |
