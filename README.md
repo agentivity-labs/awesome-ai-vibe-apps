@@ -128,6 +128,30 @@ The guide: [The ID of what the app starts](https://www.agentivity.io/docs/vibeap
   </tr>
 </table>
 
+### 🛒 Shopping and money
+
+<table>
+  <tr>
+    <td width="46%"><a href="https://www.agentivity.io/apps/shopping-lab/"><img src="shopping_and_money/shopping_lab/docs/cover.jpg" alt="Shopping Lab: a team of AI agents compares the stores for you"></a></td>
+    <td>
+      <h3><a href="shopping_and_money/shopping_lab/">Shopping Lab</a></h3>
+      A phone app for shoppers. Say what you want; the Needs Analyst asks only what is missing, then a team of 9 AI agents
+      reads the stores, compares the same products, scores them with your priorities and writes a visual report.
+      <br><br>
+      <img src="shopping_and_money/shopping_lab/shopper/public/img/avatars/needs-analyst.webp" width="44" alt="Needs Analyst">
+      <img src="shopping_and_money/shopping_lab/shopper/public/img/avatars/product-matcher.webp" width="44" alt="Product Matcher">
+      <img src="shopping_and_money/shopping_lab/shopper/public/img/avatars/reviews-analyst.webp" width="44" alt="Customer Reviews Analyst">
+      <img src="shopping_and_money/shopping_lab/shopper/public/img/avatars/scoring-analyst.webp" width="44" alt="Scoring Analyst">
+      <img src="shopping_and_money/shopping_lab/shopper/public/img/avatars/report-writer.webp" width="44" alt="Report Writer">
+      <br><sub>9 agents · handoff team · no accounts · React SDK · MIT</sub>
+      <br><br>
+      <a href="https://www.agentivity.io/apps/shopping-lab/"><b>See the app</b></a> ·
+      <a href="shopping_and_money/shopping_lab/"><b>Code</b></a> ·
+      <a href="https://synergi.agentivity.io/templates/shopping-lab"><b>Template</b></a>
+    </td>
+  </tr>
+</table>
+
 More apps are on the way. **Which one should we build next?** [Tell us in an issue](https://github.com/agentivity-labs/awesome-ai-vibe-apps/issues/new?title=App%20idea:%20). They go in these folders:
 
 | Folder | For apps about |
