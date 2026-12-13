@@ -18,6 +18,10 @@ const IDEAS: { label: string; Icon: typeof Map; say: (first: string) => string }
 const isOpen = (s = '') => ['active', 'running', 'waitingforinput', 'paused'].includes(s.toLowerCase());
 
 /** The first screen: the adviser asks the team for anything, for a client, in their own words. */
+/** The box grows with what the adviser types, up to five lines, so no line is hidden. */
+const fit = (el: HTMLTextAreaElement | null) => { if (!el) return; el.style.height = 'auto'; el.style.height = `${Math.min(el.scrollHeight, 132)}px`; };
+const grow = (e: FormEvent<HTMLTextAreaElement>) => fit(e.currentTarget);
+
 export default function Ask({ me, clients, chosen, started, openTeam }: {
   me: Adviser; clients: Row[]; chosen?: Row; started: (c: Row, executionId: string) => void; openTeam: () => void;
 }) {
@@ -34,6 +38,7 @@ export default function Ask({ me, clients, chosen, started, openTeam }: {
   const open = (convs ?? []).filter((x) => isOpen(x.state));
   const waiting = open.filter((x) => /waiting|paused/i.test(x.state)).length;
   useEffect(() => setNudge(false), [clientId]);
+  useEffect(() => fit(box.current), [said]);
 
   function idea(say: (f: string) => string) {
     setSaid(say(first));
@@ -75,7 +80,7 @@ export default function Ask({ me, clients, chosen, started, openTeam }: {
             </select>
             <ChevronDown size={14} />
           </label>
-          <textarea ref={box} value={said} onChange={(e) => setSaid(e.target.value)} rows={1}
+          <textarea ref={box} value={said} onChange={(e) => setSaid(e.target.value)} rows={1} onInput={grow}
             onKeyDown={(e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); void send(); } }}
             placeholder={`A romantic 4-day trip to Seville for ${first === 'my client' ? 'my client' : first} and their partner, mid-April…`} />
           <button className="asksend" disabled={busy || !said.trim()} aria-label="Hand it to the team"><ArrowUp size={17} /></button>

@@ -15,7 +15,7 @@ export interface Agent {
 
 /** The 13 agents of the Template "Trip Manager Team". */
 export const AGENTS: Agent[] = [
-  { key: 'trip-manager', name: 'Trip Manager', job: 'Leads each trip, talks with the client and hands work to the specialists', icon: 'Compass', now: 'Working on 5 trips' },
+  { key: 'trip-manager', name: 'Trip Manager', job: 'Leads each trip, talks with the adviser and hands work to the specialists', icon: 'Compass', now: 'Working on 5 trips' },
   { key: 'flights', name: 'Flight Specialist', job: 'Finds and proposes flights', icon: 'Plane', now: 'Lisbon, after 9 am' },
   { key: 'hotels', name: 'Hotel Specialist', job: 'Finds stays that fit the client', icon: 'BedDouble', now: 'Porto weekend' },
   { key: 'cars', name: 'Car Rental Specialist', job: 'Proposes rental cars', icon: 'Car', now: 'Waiting for an adviser' },
@@ -31,7 +31,7 @@ export const AGENTS: Agent[] = [
 ];
 
 export interface Client {
-  /** firstname + 6 random digits, made once: the id the client app gives the platform. */
+  /** firstname + 6 random digits, made once: the id that names the client in the tables and in each conversation. */
   id: string;
   name: string;
   initials: string;

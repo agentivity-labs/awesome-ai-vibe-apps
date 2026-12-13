@@ -471,8 +471,8 @@ h3.section { margin: 6px 0 10px; font-size: 11px; letter-spacing: .08em; text-tr
 .asklive b { font-size: 15px; font-weight: 600; }
 .asklive span:last-child { font-size: 12.5px; color: rgba(255, 255, 255, .85); }
 .askbar { position: relative; width: min(820px, 100%); margin: 0 auto; padding: 10px; border-radius: 24px; background: rgba(255, 255, 255, .2); border: 1px solid rgba(255, 255, 255, .35); backdrop-filter: blur(18px); }
-.askrow { display: flex; align-items: center; gap: 10px; background: rgba(255, 255, 255, .94); color: var(--ink); border-radius: 18px; padding: 8px 8px 8px 10px; }
-.askrow textarea { flex: 1; border: 0; outline: 0; resize: none; font: inherit; font-size: 15px; background: none; color: var(--ink); padding: 8px 2px; }
+.askrow { display: flex; align-items: flex-end; gap: 10px; background: rgba(255, 255, 255, .94); color: var(--ink); border-radius: 18px; padding: 8px 8px 8px 10px; }
+.askrow textarea { flex: 1; align-self: center; border: 0; outline: 0; resize: none; line-height: 1.45; overflow-y: auto; font: inherit; font-size: 15px; background: none; color: var(--ink); padding: 8px 2px; }
 .askwho { display: inline-flex; align-items: center; gap: 5px; padding: 7px 10px; border-radius: 999px; background: var(--sky); color: var(--ink); font-weight: 500; position: relative; white-space: nowrap; }
 .askwho select { appearance: none; border: 0; background: none; font: inherit; color: inherit; padding-right: 2px; cursor: pointer; outline: 0; max-width: 170px; }
 .askwho.nudge { background: #ffe4da; box-shadow: 0 0 0 2px var(--acc); }

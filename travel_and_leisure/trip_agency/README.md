@@ -2,7 +2,7 @@
 
 **A travel agency where every adviser works with a team of 13 AI agents.**
 
-[![Ask the team: the adviser picks a client and says the trip in a few words; the team answers with cards (watch the 20-second clip)](docs/agency-ask.jpg)](docs/trip-agency.mp4)
+[![Ask the team: the adviser picks a client and says the trip in a few words; the team answers with cards (watch the 16-second clip)](docs/agency-ask.jpg)](docs/trip-agency.mp4)
 
 **[See the app](https://www.agentivity.io/apps/trip-agency/)** · **[Run it](#run-it)** · **[⭐ Star the repository](https://github.com/agentivity-labs/awesome-ai-vibe-apps)**
 
