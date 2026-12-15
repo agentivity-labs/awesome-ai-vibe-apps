@@ -1,0 +1,57 @@
+{
+  "schema": "agentivity.app",
+  "schemaVersion": 1,
+  "id": "market-copilot",
+  "version": "1.0.0",
+  "name": "Market Copilot",
+  "tagline": "A crypto chart-reading concept where a team of 5 AI agents reads the candles and explains its plan in plain words.",
+  "description": "Market Copilot is a concept app that reads crypto charts the way a technical analyst does. It reads public Binance candles on three timeframes, finds the trend and the levels the market remembers, and writes a plan that waits for the price to come to a good place: a zone, a signal, a stop and a target. The numbers come from a fixed script, so the same candles always give the same numbers; the agents read them through that script, write the plan, explain it in words anyone can follow, and the Skeptic checks every claim. The plan is drawn on the chart, saved plans are followed on new candles with their versions and comments, and a Start here page teaches chart reading to beginners. Ask the desk about the chart on screen in the chat. There is no account: each browser is an anonymous visitor. Market Copilot is a concept, not a tool to trade with: nothing in it is financial advice, plans can be wrong, and the app places no order and connects to no exchange.",
+  "tags": [
+    "crypto",
+    "technical-analysis",
+    "charts",
+    "multi-agent",
+    "chat"
+  ],
+  "language": "en",
+  "author": {
+    "name": "Agentivity Labs",
+    "url": "https://www.agentivity.io"
+  },
+  "links": {
+    "code": "https://github.com/agentivity-labs/awesome-ai-vibe-apps/tree/main/shopping_and_money/market_copilot",
+    "page": "https://www.agentivity.io/apps/market-copilot/"
+  },
+  "codeLicense": "MIT",
+  "sdk": "react",
+  "template": "market-copilot",
+  "media": {
+    "cover": {
+      "file": "docs/cover.jpg",
+      "alt": "Market Copilot: read a crypto chart with a team of 5 AI agents. A concept, analysis only, not financial advice"
+    },
+    "screenshots": [
+      {
+        "file": "docs/copilot.jpg",
+        "alt": "The plan drawn on the chart as a position, and the desk's answer in the chat"
+      },
+      {
+        "file": "docs/report.jpg",
+        "alt": "The plan explained in plain words, for people who are not analysts"
+      },
+      {
+        "file": "docs/analysis.jpg",
+        "alt": "A saved analysis: what happened, and its report"
+      },
+      {
+        "file": "docs/start-here.jpg",
+        "alt": "Start here: chart reading for beginners"
+      },
+      {
+        "file": "docs/warning.jpg",
+        "alt": "The launch warning: a concept, not a tool to trade with"
+      }
+    ],
+    "promo": []
+  }
+}

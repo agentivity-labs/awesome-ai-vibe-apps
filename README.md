@@ -150,6 +150,21 @@ The guide: [The ID of what the app starts](https://www.agentivity.io/docs/vibeap
       <a href="https://synergi.agentivity.io/templates/shopping-lab"><b>Template</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="46%"><a href="https://www.agentivity.io/apps/market-copilot/"><img src="shopping_and_money/market_copilot/docs/cover.jpg" alt="Market Copilot: read a crypto chart with a team of 5 AI agents"></a></td>
+    <td>
+      <h3><a href="shopping_and_money/market_copilot/">Market Copilot</a></h3>
+      A concept app that reads crypto charts the way a technical analyst does. A team of 5 AI agents reads the candles
+      through a fixed script, draws a plan on the chart, explains it in plain words and keeps a journal of analyses.
+      <b>A concept, not a tool to trade with:</b> analysis only, not financial advice.
+      <br><br>
+      <sub>5 agents · numbers from a script, words from the agents · no accounts · React SDK · MIT</sub>
+      <br><br>
+      <a href="https://www.agentivity.io/apps/market-copilot/"><b>See the app</b></a> ·
+      <a href="shopping_and_money/market_copilot/"><b>Code</b></a> ·
+      <a href="https://synergi.agentivity.io/templates/market-copilot"><b>Template</b></a>
+    </td>
+  </tr>
 </table>
 
 More apps are on the way. **Which one should we build next?** [Tell us in an issue](https://github.com/agentivity-labs/awesome-ai-vibe-apps/issues/new?title=App%20idea:%20). They go in these folders:
