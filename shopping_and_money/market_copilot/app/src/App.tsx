@@ -9,6 +9,7 @@ import { useStore, useStoreState, IN_WORKSPACE, saveAnalysis, saveMany, removeAn
 import { contextOf } from './explain';
 import { Modal, PlanReport, ReportBody } from './Report';
 import { Learn } from './Learn';
+import { Team } from './team';
 import { Disclaimer, mustWarn } from './Disclaimer';
 
 type View = 'copilot' | 'analyses' | 'alerts' | 'desks' | 'learn';
@@ -361,7 +362,7 @@ function Desks() {
     <div className="view on"><div className="col">
       <div className="lbl" style={{ fontSize: 13 }}>One approach at a time. Every desk returns the same shape (a view, a confidence, facts, drawings and a plan), so a new desk plugs into the same screens.</div>
       <div className="desks">{desks.map(k => <div key={k.n} className={'pn dk' + (k.on ? ' on' : '')}>
-        <span className={'badge' + (k.on ? ' on' : '')}>{k.on ? 'ACTIVE' : 'SOON'}</span><h3>{k.n}</h3><p>{k.d}<span style={{ marginTop: 8 }}>{k.s}</span></p></div>)}</div>
+        <span className={'badge' + (k.on ? ' on' : '')}>{k.on ? 'ACTIVE' : 'SOON'}</span><h3>{k.n}</h3><p>{k.d}<span style={{ marginTop: 8 }}>{k.s}</span></p>{k.on && <Team size={36} />}</div>)}</div>
     </div></div>
   );
 }

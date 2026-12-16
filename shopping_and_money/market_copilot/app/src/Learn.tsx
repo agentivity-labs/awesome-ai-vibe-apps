@@ -1,4 +1,5 @@
 // "Start here": chart reading in plain words, for people who have never read one. Technical analysis only.
+import { Team } from './team';
 
 const ORANGE = '#d9773f', LIGHT = '#ecebe8';
 
@@ -63,10 +64,10 @@ export function Learn({ open }: { open: () => void }) {
     { t: '6. R: counting results honestly', p: <>
       <p>R is what the stop risks. A plan that hits its stop counts <b>−1 R</b>. A plan with a reward/risk of 3 that reaches its target counts <b>+3 R</b>. With plans like that, you can be wrong more often than right and still come out ahead: 4 losses (−4 R) and 2 wins (+6 R) make +2 R.</p>
       <p>The Analyses screen counts every saved plan this way, and can replay the copilot on past dates to see how its method would have done.</p></> },
-    { t: '7. Who does what in the app', p: <ul>
+    { t: '7. Who does what in the app', p: <><Team /><ul>
       <li>The numbers (trend, levels, RSI, stop, target) come from a <b>fixed script</b> on real Binance candles. The same candles always give the same numbers.</li>
       <li>The <b>desk</b> is a team of AI agents: the Copilot talks to you, the Market Reader reads the candles through that script, the Setup Builder writes the plan, the Scanner looks at other coins, and the Skeptic checks every claim against the numbers.</li>
-      <li>The desk reads charts only. News, fundamentals or sentiment would be other desks, with their own methods.</li></ul> },
+      <li>The desk reads charts only. News, fundamentals or sentiment would be other desks, with their own methods.</li></ul></> },
     { t: '8. What this app is not', p: <p>It is not financial advice and it does not trade. Chart reading gives probabilities, never certainties: a good plan can still hit its stop. The point is to learn a method, test it on paper, and keep an honest record.</p> },
   ];
   return (

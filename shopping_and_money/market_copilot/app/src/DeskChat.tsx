@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { agentNamed, avatarUrl } from './team';
 import {
   ChatController, ChatDiscussion, buildArtifactsBundle, retryWithBackoff, useAgentivityClient, useExecutionStatuses, useRunStream,
   useStreamResync, type AgentivityClient, type ChatHilGate, type ChatMessage,
@@ -15,7 +16,7 @@ export const newVisitor = () => fetch('/agentivity/visitor', { method: 'POST' })
 const widgets = buildArtifactsBundle();
 const KEPT = 'mc.desk.execution';
 const COLORS: Record<string, string> = { Copilot: '#d9773f', 'Market Reader': '#ecebe8', 'Setup Builder': '#c9a227', Scanner: '#7fa7c9', Skeptic: '#a58ad0', Dispatcher: '#8c8c8c' };
-const avatarOf = (m: { displayName?: string }) => { const c = m.displayName && COLORS[m.displayName]; return c ? { color: c } : undefined; };
+const avatarOf = (m: { displayName?: string }) => { const a = agentNamed(m.displayName); if (a) return { imageUrl: avatarUrl(a), color: a.color }; const c = m.displayName && COLORS[m.displayName]; return c ? { color: c } : undefined; };
 
 /** What the conversation kept and the chat does not show yet, written into it, and the question waiting, if any. */
 async function readBack(client: AgentivityClient, controller: ChatController, executionId: string) {
