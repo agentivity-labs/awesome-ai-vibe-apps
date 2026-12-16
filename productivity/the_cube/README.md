@@ -58,7 +58,7 @@ Before you start, follow **Run one now** in the [root README](../../README.md#-r
 
 ### 1. Import the team
 
-The theCube Template is coming to Synergi soon; this step will link to it then. Once you have it, in your workspace, open **Templates > Import from file** and choose it. It brings the agents, the team and five data tables: `cube_customers`, `cube_subscriptions`, `cube_tickets` and `cube_marketing` hold the company data, and `cube_analyses` keeps the saved analyses.
+Open the [theCube Template on Synergi](https://synergi.agentivity.io/templates/the-cube) and download it. Then, in your workspace, open **Templates > Import from file** and choose it. It brings the agents, the team and five data tables: `cube_customers`, `cube_subscriptions`, `cube_tickets` and `cube_marketing` hold the company data, and `cube_analyses` keeps the saved analyses.
 
 Copy the IDs of the team (the **Info** panel of the team in the Studio) and of the five tables. Each workspace gives what it imports its own IDs, so you copy them once, here. What an ID is and where to find it: [The ID of what the app starts](https://www.agentivity.io/docs/vibeapps/connect-a-vibeapp-to-a-hosted-workspace/#the-id-of-what-the-app-starts).
 

@@ -186,7 +186,8 @@ The guide: [The ID of what the app starts](https://www.agentivity.io/docs/vibeap
       <br><sub>5 agents · every number from SQL · sample data included · no accounts · React SDK · MIT</sub>
       <br><br>
       <a href="https://www.agentivity.io/apps/the-cube/"><b>See the app</b></a> ·
-      <a href="productivity/the_cube/"><b>Code</b></a>
+      <a href="productivity/the_cube/"><b>Code</b></a> ·
+      <a href="https://synergi.agentivity.io/templates/the-cube"><b>Template</b></a>
     </td>
   </tr>
 </table>
