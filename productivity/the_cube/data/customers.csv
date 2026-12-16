@@ -1,0 +1,901 @@
+account_id,company_name,segment,region,signup_date,status,churn_date,mrr_eur,contact_name,contact_email
+ACC-00001,Solace Labs,Enterprise,North America,2025-02-27,active,,8615,Drew Pemberton,drew.pemberton@solacelabs.com
+ACC-00002,Hollowgate Labs,Self-serve,APAC,2025-10-09,active,,92,Morgan Pemberton,morgan.pemberton@hollowgatelabs.com
+ACC-00003,Meridian Studio,New customers,APAC,2026-08-25,churned,2026-10-03,162,Harper Harper,harper.harper@meridianstudio.com
+ACC-00004,Bluepeak Labs,Standard,APAC,2025-11-27,active,,1935,Taylor Sinclair,taylor.sinclair@bluepeaklabs.com
+ACC-00005,Palefire Robotics,Self-serve,North America,2025-09-22,active,,350,Sam Doherty,sam.doherty@palefirerobotics.com
+ACC-00006,Westbrook & Co,New customers,UK & Ireland,2025-07-03,active,,246,Riley Castellan,riley.castellan@westbrookco.com
+ACC-00007,Kestrel Energy,Enterprise,APAC,2026-06-01,active,,2358,Drew Doherty,drew.doherty@kestrelenergy.com
+ACC-00008,Northwind Logistics,Self-serve,North America,2025-12-04,active,,228,Morgan Pemberton,morgan.pemberton@northwindlogistics.com
+ACC-00009,Ridgeline Energy,Standard,LATAM,2026-04-07,active,,1131,Jamie Bennett,jamie.bennett@ridgelineenergy.com
+ACC-00010,Northwind Analytics,Standard,North America,2024-08-19,active,,955,Jordan Fenwick,jordan.fenwick@northwindanalytics.com
+ACC-00011,Ridgeline & Co,Enterprise,APAC,2026-02-01,active,,6059,Quinn Bennett,quinn.bennett@ridgelineco.com
+ACC-00012,Driftwood Logistics,Standard,LATAM,2024-07-26,active,,2108,Taylor Harper,taylor.harper@driftwoodlogistics.com
+ACC-00013,Cobalt Freight,Standard,APAC,2025-04-30,active,,1283,Morgan Lowell,morgan.lowell@cobaltfreight.com
+ACC-00014,Northwind Energy,Standard,North America,2024-12-15,churned,2026-09-15,1998,Drew Bennett,drew.bennett@northwindenergy.com
+ACC-00015,Hartley Robotics,Standard,EMEA,2024-11-01,active,,1774,Elliot Doherty,elliot.doherty@hartleyrobotics.com
+ACC-00016,Palefire Health Group,Standard,LATAM,2024-08-03,active,,627,Rowan Harper,rowan.harper@palefirehealthgroup.com
+ACC-00017,Aurora Partners,Enterprise,North America,2025-05-09,active,,3161,Rowan Sinclair,rowan.sinclair@aurorapartners.com
+ACC-00018,Thornbury Partners,Enterprise,APAC,2025-01-21,active,,2396,Jamie Ashworth,jamie.ashworth@thornburypartners.com
+ACC-00019,Ridgeline Labs,Self-serve,EMEA,2025-02-19,active,,241,Quinn Castellan,quinn.castellan@ridgelinelabs.com
+ACC-00020,Hartley Partners,Self-serve,EMEA,2024-10-30,active,,88,Jamie Harper,jamie.harper@hartleypartners.com
+ACC-00021,Thornbury Robotics,Self-serve,EMEA,2026-08-02,active,,272,Morgan Bennett,morgan.bennett@thornburyrobotics.com
+ACC-00022,Cobalt Partners,Standard,EMEA,2024-10-25,active,,1626,Harper Bennett,harper.bennett@cobaltpartners.com
+ACC-00023,Solace Media,New customers,UK & Ireland,2026-02-24,active,,110,Alex Hargrove,alex.hargrove@solacemedia.com
+ACC-00024,Aurora Freight,Standard,LATAM,2025-02-10,active,,1047,Sam Harper,sam.harper@aurorafreight.com
+ACC-00025,Ridgeline Energy,Standard,UK & Ireland,2024-06-30,active,,646,Jamie Harper,jamie.harper@ridgelineenergy.com
+ACC-00026,Ridgeline Freight,Self-serve,EMEA,2024-12-11,active,,254,Riley Whitfield,riley.whitfield@ridgelinefreight.com
+ACC-00027,Aurora & Co,Enterprise,North America,2026-03-21,active,,8854,Drew Harper,drew.harper@auroraco.com
+ACC-00028,Northwind Retail,Self-serve,North America,2024-12-04,active,,86,Quinn Whitfield,quinn.whitfield@northwindretail.com
+ACC-00029,Aurora Labs,Standard,EMEA,2025-04-07,active,,2065,Quinn Ashworth,quinn.ashworth@auroralabs.com
+ACC-00030,Fernwood Retail,Self-serve,UK & Ireland,2025-04-24,active,,260,Drew Hargrove,drew.hargrove@fernwoodretail.com
+ACC-00031,Northwind Robotics,New customers,North America,2024-08-31,active,,213,Elliot Fenwick,elliot.fenwick@northwindrobotics.com
+ACC-00032,Cobalt Health Group,Self-serve,UK & Ireland,2024-08-12,active,,154,Harper Pemberton,harper.pemberton@cobalthealthgroup.com
+ACC-00033,Cobalt Retail,Self-serve,North America,2026-09-24,active,,90,Drew Carver,drew.carver@cobaltretail.com
+ACC-00034,Solace Health Group,Self-serve,UK & Ireland,2026-06-11,active,,113,Reese Carver,reese.carver@solacehealthgroup.com
+ACC-00035,Thornbury Retail,Standard,APAC,2026-10-31,churned,2026-12-03,791,Sam Doherty,sam.doherty@thornburyretail.com
+ACC-00036,Westbrook Media,Self-serve,UK & Ireland,2026-09-28,active,,354,Casey Sinclair,casey.sinclair@westbrookmedia.com
+ACC-00037,Kestrel Media,Self-serve,LATAM,2025-11-18,active,,442,Drew Castellan,drew.castellan@kestrelmedia.com
+ACC-00038,Aurora Studio,Standard,North America,2025-08-03,active,,771,Elliot Carver,elliot.carver@aurorastudio.com
+ACC-00039,Thornbury Media,Standard,North America,2024-08-23,active,,755,Sam Hargrove,sam.hargrove@thornburymedia.com
+ACC-00040,Kestrel Media,Standard,APAC,2025-03-07,active,,1634,Jordan Whitfield,jordan.whitfield@kestrelmedia.com
+ACC-00041,Westbrook Partners,Standard,APAC,2025-05-24,active,,653,Alex Carver,alex.carver@westbrookpartners.com
+ACC-00042,Hartley Energy,Self-serve,North America,2025-04-13,active,,203,Rowan Hargrove,rowan.hargrove@hartleyenergy.com
+ACC-00043,Amberlight Freight,Standard,LATAM,2026-01-09,active,,1290,Reese Bennett,reese.bennett@amberlightfreight.com
+ACC-00044,Meridian Health Group,Standard,LATAM,2024-08-04,active,,2130,Reese Ashworth,reese.ashworth@meridianhealthgroup.com
+ACC-00045,Thornbury & Co,Self-serve,LATAM,2025-04-02,active,,93,Avery Carver,avery.carver@thornburyco.com
+ACC-00046,Amberlight Retail,Self-serve,APAC,2026-08-04,active,,293,Jordan Pemberton,jordan.pemberton@amberlightretail.com
+ACC-00047,Amberlight & Co,Self-serve,UK & Ireland,2024-09-30,active,,136,Harper Fenwick,harper.fenwick@amberlightco.com
+ACC-00048,Meridian Energy,Self-serve,EMEA,2024-12-08,active,,300,Casey Sinclair,casey.sinclair@meridianenergy.com
+ACC-00049,Hollowgate Studio,Self-serve,UK & Ireland,2025-05-28,active,,437,Jordan Fenwick,jordan.fenwick@hollowgatestudio.com
+ACC-00050,Kestrel Logistics,New customers,North America,2024-11-03,active,,111,Morgan Castellan,morgan.castellan@kestrellogistics.com
+ACC-00051,Westbrook Robotics,Enterprise,EMEA,2025-11-19,active,,8579,Taylor Ashworth,taylor.ashworth@westbrookrobotics.com
+ACC-00052,Kestrel Studio,Self-serve,APAC,2025-11-01,active,,214,Taylor Doherty,taylor.doherty@kestrelstudio.com
+ACC-00053,Hollowgate Health Group,Self-serve,EMEA,2026-05-26,active,,420,Sam Lowell,sam.lowell@hollowgatehealthgroup.com
+ACC-00054,Amberlight Analytics,Self-serve,North America,2026-02-07,churned,2026-11-30,190,Casey Castellan,casey.castellan@amberlightanalytics.com
+ACC-00055,Amberlight Robotics,Enterprise,LATAM,2025-01-20,active,,7218,Riley Whitfield,riley.whitfield@amberlightrobotics.com
+ACC-00056,Bluepeak Partners,Standard,LATAM,2026-04-22,active,,1550,Jamie Doherty,jamie.doherty@bluepeakpartners.com
+ACC-00057,Cobalt Analytics,Standard,APAC,2026-04-21,active,,688,Alex Pemberton,alex.pemberton@cobaltanalytics.com
+ACC-00058,Hollowgate Energy,Standard,UK & Ireland,2024-08-08,active,,680,Reese Sinclair,reese.sinclair@hollowgateenergy.com
+ACC-00059,Westbrook & Co,Standard,APAC,2025-07-09,active,,1475,Reese Hargrove,reese.hargrove@westbrookco.com
+ACC-00060,Cobalt Media,Standard,APAC,2025-07-29,active,,1774,Avery Pemberton,avery.pemberton@cobaltmedia.com
+ACC-00061,Hartley Partners,Enterprise,North America,2026-02-15,active,,7705,Sam Fenwick,sam.fenwick@hartleypartners.com
+ACC-00062,Kestrel Health Group,Standard,EMEA,2026-01-06,active,,821,Taylor Bennett,taylor.bennett@kestrelhealthgroup.com
+ACC-00063,Bluepeak Health Group,Self-serve,North America,2025-01-10,active,,386,Morgan Castellan,morgan.castellan@bluepeakhealthgroup.com
+ACC-00064,Solace & Co,Standard,UK & Ireland,2026-03-03,churned,2026-08-17,2009,Jamie Lowell,jamie.lowell@solaceco.com
+ACC-00065,Solace Logistics,Self-serve,APAC,2026-07-14,active,,283,Avery Pemberton,avery.pemberton@solacelogistics.com
+ACC-00066,Kestrel Media,Standard,APAC,2026-09-24,active,,1746,Sam Castellan,sam.castellan@kestrelmedia.com
+ACC-00067,Bluepeak Partners,Enterprise,UK & Ireland,2026-08-27,active,,6282,Morgan Doherty,morgan.doherty@bluepeakpartners.com
+ACC-00068,Kestrel Logistics,Standard,UK & Ireland,2025-10-31,active,,1572,Reese Lowell,reese.lowell@kestrellogistics.com
+ACC-00069,Hollowgate Retail,Self-serve,LATAM,2025-11-29,active,,291,Riley Ashworth,riley.ashworth@hollowgateretail.com
+ACC-00070,Amberlight Studio,Enterprise,APAC,2024-08-08,active,,6736,Riley Ashworth,riley.ashworth@amberlightstudio.com
+ACC-00071,Northwind Labs,Standard,North America,2025-05-20,active,,503,Avery Lowell,avery.lowell@northwindlabs.com
+ACC-00072,Amberlight Health Group,Standard,LATAM,2025-07-19,active,,1222,Quinn Sinclair,quinn.sinclair@amberlighthealthgroup.com
+ACC-00073,Ridgeline Health Group,Enterprise,UK & Ireland,2025-06-07,active,,4032,Jamie Pemberton,jamie.pemberton@ridgelinehealthgroup.com
+ACC-00074,Ridgeline Robotics,Self-serve,APAC,2025-01-28,active,,181,Jamie Fenwick,jamie.fenwick@ridgelinerobotics.com
+ACC-00075,Cobalt Energy,Standard,EMEA,2025-07-02,active,,420,Harper Hargrove,harper.hargrove@cobaltenergy.com
+ACC-00076,Ridgeline Studio,Standard,EMEA,2025-10-11,churned,2026-10-30,1544,Elliot Whitfield,elliot.whitfield@ridgelinestudio.com
+ACC-00077,Hollowgate Energy,New customers,LATAM,2025-04-28,churned,2026-09-02,117,Reese Doherty,reese.doherty@hollowgateenergy.com
+ACC-00078,Aurora Labs,Standard,EMEA,2025-10-20,active,,1395,Quinn Whitfield,quinn.whitfield@auroralabs.com
+ACC-00079,Westbrook Energy,Standard,North America,2025-04-05,active,,2134,Jordan Lowell,jordan.lowell@westbrookenergy.com
+ACC-00080,Hartley Studio,Self-serve,LATAM,2024-12-22,active,,353,Taylor Sinclair,taylor.sinclair@hartleystudio.com
+ACC-00081,Thornbury Analytics,Standard,UK & Ireland,2026-08-01,active,,1974,Jamie Pemberton,jamie.pemberton@thornburyanalytics.com
+ACC-00082,Palefire Freight,Enterprise,EMEA,2024-11-10,active,,9393,Drew Harper,drew.harper@palefirefreight.com
+ACC-00083,Ridgeline Analytics,Enterprise,APAC,2025-05-16,active,,6979,Avery Bennett,avery.bennett@ridgelineanalytics.com
+ACC-00084,Thornbury Partners,New customers,EMEA,2026-03-25,active,,194,Quinn Hargrove,quinn.hargrove@thornburypartners.com
+ACC-00085,Fernwood Health Group,Enterprise,North America,2025-12-18,active,,9413,Elliot Bennett,elliot.bennett@fernwoodhealthgroup.com
+ACC-00086,Northwind Media,New customers,APAC,2025-10-18,active,,272,Elliot Carver,elliot.carver@northwindmedia.com
+ACC-00087,Northwind Studio,Self-serve,EMEA,2025-10-28,active,,277,Harper Hargrove,harper.hargrove@northwindstudio.com
+ACC-00088,Meridian Analytics,Enterprise,LATAM,2026-04-12,active,,9693,Sam Hargrove,sam.hargrove@meridiananalytics.com
+ACC-00089,Thornbury Media,Enterprise,EMEA,2024-12-14,active,,8379,Riley Harper,riley.harper@thornburymedia.com
+ACC-00090,Northwind Media,Enterprise,North America,2025-10-13,active,,4901,Sam Carver,sam.carver@northwindmedia.com
+ACC-00091,Thornbury Media,Self-serve,LATAM,2026-08-09,active,,102,Jamie Harper,jamie.harper@thornburymedia.com
+ACC-00092,Kestrel Studio,Self-serve,LATAM,2025-08-15,active,,134,Jordan Castellan,jordan.castellan@kestrelstudio.com
+ACC-00093,Thornbury Partners,Standard,LATAM,2025-02-28,active,,1640,Reese Hargrove,reese.hargrove@thornburypartners.com
+ACC-00094,Ridgeline Energy,Self-serve,UK & Ireland,2026-02-08,active,,416,Jordan Lowell,jordan.lowell@ridgelineenergy.com
+ACC-00095,Hartley Partners,Self-serve,APAC,2025-03-02,active,,175,Alex Fenwick,alex.fenwick@hartleypartners.com
+ACC-00096,Hartley Freight,Self-serve,APAC,2025-02-04,active,,404,Avery Doherty,avery.doherty@hartleyfreight.com
+ACC-00097,Fernwood Energy,Standard,North America,2026-04-24,active,,1775,Jordan Fenwick,jordan.fenwick@fernwoodenergy.com
+ACC-00098,Driftwood Partners,Self-serve,EMEA,2026-10-16,active,,186,Reese Ashworth,reese.ashworth@driftwoodpartners.com
+ACC-00099,Cobalt Robotics,New customers,EMEA,2025-04-01,active,,210,Harper Sinclair,harper.sinclair@cobaltrobotics.com
+ACC-00100,Ridgeline Media,Self-serve,LATAM,2025-06-27,active,,217,Elliot Harper,elliot.harper@ridgelinemedia.com
+ACC-00101,Meridian Freight,Enterprise,APAC,2025-03-30,active,,9444,Harper Hargrove,harper.hargrove@meridianfreight.com
+ACC-00102,Hartley Freight,Standard,APAC,2025-11-19,churned,2026-06-26,1036,Quinn Lowell,quinn.lowell@hartleyfreight.com
+ACC-00103,Ridgeline & Co,Self-serve,EMEA,2024-07-22,active,,164,Rowan Hargrove,rowan.hargrove@ridgelineco.com
+ACC-00104,Palefire Logistics,Self-serve,North America,2024-10-16,active,,402,Casey Carver,casey.carver@palefirelogistics.com
+ACC-00105,Cobalt & Co,Self-serve,North America,2025-12-27,active,,295,Riley Pemberton,riley.pemberton@cobaltco.com
+ACC-00106,Northwind Energy,Standard,LATAM,2026-02-11,active,,1696,Riley Lowell,riley.lowell@northwindenergy.com
+ACC-00107,Kestrel & Co,New customers,UK & Ireland,2025-02-08,active,,127,Avery Castellan,avery.castellan@kestrelco.com
+ACC-00108,Northwind Analytics,Self-serve,UK & Ireland,2025-12-13,active,,365,Quinn Castellan,quinn.castellan@northwindanalytics.com
+ACC-00109,Westbrook Freight,Standard,EMEA,2024-10-17,active,,1784,Elliot Lowell,elliot.lowell@westbrookfreight.com
+ACC-00110,Fernwood Analytics,Standard,APAC,2024-07-26,active,,960,Avery Whitfield,avery.whitfield@fernwoodanalytics.com
+ACC-00111,Thornbury Energy,Enterprise,EMEA,2026-09-15,churned,2026-10-17,4039,Casey Sinclair,casey.sinclair@thornburyenergy.com
+ACC-00112,Hollowgate Partners,Standard,EMEA,2026-11-14,active,,1175,Jordan Harper,jordan.harper@hollowgatepartners.com
+ACC-00113,Amberlight Energy,New customers,APAC,2024-09-15,active,,211,Riley Harper,riley.harper@amberlightenergy.com
+ACC-00114,Meridian Robotics,Standard,APAC,2026-06-17,active,,590,Elliot Fenwick,elliot.fenwick@meridianrobotics.com
+ACC-00115,Hollowgate Labs,Standard,North America,2026-06-07,active,,1664,Jamie Harper,jamie.harper@hollowgatelabs.com
+ACC-00116,Driftwood Robotics,Standard,UK & Ireland,2024-11-13,active,,1487,Morgan Ashworth,morgan.ashworth@driftwoodrobotics.com
+ACC-00117,Bluepeak Media,Self-serve,APAC,2026-04-25,active,,432,Elliot Hargrove,elliot.hargrove@bluepeakmedia.com
+ACC-00118,Westbrook & Co,Standard,APAC,2026-05-08,active,,735,Sam Ashworth,sam.ashworth@westbrookco.com
+ACC-00119,Ridgeline Partners,Self-serve,North America,2024-11-17,active,,255,Alex Sinclair,alex.sinclair@ridgelinepartners.com
+ACC-00120,Ridgeline Labs,Self-serve,APAC,2026-01-19,active,,148,Reese Hargrove,reese.hargrove@ridgelinelabs.com
+ACC-00121,Hartley Energy,Standard,APAC,2026-10-03,active,,760,Jordan Ashworth,jordan.ashworth@hartleyenergy.com
+ACC-00122,Thornbury Labs,Self-serve,North America,2025-01-28,active,,85,Riley Harper,riley.harper@thornburylabs.com
+ACC-00123,Palefire Robotics,Standard,UK & Ireland,2026-07-26,active,,1712,Jamie Pemberton,jamie.pemberton@palefirerobotics.com
+ACC-00124,Fernwood Freight,New customers,LATAM,2025-06-29,active,,275,Morgan Ashworth,morgan.ashworth@fernwoodfreight.com
+ACC-00125,Hollowgate Analytics,Enterprise,North America,2025-04-04,active,,9678,Morgan Castellan,morgan.castellan@hollowgateanalytics.com
+ACC-00126,Hartley & Co,Self-serve,LATAM,2025-05-20,churned,2026-07-16,394,Jordan Carver,jordan.carver@hartleyco.com
+ACC-00127,Driftwood Energy,New customers,UK & Ireland,2025-08-18,active,,159,Quinn Fenwick,quinn.fenwick@driftwoodenergy.com
+ACC-00128,Aurora Robotics,Self-serve,LATAM,2025-12-28,active,,123,Jordan Doherty,jordan.doherty@aurorarobotics.com
+ACC-00129,Palefire Studio,Enterprise,North America,2026-05-23,active,,2064,Elliot Castellan,elliot.castellan@palefirestudio.com
+ACC-00130,Hollowgate Health Group,Standard,North America,2025-02-25,active,,1898,Drew Ashworth,drew.ashworth@hollowgatehealthgroup.com
+ACC-00131,Bluepeak & Co,Standard,LATAM,2025-10-19,active,,875,Drew Castellan,drew.castellan@bluepeakco.com
+ACC-00132,Cobalt Analytics,Standard,APAC,2026-09-12,active,,655,Elliot Doherty,elliot.doherty@cobaltanalytics.com
+ACC-00133,Ridgeline Health Group,Self-serve,APAC,2025-07-12,active,,283,Harper Harper,harper.harper@ridgelinehealthgroup.com
+ACC-00134,Hollowgate Analytics,Standard,EMEA,2025-05-24,active,,594,Sam Sinclair,sam.sinclair@hollowgateanalytics.com
+ACC-00135,Palefire Energy,Self-serve,APAC,2026-09-06,active,,425,Avery Sinclair,avery.sinclair@palefireenergy.com
+ACC-00136,Westbrook Logistics,Self-serve,North America,2026-02-12,active,,337,Elliot Whitfield,elliot.whitfield@westbrooklogistics.com
+ACC-00137,Hollowgate Media,Standard,North America,2024-12-05,active,,1944,Morgan Castellan,morgan.castellan@hollowgatemedia.com
+ACC-00138,Northwind & Co,Self-serve,APAC,2025-11-14,active,,411,Casey Lowell,casey.lowell@northwindco.com
+ACC-00139,Hartley Labs,Enterprise,LATAM,2025-09-02,active,,6223,Harper Sinclair,harper.sinclair@hartleylabs.com
+ACC-00140,Kestrel Partners,Standard,North America,2025-06-08,active,,1020,Avery Castellan,avery.castellan@kestrelpartners.com
+ACC-00141,Meridian Labs,Enterprise,LATAM,2026-06-15,active,,8452,Taylor Lowell,taylor.lowell@meridianlabs.com
+ACC-00142,Thornbury & Co,New customers,LATAM,2024-12-10,active,,66,Elliot Fenwick,elliot.fenwick@thornburyco.com
+ACC-00143,Fernwood Partners,Standard,UK & Ireland,2025-09-04,active,,1883,Casey Doherty,casey.doherty@fernwoodpartners.com
+ACC-00144,Meridian Robotics,New customers,UK & Ireland,2024-12-25,active,,182,Taylor Lowell,taylor.lowell@meridianrobotics.com
+ACC-00145,Amberlight Media,Self-serve,UK & Ireland,2024-11-08,active,,304,Jamie Bennett,jamie.bennett@amberlightmedia.com
+ACC-00146,Bluepeak Analytics,Self-serve,LATAM,2025-01-20,churned,2026-12-07,344,Casey Doherty,casey.doherty@bluepeakanalytics.com
+ACC-00147,Cobalt Analytics,Self-serve,UK & Ireland,2026-06-30,active,,297,Casey Whitfield,casey.whitfield@cobaltanalytics.com
+ACC-00148,Driftwood Media,New customers,APAC,2025-05-04,active,,66,Elliot Ashworth,elliot.ashworth@driftwoodmedia.com
+ACC-00149,Palefire Logistics,Self-serve,UK & Ireland,2025-03-24,active,,410,Rowan Carver,rowan.carver@palefirelogistics.com
+ACC-00150,Kestrel Freight,Self-serve,LATAM,2026-04-03,active,,90,Rowan Bennett,rowan.bennett@kestrelfreight.com
+ACC-00151,Northwind Robotics,Standard,UK & Ireland,2025-08-18,active,,1892,Reese Doherty,reese.doherty@northwindrobotics.com
+ACC-00152,Aurora & Co,Enterprise,EMEA,2025-04-02,active,,6789,Quinn Ashworth,quinn.ashworth@auroraco.com
+ACC-00153,Palefire Media,New customers,APAC,2025-03-05,active,,286,Jamie Fenwick,jamie.fenwick@palefiremedia.com
+ACC-00154,Meridian Energy,Standard,APAC,2026-03-28,active,,1746,Jamie Carver,jamie.carver@meridianenergy.com
+ACC-00155,Ridgeline Logistics,Standard,North America,2025-11-17,active,,946,Taylor Pemberton,taylor.pemberton@ridgelinelogistics.com
+ACC-00156,Hartley Logistics,Enterprise,LATAM,2024-07-15,active,,5694,Casey Carver,casey.carver@hartleylogistics.com
+ACC-00157,Cobalt Analytics,Self-serve,UK & Ireland,2025-10-19,active,,158,Quinn Lowell,quinn.lowell@cobaltanalytics.com
+ACC-00158,Ridgeline Health Group,Enterprise,EMEA,2025-01-23,active,,7579,Alex Fenwick,alex.fenwick@ridgelinehealthgroup.com
+ACC-00159,Thornbury Robotics,Self-serve,APAC,2025-05-31,active,,245,Quinn Lowell,quinn.lowell@thornburyrobotics.com
+ACC-00160,Bluepeak Robotics,Enterprise,EMEA,2026-01-30,active,,8578,Jordan Bennett,jordan.bennett@bluepeakrobotics.com
+ACC-00161,Hartley Partners,Self-serve,UK & Ireland,2025-07-25,active,,85,Jamie Fenwick,jamie.fenwick@hartleypartners.com
+ACC-00162,Palefire Labs,Enterprise,EMEA,2024-10-01,active,,8239,Elliot Sinclair,elliot.sinclair@palefirelabs.com
+ACC-00163,Fernwood Freight,Enterprise,APAC,2025-04-12,active,,4397,Elliot Sinclair,elliot.sinclair@fernwoodfreight.com
+ACC-00164,Palefire Robotics,Self-serve,LATAM,2025-08-23,active,,106,Elliot Pemberton,elliot.pemberton@palefirerobotics.com
+ACC-00165,Hartley Media,Self-serve,North America,2024-10-12,active,,228,Alex Ashworth,alex.ashworth@hartleymedia.com
+ACC-00166,Cobalt Logistics,Standard,APAC,2026-03-09,active,,1623,Avery Ashworth,avery.ashworth@cobaltlogistics.com
+ACC-00167,Meridian Labs,Standard,LATAM,2025-01-18,active,,1154,Reese Fenwick,reese.fenwick@meridianlabs.com
+ACC-00168,Cobalt Energy,Enterprise,APAC,2025-10-30,active,,8095,Drew Harper,drew.harper@cobaltenergy.com
+ACC-00169,Ridgeline Retail,Enterprise,North America,2025-08-22,active,,5043,Morgan Doherty,morgan.doherty@ridgelineretail.com
+ACC-00170,Hollowgate Logistics,New customers,North America,2025-05-30,active,,205,Jamie Bennett,jamie.bennett@hollowgatelogistics.com
+ACC-00171,Driftwood Partners,New customers,LATAM,2025-09-22,active,,206,Harper Harper,harper.harper@driftwoodpartners.com
+ACC-00172,Solace Health Group,Self-serve,APAC,2026-10-18,active,,357,Rowan Doherty,rowan.doherty@solacehealthgroup.com
+ACC-00173,Meridian Media,Self-serve,EMEA,2025-10-12,active,,146,Avery Bennett,avery.bennett@meridianmedia.com
+ACC-00174,Hollowgate Health Group,Self-serve,LATAM,2024-11-29,active,,249,Jordan Castellan,jordan.castellan@hollowgatehealthgroup.com
+ACC-00175,Meridian Studio,Standard,North America,2025-11-18,active,,1582,Morgan Sinclair,morgan.sinclair@meridianstudio.com
+ACC-00176,Amberlight Logistics,Self-serve,UK & Ireland,2025-12-02,active,,278,Quinn Lowell,quinn.lowell@amberlightlogistics.com
+ACC-00177,Fernwood Logistics,Standard,LATAM,2025-07-27,active,,2071,Reese Hargrove,reese.hargrove@fernwoodlogistics.com
+ACC-00178,Ridgeline Partners,New customers,EMEA,2026-09-16,churned,2026-09-20,176,Riley Bennett,riley.bennett@ridgelinepartners.com
+ACC-00179,Amberlight Freight,Standard,EMEA,2025-09-12,active,,2129,Drew Carver,drew.carver@amberlightfreight.com
+ACC-00180,Solace Labs,Self-serve,EMEA,2026-06-19,active,,206,Jamie Doherty,jamie.doherty@solacelabs.com
+ACC-00181,Northwind Analytics,Self-serve,North America,2026-05-01,active,,187,Elliot Carver,elliot.carver@northwindanalytics.com
+ACC-00182,Driftwood Robotics,Standard,LATAM,2024-08-23,active,,543,Reese Hargrove,reese.hargrove@driftwoodrobotics.com
+ACC-00183,Solace Health Group,Self-serve,UK & Ireland,2026-10-12,active,,171,Harper Carver,harper.carver@solacehealthgroup.com
+ACC-00184,Aurora Robotics,Standard,North America,2025-08-27,active,,632,Casey Lowell,casey.lowell@aurorarobotics.com
+ACC-00185,Bluepeak Labs,Enterprise,EMEA,2025-10-18,active,,4861,Avery Fenwick,avery.fenwick@bluepeaklabs.com
+ACC-00186,Fernwood Energy,Self-serve,LATAM,2024-10-03,active,,446,Morgan Whitfield,morgan.whitfield@fernwoodenergy.com
+ACC-00187,Aurora Labs,Standard,North America,2026-07-14,active,,1896,Alex Doherty,alex.doherty@auroralabs.com
+ACC-00188,Ridgeline Logistics,New customers,UK & Ireland,2026-11-01,active,,82,Drew Ashworth,drew.ashworth@ridgelinelogistics.com
+ACC-00189,Kestrel Energy,New customers,UK & Ireland,2026-08-03,active,,104,Sam Carver,sam.carver@kestrelenergy.com
+ACC-00190,Hollowgate Freight,Self-serve,LATAM,2026-06-26,active,,435,Avery Ashworth,avery.ashworth@hollowgatefreight.com
+ACC-00191,Amberlight Robotics,Self-serve,APAC,2024-08-17,active,,133,Avery Pemberton,avery.pemberton@amberlightrobotics.com
+ACC-00192,Kestrel Analytics,Self-serve,APAC,2025-09-05,active,,315,Riley Hargrove,riley.hargrove@kestrelanalytics.com
+ACC-00193,Hollowgate Labs,Standard,UK & Ireland,2026-07-15,churned,2026-11-09,1512,Jamie Whitfield,jamie.whitfield@hollowgatelabs.com
+ACC-00194,Ridgeline & Co,Enterprise,APAC,2025-09-02,active,,6909,Quinn Ashworth,quinn.ashworth@ridgelineco.com
+ACC-00195,Palefire Logistics,New customers,UK & Ireland,2025-01-28,active,,101,Avery Bennett,avery.bennett@palefirelogistics.com
+ACC-00196,Ridgeline Studio,New customers,APAC,2026-11-02,active,,166,Elliot Sinclair,elliot.sinclair@ridgelinestudio.com
+ACC-00197,Aurora Freight,Self-serve,APAC,2026-11-14,active,,187,Sam Sinclair,sam.sinclair@aurorafreight.com
+ACC-00198,Palefire Health Group,Standard,APAC,2025-12-29,active,,1075,Harper Whitfield,harper.whitfield@palefirehealthgroup.com
+ACC-00199,Northwind Studio,New customers,EMEA,2024-12-18,active,,116,Jamie Hargrove,jamie.hargrove@northwindstudio.com
+ACC-00200,Ridgeline Analytics,Enterprise,APAC,2026-10-19,active,,3843,Taylor Hargrove,taylor.hargrove@ridgelineanalytics.com
+ACC-00201,Thornbury Labs,Self-serve,APAC,2025-01-15,active,,442,Jamie Whitfield,jamie.whitfield@thornburylabs.com
+ACC-00202,Fernwood Robotics,Self-serve,EMEA,2025-11-28,active,,449,Drew Castellan,drew.castellan@fernwoodrobotics.com
+ACC-00203,Hartley Logistics,Standard,EMEA,2025-01-21,active,,1338,Taylor Whitfield,taylor.whitfield@hartleylogistics.com
+ACC-00204,Hartley Media,Enterprise,LATAM,2025-09-08,active,,3247,Sam Whitfield,sam.whitfield@hartleymedia.com
+ACC-00205,Ridgeline Media,Self-serve,EMEA,2026-04-01,churned,2026-06-06,340,Rowan Castellan,rowan.castellan@ridgelinemedia.com
+ACC-00206,Kestrel Logistics,Self-serve,UK & Ireland,2024-11-22,active,,284,Jamie Fenwick,jamie.fenwick@kestrellogistics.com
+ACC-00207,Meridian Studio,Enterprise,APAC,2024-08-20,active,,4241,Jamie Bennett,jamie.bennett@meridianstudio.com
+ACC-00208,Ridgeline Studio,New customers,UK & Ireland,2026-10-23,active,,175,Quinn Carver,quinn.carver@ridgelinestudio.com
+ACC-00209,Bluepeak Media,Standard,LATAM,2026-09-21,active,,1957,Riley Sinclair,riley.sinclair@bluepeakmedia.com
+ACC-00210,Amberlight Studio,Self-serve,APAC,2025-04-27,active,,243,Morgan Sinclair,morgan.sinclair@amberlightstudio.com
+ACC-00211,Cobalt & Co,Self-serve,APAC,2025-05-08,churned,2026-09-24,110,Alex Doherty,alex.doherty@cobaltco.com
+ACC-00212,Aurora Partners,Self-serve,UK & Ireland,2026-09-21,active,,155,Morgan Ashworth,morgan.ashworth@aurorapartners.com
+ACC-00213,Driftwood Retail,Standard,North America,2024-08-11,active,,1348,Morgan Doherty,morgan.doherty@driftwoodretail.com
+ACC-00214,Westbrook Labs,Self-serve,APAC,2024-07-24,active,,226,Taylor Whitfield,taylor.whitfield@westbrooklabs.com
+ACC-00215,Kestrel Robotics,Standard,APAC,2024-10-17,active,,1370,Reese Lowell,reese.lowell@kestrelrobotics.com
+ACC-00216,Bluepeak Partners,Standard,LATAM,2026-03-08,active,,1810,Quinn Harper,quinn.harper@bluepeakpartners.com
+ACC-00217,Driftwood Energy,Standard,North America,2026-10-08,active,,2096,Alex Hargrove,alex.hargrove@driftwoodenergy.com
+ACC-00218,Palefire Robotics,Standard,LATAM,2026-06-17,active,,2089,Jordan Ashworth,jordan.ashworth@palefirerobotics.com
+ACC-00219,Cobalt Analytics,Standard,North America,2025-09-27,active,,1015,Jordan Ashworth,jordan.ashworth@cobaltanalytics.com
+ACC-00220,Northwind Robotics,Standard,APAC,2025-10-17,churned,2026-11-03,2155,Drew Doherty,drew.doherty@northwindrobotics.com
+ACC-00221,Fernwood Freight,Standard,APAC,2026-06-22,active,,478,Drew Sinclair,drew.sinclair@fernwoodfreight.com
+ACC-00222,Westbrook Energy,Standard,EMEA,2026-04-30,active,,1838,Morgan Sinclair,morgan.sinclair@westbrookenergy.com
+ACC-00223,Thornbury Partners,New customers,North America,2025-05-25,churned,2026-06-22,138,Drew Doherty,drew.doherty@thornburypartners.com
+ACC-00224,Kestrel Analytics,Standard,APAC,2025-02-10,active,,2014,Morgan Carver,morgan.carver@kestrelanalytics.com
+ACC-00225,Palefire Robotics,Self-serve,EMEA,2026-03-14,active,,444,Casey Bennett,casey.bennett@palefirerobotics.com
+ACC-00226,Aurora Energy,Self-serve,North America,2026-10-22,active,,442,Rowan Carver,rowan.carver@auroraenergy.com
+ACC-00227,Amberlight Health Group,New customers,UK & Ireland,2026-08-08,active,,257,Rowan Ashworth,rowan.ashworth@amberlighthealthgroup.com
+ACC-00228,Solace Analytics,Standard,LATAM,2026-04-04,active,,627,Jamie Carver,jamie.carver@solaceanalytics.com
+ACC-00229,Meridian Freight,New customers,North America,2025-12-14,active,,215,Jamie Bennett,jamie.bennett@meridianfreight.com
+ACC-00230,Aurora Partners,Enterprise,APAC,2025-11-08,active,,6117,Elliot Harper,elliot.harper@aurorapartners.com
+ACC-00231,Fernwood Retail,Enterprise,APAC,2024-09-16,active,,8885,Drew Doherty,drew.doherty@fernwoodretail.com
+ACC-00232,Meridian Health Group,Enterprise,UK & Ireland,2025-07-06,active,,7621,Quinn Whitfield,quinn.whitfield@meridianhealthgroup.com
+ACC-00233,Cobalt Energy,Standard,UK & Ireland,2024-07-28,active,,1682,Avery Fenwick,avery.fenwick@cobaltenergy.com
+ACC-00234,Westbrook Robotics,Standard,North America,2026-01-13,active,,1785,Quinn Whitfield,quinn.whitfield@westbrookrobotics.com
+ACC-00235,Palefire Retail,Standard,North America,2024-11-27,active,,1416,Sam Pemberton,sam.pemberton@palefireretail.com
+ACC-00236,Westbrook Media,Enterprise,UK & Ireland,2025-01-11,active,,5287,Casey Hargrove,casey.hargrove@westbrookmedia.com
+ACC-00237,Palefire Retail,Enterprise,EMEA,2024-11-06,active,,2609,Jordan Fenwick,jordan.fenwick@palefireretail.com
+ACC-00238,Driftwood & Co,Standard,North America,2025-03-13,active,,2096,Jamie Castellan,jamie.castellan@driftwoodco.com
+ACC-00239,Meridian Robotics,Self-serve,EMEA,2026-09-03,active,,309,Reese Hargrove,reese.hargrove@meridianrobotics.com
+ACC-00240,Westbrook Retail,Enterprise,EMEA,2024-07-21,active,,2501,Taylor Bennett,taylor.bennett@westbrookretail.com
+ACC-00241,Hollowgate Analytics,Self-serve,LATAM,2025-03-28,active,,411,Rowan Whitfield,rowan.whitfield@hollowgateanalytics.com
+ACC-00242,Ridgeline Freight,Standard,APAC,2026-09-14,active,,2045,Jamie Sinclair,jamie.sinclair@ridgelinefreight.com
+ACC-00243,Kestrel Robotics,Standard,EMEA,2025-07-06,active,,492,Riley Lowell,riley.lowell@kestrelrobotics.com
+ACC-00244,Driftwood Media,Standard,APAC,2026-05-17,active,,1195,Jordan Castellan,jordan.castellan@driftwoodmedia.com
+ACC-00245,Kestrel Health Group,Self-serve,APAC,2026-09-08,active,,206,Riley Sinclair,riley.sinclair@kestrelhealthgroup.com
+ACC-00246,Ridgeline Energy,Enterprise,North America,2026-07-31,active,,6269,Jamie Harper,jamie.harper@ridgelineenergy.com
+ACC-00247,Fernwood Media,Self-serve,APAC,2026-11-11,active,,373,Morgan Whitfield,morgan.whitfield@fernwoodmedia.com
+ACC-00248,Northwind Freight,Enterprise,North America,2025-04-27,active,,6459,Alex Sinclair,alex.sinclair@northwindfreight.com
+ACC-00249,Hollowgate Robotics,Standard,LATAM,2024-12-07,active,,1961,Reese Sinclair,reese.sinclair@hollowgaterobotics.com
+ACC-00250,Meridian Partners,Enterprise,APAC,2026-11-13,active,,2174,Alex Fenwick,alex.fenwick@meridianpartners.com
+ACC-00251,Palefire Analytics,Self-serve,EMEA,2026-05-28,active,,427,Taylor Bennett,taylor.bennett@palefireanalytics.com
+ACC-00252,Cobalt Retail,New customers,UK & Ireland,2024-12-11,active,,286,Harper Ashworth,harper.ashworth@cobaltretail.com
+ACC-00253,Aurora Partners,Standard,North America,2026-02-15,active,,985,Alex Fenwick,alex.fenwick@aurorapartners.com
+ACC-00254,Kestrel Freight,Self-serve,APAC,2026-01-01,active,,426,Harper Fenwick,harper.fenwick@kestrelfreight.com
+ACC-00255,Amberlight Freight,New customers,EMEA,2025-01-01,churned,2026-10-17,254,Elliot Castellan,elliot.castellan@amberlightfreight.com
+ACC-00256,Hartley Media,Self-serve,North America,2025-06-29,active,,125,Jamie Sinclair,jamie.sinclair@hartleymedia.com
+ACC-00257,Cobalt Logistics,Self-serve,North America,2025-11-15,active,,354,Rowan Lowell,rowan.lowell@cobaltlogistics.com
+ACC-00258,Ridgeline Retail,Self-serve,APAC,2026-07-12,active,,325,Taylor Castellan,taylor.castellan@ridgelineretail.com
+ACC-00259,Kestrel Studio,Enterprise,UK & Ireland,2026-07-13,active,,2615,Rowan Lowell,rowan.lowell@kestrelstudio.com
+ACC-00260,Amberlight Energy,Self-serve,APAC,2026-05-03,active,,110,Jamie Carver,jamie.carver@amberlightenergy.com
+ACC-00261,Solace Media,Enterprise,North America,2026-06-24,active,,8434,Reese Hargrove,reese.hargrove@solacemedia.com
+ACC-00262,Palefire Studio,Standard,North America,2025-04-20,active,,672,Sam Ashworth,sam.ashworth@palefirestudio.com
+ACC-00263,Northwind Studio,Self-serve,LATAM,2026-09-22,active,,176,Harper Lowell,harper.lowell@northwindstudio.com
+ACC-00264,Aurora Analytics,Self-serve,APAC,2024-11-28,active,,328,Avery Sinclair,avery.sinclair@auroraanalytics.com
+ACC-00265,Palefire Media,Self-serve,APAC,2026-07-16,active,,398,Rowan Doherty,rowan.doherty@palefiremedia.com
+ACC-00266,Thornbury Energy,Self-serve,North America,2026-01-25,active,,160,Sam Pemberton,sam.pemberton@thornburyenergy.com
+ACC-00267,Bluepeak Media,Self-serve,APAC,2024-10-04,active,,179,Rowan Hargrove,rowan.hargrove@bluepeakmedia.com
+ACC-00268,Solace & Co,Standard,APAC,2025-09-10,active,,1843,Sam Castellan,sam.castellan@solaceco.com
+ACC-00269,Amberlight Logistics,Standard,North America,2026-01-27,active,,1125,Jamie Castellan,jamie.castellan@amberlightlogistics.com
+ACC-00270,Amberlight Labs,Standard,UK & Ireland,2025-12-14,churned,2026-08-25,1948,Elliot Doherty,elliot.doherty@amberlightlabs.com
+ACC-00271,Palefire Labs,Enterprise,UK & Ireland,2025-12-30,active,,2959,Jordan Ashworth,jordan.ashworth@palefirelabs.com
+ACC-00272,Kestrel Health Group,New customers,UK & Ireland,2026-06-19,active,,169,Jordan Castellan,jordan.castellan@kestrelhealthgroup.com
+ACC-00273,Hollowgate Logistics,Self-serve,UK & Ireland,2025-12-16,active,,286,Morgan Sinclair,morgan.sinclair@hollowgatelogistics.com
+ACC-00274,Meridian Health Group,New customers,UK & Ireland,2024-10-14,active,,155,Sam Pemberton,sam.pemberton@meridianhealthgroup.com
+ACC-00275,Palefire Analytics,Standard,North America,2025-12-29,active,,1779,Casey Bennett,casey.bennett@palefireanalytics.com
+ACC-00276,Palefire Logistics,Standard,APAC,2026-07-12,active,,1280,Elliot Castellan,elliot.castellan@palefirelogistics.com
+ACC-00277,Amberlight Logistics,Standard,EMEA,2025-07-23,active,,2059,Quinn Bennett,quinn.bennett@amberlightlogistics.com
+ACC-00278,Cobalt Media,Self-serve,LATAM,2025-05-09,active,,102,Harper Ashworth,harper.ashworth@cobaltmedia.com
+ACC-00279,Solace Partners,Standard,North America,2026-05-02,active,,1814,Rowan Hargrove,rowan.hargrove@solacepartners.com
+ACC-00280,Hartley Freight,Enterprise,North America,2026-02-22,active,,3571,Elliot Castellan,elliot.castellan@hartleyfreight.com
+ACC-00281,Cobalt Robotics,Self-serve,APAC,2026-01-10,active,,167,Sam Lowell,sam.lowell@cobaltrobotics.com
+ACC-00282,Aurora Energy,Enterprise,LATAM,2026-10-12,active,,7952,Reese Carver,reese.carver@auroraenergy.com
+ACC-00283,Palefire & Co,Self-serve,EMEA,2025-04-08,active,,93,Reese Carver,reese.carver@palefireco.com
+ACC-00284,Solace Studio,Enterprise,EMEA,2026-05-19,churned,2026-09-04,8631,Casey Sinclair,casey.sinclair@solacestudio.com
+ACC-00285,Meridian Partners,Self-serve,LATAM,2026-01-30,active,,225,Drew Harper,drew.harper@meridianpartners.com
+ACC-00286,Thornbury Freight,Standard,APAC,2024-08-28,active,,1584,Riley Doherty,riley.doherty@thornburyfreight.com
+ACC-00287,Fernwood Health Group,Standard,EMEA,2026-07-31,active,,1688,Taylor Carver,taylor.carver@fernwoodhealthgroup.com
+ACC-00288,Fernwood Partners,Self-serve,APAC,2026-06-17,active,,257,Elliot Lowell,elliot.lowell@fernwoodpartners.com
+ACC-00289,Meridian Energy,Standard,APAC,2025-01-07,active,,479,Quinn Sinclair,quinn.sinclair@meridianenergy.com
+ACC-00290,Westbrook Studio,Standard,UK & Ireland,2026-02-26,active,,632,Reese Bennett,reese.bennett@westbrookstudio.com
+ACC-00291,Driftwood Retail,Self-serve,LATAM,2025-01-08,active,,162,Riley Fenwick,riley.fenwick@driftwoodretail.com
+ACC-00292,Driftwood Partners,Standard,North America,2026-09-22,active,,1803,Sam Lowell,sam.lowell@driftwoodpartners.com
+ACC-00293,Aurora & Co,Self-serve,LATAM,2024-10-08,active,,367,Harper Doherty,harper.doherty@auroraco.com
+ACC-00294,Amberlight Health Group,Self-serve,UK & Ireland,2025-09-04,churned,2026-10-23,307,Jamie Bennett,jamie.bennett@amberlighthealthgroup.com
+ACC-00295,Aurora Studio,New customers,UK & Ireland,2025-04-13,active,,197,Reese Whitfield,reese.whitfield@aurorastudio.com
+ACC-00296,Westbrook Media,Self-serve,EMEA,2026-04-18,active,,370,Jamie Lowell,jamie.lowell@westbrookmedia.com
+ACC-00297,Hollowgate Partners,Enterprise,APAC,2025-01-22,active,,3331,Avery Carver,avery.carver@hollowgatepartners.com
+ACC-00298,Driftwood Retail,Self-serve,LATAM,2025-11-19,active,,403,Alex Castellan,alex.castellan@driftwoodretail.com
+ACC-00299,Hartley Studio,Self-serve,UK & Ireland,2026-07-04,active,,209,Quinn Pemberton,quinn.pemberton@hartleystudio.com
+ACC-00300,Cobalt Labs,Self-serve,APAC,2026-09-11,active,,234,Casey Sinclair,casey.sinclair@cobaltlabs.com
+ACC-00301,Cobalt & Co,Standard,APAC,2024-12-13,active,,1204,Morgan Castellan,morgan.castellan@cobaltco.com
+ACC-00302,Aurora Logistics,Standard,UK & Ireland,2026-11-11,active,,1324,Riley Doherty,riley.doherty@auroralogistics.com
+ACC-00303,Amberlight Partners,New customers,UK & Ireland,2025-04-28,active,,119,Morgan Castellan,morgan.castellan@amberlightpartners.com
+ACC-00304,Ridgeline & Co,Standard,APAC,2026-08-27,active,,2028,Taylor Ashworth,taylor.ashworth@ridgelineco.com
+ACC-00305,Thornbury Robotics,Standard,North America,2026-02-01,active,,1777,Reese Doherty,reese.doherty@thornburyrobotics.com
+ACC-00306,Aurora Studio,Standard,EMEA,2025-12-12,active,,1985,Taylor Whitfield,taylor.whitfield@aurorastudio.com
+ACC-00307,Amberlight Partners,New customers,LATAM,2026-05-10,churned,2026-06-30,118,Drew Lowell,drew.lowell@amberlightpartners.com
+ACC-00308,Hollowgate Analytics,Standard,LATAM,2025-04-18,active,,827,Alex Ashworth,alex.ashworth@hollowgateanalytics.com
+ACC-00309,Thornbury Energy,Enterprise,North America,2026-09-22,active,,5240,Riley Pemberton,riley.pemberton@thornburyenergy.com
+ACC-00310,Palefire Energy,Enterprise,UK & Ireland,2024-10-08,active,,7509,Riley Harper,riley.harper@palefireenergy.com
+ACC-00311,Cobalt Labs,Standard,APAC,2024-12-06,active,,1840,Alex Sinclair,alex.sinclair@cobaltlabs.com
+ACC-00312,Aurora Retail,Enterprise,North America,2024-07-26,active,,3360,Alex Ashworth,alex.ashworth@auroraretail.com
+ACC-00313,Kestrel Robotics,New customers,North America,2025-11-28,active,,185,Quinn Harper,quinn.harper@kestrelrobotics.com
+ACC-00314,Aurora Media,Standard,APAC,2026-07-18,active,,1083,Casey Lowell,casey.lowell@auroramedia.com
+ACC-00315,Amberlight Robotics,Self-serve,APAC,2026-02-26,active,,326,Harper Castellan,harper.castellan@amberlightrobotics.com
+ACC-00316,Cobalt Freight,Standard,LATAM,2025-05-09,active,,702,Casey Pemberton,casey.pemberton@cobaltfreight.com
+ACC-00317,Ridgeline Media,Enterprise,APAC,2025-09-09,active,,4081,Rowan Whitfield,rowan.whitfield@ridgelinemedia.com
+ACC-00318,Solace Health Group,New customers,APAC,2025-07-16,churned,2026-07-26,191,Elliot Fenwick,elliot.fenwick@solacehealthgroup.com
+ACC-00319,Thornbury Partners,Self-serve,APAC,2025-01-28,active,,177,Alex Castellan,alex.castellan@thornburypartners.com
+ACC-00320,Fernwood Health Group,Standard,EMEA,2025-01-16,active,,836,Jamie Pemberton,jamie.pemberton@fernwoodhealthgroup.com
+ACC-00321,Ridgeline Health Group,Self-serve,APAC,2025-11-02,active,,191,Jordan Doherty,jordan.doherty@ridgelinehealthgroup.com
+ACC-00322,Kestrel Partners,Self-serve,APAC,2026-11-01,active,,262,Elliot Bennett,elliot.bennett@kestrelpartners.com
+ACC-00323,Ridgeline & Co,Enterprise,LATAM,2025-11-14,active,,7807,Casey Carver,casey.carver@ridgelineco.com
+ACC-00324,Kestrel Media,Self-serve,APAC,2024-07-10,churned,2026-07-06,450,Drew Whitfield,drew.whitfield@kestrelmedia.com
+ACC-00325,Meridian Labs,Self-serve,UK & Ireland,2024-06-30,active,,162,Quinn Bennett,quinn.bennett@meridianlabs.com
+ACC-00326,Bluepeak Labs,New customers,APAC,2026-02-12,active,,254,Morgan Carver,morgan.carver@bluepeaklabs.com
+ACC-00327,Thornbury Studio,Self-serve,UK & Ireland,2024-12-18,active,,375,Alex Bennett,alex.bennett@thornburystudio.com
+ACC-00328,Kestrel Health Group,Standard,EMEA,2025-09-22,churned,2026-07-07,711,Taylor Doherty,taylor.doherty@kestrelhealthgroup.com
+ACC-00329,Amberlight Robotics,Standard,EMEA,2026-02-08,active,,786,Avery Carver,avery.carver@amberlightrobotics.com
+ACC-00330,Ridgeline Robotics,Standard,North America,2026-06-10,active,,779,Taylor Harper,taylor.harper@ridgelinerobotics.com
+ACC-00331,Hollowgate Health Group,Self-serve,EMEA,2026-10-03,active,,297,Rowan Fenwick,rowan.fenwick@hollowgatehealthgroup.com
+ACC-00332,Fernwood Logistics,Standard,LATAM,2024-10-14,active,,792,Casey Harper,casey.harper@fernwoodlogistics.com
+ACC-00333,Solace Analytics,Enterprise,LATAM,2024-08-22,active,,6125,Quinn Ashworth,quinn.ashworth@solaceanalytics.com
+ACC-00334,Westbrook Energy,New customers,EMEA,2025-10-29,active,,243,Casey Castellan,casey.castellan@westbrookenergy.com
+ACC-00335,Thornbury Media,New customers,APAC,2026-01-23,active,,149,Drew Doherty,drew.doherty@thornburymedia.com
+ACC-00336,Northwind Analytics,Self-serve,APAC,2025-09-21,active,,299,Rowan Doherty,rowan.doherty@northwindanalytics.com
+ACC-00337,Thornbury Freight,Standard,APAC,2025-04-24,active,,1579,Elliot Lowell,elliot.lowell@thornburyfreight.com
+ACC-00338,Kestrel Partners,Enterprise,LATAM,2024-07-02,active,,7380,Avery Bennett,avery.bennett@kestrelpartners.com
+ACC-00339,Westbrook Logistics,Self-serve,LATAM,2025-05-22,active,,407,Riley Ashworth,riley.ashworth@westbrooklogistics.com
+ACC-00340,Meridian Analytics,Standard,North America,2026-06-17,active,,1022,Rowan Pemberton,rowan.pemberton@meridiananalytics.com
+ACC-00341,Amberlight Robotics,New customers,North America,2026-02-05,active,,257,Taylor Sinclair,taylor.sinclair@amberlightrobotics.com
+ACC-00342,Aurora Freight,Enterprise,APAC,2024-07-29,active,,2458,Casey Carver,casey.carver@aurorafreight.com
+ACC-00343,Westbrook Studio,New customers,APAC,2025-11-24,active,,298,Avery Doherty,avery.doherty@westbrookstudio.com
+ACC-00344,Thornbury Retail,Enterprise,APAC,2025-08-04,active,,4859,Rowan Castellan,rowan.castellan@thornburyretail.com
+ACC-00345,Amberlight Retail,New customers,APAC,2025-05-23,active,,251,Elliot Sinclair,elliot.sinclair@amberlightretail.com
+ACC-00346,Amberlight Logistics,Self-serve,APAC,2024-09-05,active,,337,Jordan Pemberton,jordan.pemberton@amberlightlogistics.com
+ACC-00347,Hollowgate & Co,Standard,APAC,2026-09-04,active,,1189,Quinn Ashworth,quinn.ashworth@hollowgateco.com
+ACC-00348,Hollowgate Analytics,New customers,EMEA,2026-01-20,churned,2026-06-09,217,Rowan Pemberton,rowan.pemberton@hollowgateanalytics.com
+ACC-00349,Solace Logistics,Self-serve,APAC,2026-10-20,active,,421,Casey Bennett,casey.bennett@solacelogistics.com
+ACC-00350,Solace Studio,Standard,LATAM,2026-08-07,active,,1584,Morgan Sinclair,morgan.sinclair@solacestudio.com
+ACC-00351,Thornbury Analytics,Standard,EMEA,2024-08-21,active,,1042,Morgan Carver,morgan.carver@thornburyanalytics.com
+ACC-00352,Amberlight Analytics,Standard,North America,2024-12-05,active,,1549,Riley Whitfield,riley.whitfield@amberlightanalytics.com
+ACC-00353,Kestrel Retail,Standard,LATAM,2026-08-23,active,,1514,Morgan Harper,morgan.harper@kestrelretail.com
+ACC-00354,Fernwood Media,Standard,LATAM,2026-03-05,active,,1255,Quinn Ashworth,quinn.ashworth@fernwoodmedia.com
+ACC-00355,Westbrook Labs,Self-serve,APAC,2026-04-02,active,,341,Alex Hargrove,alex.hargrove@westbrooklabs.com
+ACC-00356,Fernwood Analytics,Standard,North America,2025-09-15,active,,1082,Riley Sinclair,riley.sinclair@fernwoodanalytics.com
+ACC-00357,Palefire Energy,Enterprise,LATAM,2024-10-26,active,,5574,Avery Hargrove,avery.hargrove@palefireenergy.com
+ACC-00358,Driftwood & Co,Standard,EMEA,2024-10-07,churned,2026-10-24,429,Avery Hargrove,avery.hargrove@driftwoodco.com
+ACC-00359,Fernwood Analytics,Self-serve,UK & Ireland,2025-02-14,active,,345,Rowan Ashworth,rowan.ashworth@fernwoodanalytics.com
+ACC-00360,Cobalt Energy,Standard,North America,2024-07-10,active,,1412,Avery Ashworth,avery.ashworth@cobaltenergy.com
+ACC-00361,Amberlight Analytics,Enterprise,EMEA,2025-02-04,active,,5944,Rowan Carver,rowan.carver@amberlightanalytics.com
+ACC-00362,Hartley Energy,Self-serve,UK & Ireland,2025-03-16,active,,91,Drew Fenwick,drew.fenwick@hartleyenergy.com
+ACC-00363,Palefire Health Group,Enterprise,LATAM,2026-11-09,active,,4816,Rowan Pemberton,rowan.pemberton@palefirehealthgroup.com
+ACC-00364,Thornbury Labs,New customers,APAC,2025-01-04,active,,100,Casey Lowell,casey.lowell@thornburylabs.com
+ACC-00365,Westbrook Media,Self-serve,APAC,2024-11-30,active,,310,Rowan Lowell,rowan.lowell@westbrookmedia.com
+ACC-00366,Hartley & Co,Standard,North America,2025-03-17,active,,759,Sam Doherty,sam.doherty@hartleyco.com
+ACC-00367,Thornbury Partners,Enterprise,UK & Ireland,2025-10-03,active,,3638,Taylor Whitfield,taylor.whitfield@thornburypartners.com
+ACC-00368,Ridgeline Studio,Self-serve,APAC,2024-12-08,active,,91,Jordan Bennett,jordan.bennett@ridgelinestudio.com
+ACC-00369,Amberlight Robotics,Self-serve,APAC,2025-07-26,active,,175,Jamie Hargrove,jamie.hargrove@amberlightrobotics.com
+ACC-00370,Ridgeline Media,Self-serve,North America,2026-07-24,active,,172,Drew Sinclair,drew.sinclair@ridgelinemedia.com
+ACC-00371,Northwind Media,Standard,APAC,2025-04-09,active,,602,Avery Whitfield,avery.whitfield@northwindmedia.com
+ACC-00372,Ridgeline Energy,Standard,APAC,2026-11-10,active,,1926,Morgan Whitfield,morgan.whitfield@ridgelineenergy.com
+ACC-00373,Westbrook Energy,Standard,UK & Ireland,2025-12-23,active,,587,Reese Castellan,reese.castellan@westbrookenergy.com
+ACC-00374,Northwind Labs,Self-serve,APAC,2026-02-24,churned,2026-06-05,415,Avery Fenwick,avery.fenwick@northwindlabs.com
+ACC-00375,Thornbury Health Group,Standard,LATAM,2025-12-16,active,,446,Harper Lowell,harper.lowell@thornburyhealthgroup.com
+ACC-00376,Driftwood Logistics,Self-serve,EMEA,2025-05-26,churned,2026-07-25,170,Riley Bennett,riley.bennett@driftwoodlogistics.com
+ACC-00377,Westbrook Freight,Enterprise,APAC,2025-02-13,active,,5946,Riley Whitfield,riley.whitfield@westbrookfreight.com
+ACC-00378,Westbrook Labs,Standard,APAC,2026-02-19,active,,748,Reese Doherty,reese.doherty@westbrooklabs.com
+ACC-00379,Westbrook Logistics,Standard,LATAM,2026-02-01,churned,2026-09-30,630,Elliot Hargrove,elliot.hargrove@westbrooklogistics.com
+ACC-00380,Westbrook Retail,Enterprise,UK & Ireland,2026-04-25,active,,9040,Alex Pemberton,alex.pemberton@westbrookretail.com
+ACC-00381,Meridian & Co,Self-serve,North America,2025-12-02,active,,287,Sam Castellan,sam.castellan@meridianco.com
+ACC-00382,Cobalt Robotics,Self-serve,UK & Ireland,2024-08-18,active,,305,Sam Pemberton,sam.pemberton@cobaltrobotics.com
+ACC-00383,Palefire Logistics,New customers,North America,2026-10-12,active,,240,Jamie Sinclair,jamie.sinclair@palefirelogistics.com
+ACC-00384,Hollowgate Robotics,Standard,North America,2025-11-19,active,,1686,Rowan Carver,rowan.carver@hollowgaterobotics.com
+ACC-00385,Driftwood Retail,Standard,UK & Ireland,2025-04-01,active,,840,Reese Hargrove,reese.hargrove@driftwoodretail.com
+ACC-00386,Fernwood Robotics,Self-serve,UK & Ireland,2026-01-27,active,,414,Rowan Castellan,rowan.castellan@fernwoodrobotics.com
+ACC-00387,Solace & Co,Standard,UK & Ireland,2025-04-16,active,,1860,Jamie Fenwick,jamie.fenwick@solaceco.com
+ACC-00388,Kestrel Retail,Self-serve,UK & Ireland,2026-03-16,active,,320,Taylor Lowell,taylor.lowell@kestrelretail.com
+ACC-00389,Cobalt Partners,Self-serve,APAC,2024-09-22,active,,185,Elliot Whitfield,elliot.whitfield@cobaltpartners.com
+ACC-00390,Hartley Analytics,Standard,APAC,2025-08-06,active,,1838,Avery Whitfield,avery.whitfield@hartleyanalytics.com
+ACC-00391,Bluepeak Studio,Self-serve,UK & Ireland,2024-10-23,active,,314,Harper Lowell,harper.lowell@bluepeakstudio.com
+ACC-00392,Hollowgate Robotics,Enterprise,North America,2026-07-30,active,,4925,Taylor Ashworth,taylor.ashworth@hollowgaterobotics.com
+ACC-00393,Bluepeak Analytics,Enterprise,APAC,2025-06-07,active,,2024,Casey Fenwick,casey.fenwick@bluepeakanalytics.com
+ACC-00394,Fernwood Health Group,Self-serve,North America,2024-12-14,active,,289,Sam Bennett,sam.bennett@fernwoodhealthgroup.com
+ACC-00395,Meridian Retail,Self-serve,LATAM,2025-10-05,active,,422,Rowan Pemberton,rowan.pemberton@meridianretail.com
+ACC-00396,Westbrook Media,Standard,North America,2025-09-15,active,,1363,Harper Whitfield,harper.whitfield@westbrookmedia.com
+ACC-00397,Bluepeak Media,Standard,North America,2026-03-08,active,,858,Sam Whitfield,sam.whitfield@bluepeakmedia.com
+ACC-00398,Fernwood Partners,Standard,EMEA,2025-10-22,active,,1627,Taylor Whitfield,taylor.whitfield@fernwoodpartners.com
+ACC-00399,Driftwood Robotics,Self-serve,North America,2026-01-16,active,,448,Casey Hargrove,casey.hargrove@driftwoodrobotics.com
+ACC-00400,Cobalt Retail,Standard,EMEA,2026-01-15,active,,2042,Rowan Bennett,rowan.bennett@cobaltretail.com
+ACC-00401,Thornbury Labs,Standard,EMEA,2025-12-12,active,,1199,Casey Hargrove,casey.hargrove@thornburylabs.com
+ACC-00402,Westbrook Freight,Self-serve,North America,2025-04-11,active,,402,Taylor Whitfield,taylor.whitfield@westbrookfreight.com
+ACC-00403,Amberlight Energy,Enterprise,North America,2025-07-14,active,,8149,Casey Harper,casey.harper@amberlightenergy.com
+ACC-00404,Cobalt Robotics,Enterprise,UK & Ireland,2026-02-25,active,,4491,Alex Hargrove,alex.hargrove@cobaltrobotics.com
+ACC-00405,Ridgeline Freight,Self-serve,UK & Ireland,2024-08-22,active,,403,Morgan Pemberton,morgan.pemberton@ridgelinefreight.com
+ACC-00406,Cobalt Energy,Standard,North America,2026-01-20,active,,832,Morgan Harper,morgan.harper@cobaltenergy.com
+ACC-00407,Hartley Freight,Enterprise,APAC,2025-04-16,active,,9624,Drew Whitfield,drew.whitfield@hartleyfreight.com
+ACC-00408,Meridian Analytics,Self-serve,North America,2026-11-15,active,,280,Sam Bennett,sam.bennett@meridiananalytics.com
+ACC-00409,Thornbury Studio,Self-serve,North America,2025-12-22,active,,448,Reese Doherty,reese.doherty@thornburystudio.com
+ACC-00410,Thornbury Health Group,Standard,APAC,2026-09-16,active,,912,Morgan Carver,morgan.carver@thornburyhealthgroup.com
+ACC-00411,Westbrook Studio,Standard,UK & Ireland,2025-09-16,active,,812,Sam Harper,sam.harper@westbrookstudio.com
+ACC-00412,Amberlight Robotics,New customers,APAC,2024-09-13,churned,2026-08-06,91,Taylor Doherty,taylor.doherty@amberlightrobotics.com
+ACC-00413,Fernwood Media,Standard,EMEA,2024-08-25,active,,657,Reese Harper,reese.harper@fernwoodmedia.com
+ACC-00414,Bluepeak & Co,Self-serve,EMEA,2026-09-10,active,,215,Reese Lowell,reese.lowell@bluepeakco.com
+ACC-00415,Kestrel Partners,Enterprise,EMEA,2024-12-15,active,,4125,Quinn Carver,quinn.carver@kestrelpartners.com
+ACC-00416,Kestrel Energy,Standard,UK & Ireland,2024-09-25,active,,1937,Jordan Sinclair,jordan.sinclair@kestrelenergy.com
+ACC-00417,Solace Studio,Enterprise,EMEA,2025-01-06,active,,3625,Drew Castellan,drew.castellan@solacestudio.com
+ACC-00418,Westbrook Health Group,Self-serve,LATAM,2025-10-04,active,,391,Elliot Doherty,elliot.doherty@westbrookhealthgroup.com
+ACC-00419,Fernwood Analytics,Standard,UK & Ireland,2025-06-27,active,,1532,Sam Fenwick,sam.fenwick@fernwoodanalytics.com
+ACC-00420,Solace & Co,Enterprise,APAC,2024-11-13,active,,9007,Elliot Harper,elliot.harper@solaceco.com
+ACC-00421,Cobalt Freight,Enterprise,UK & Ireland,2026-11-04,active,,4660,Avery Lowell,avery.lowell@cobaltfreight.com
+ACC-00422,Aurora Health Group,Self-serve,UK & Ireland,2025-08-01,churned,2026-10-14,193,Riley Doherty,riley.doherty@aurorahealthgroup.com
+ACC-00423,Palefire Partners,Standard,LATAM,2024-11-10,active,,1160,Reese Sinclair,reese.sinclair@palefirepartners.com
+ACC-00424,Aurora Partners,Standard,APAC,2026-01-25,active,,493,Harper Ashworth,harper.ashworth@aurorapartners.com
+ACC-00425,Northwind Logistics,Standard,UK & Ireland,2026-05-17,active,,2180,Alex Ashworth,alex.ashworth@northwindlogistics.com
+ACC-00426,Amberlight Freight,Self-serve,LATAM,2026-05-17,active,,104,Avery Harper,avery.harper@amberlightfreight.com
+ACC-00427,Northwind & Co,Self-serve,APAC,2025-04-02,active,,304,Rowan Sinclair,rowan.sinclair@northwindco.com
+ACC-00428,Amberlight Logistics,New customers,APAC,2024-11-04,active,,165,Elliot Hargrove,elliot.hargrove@amberlightlogistics.com
+ACC-00429,Bluepeak Robotics,Self-serve,APAC,2024-11-20,active,,225,Sam Fenwick,sam.fenwick@bluepeakrobotics.com
+ACC-00430,Hartley Logistics,Enterprise,North America,2024-11-22,active,,6621,Rowan Sinclair,rowan.sinclair@hartleylogistics.com
+ACC-00431,Northwind Freight,Self-serve,LATAM,2024-12-13,active,,237,Sam Whitfield,sam.whitfield@northwindfreight.com
+ACC-00432,Hartley Retail,New customers,LATAM,2024-08-03,active,,223,Rowan Sinclair,rowan.sinclair@hartleyretail.com
+ACC-00433,Hollowgate Freight,New customers,APAC,2026-06-16,active,,147,Jamie Doherty,jamie.doherty@hollowgatefreight.com
+ACC-00434,Westbrook Health Group,Self-serve,LATAM,2025-08-06,active,,154,Reese Castellan,reese.castellan@westbrookhealthgroup.com
+ACC-00435,Northwind Labs,Standard,UK & Ireland,2026-10-15,active,,1751,Sam Castellan,sam.castellan@northwindlabs.com
+ACC-00436,Cobalt Partners,Self-serve,North America,2024-09-21,active,,324,Harper Carver,harper.carver@cobaltpartners.com
+ACC-00437,Ridgeline Robotics,Standard,APAC,2024-09-03,active,,1943,Morgan Whitfield,morgan.whitfield@ridgelinerobotics.com
+ACC-00438,Ridgeline Media,Standard,EMEA,2025-11-19,active,,1305,Alex Sinclair,alex.sinclair@ridgelinemedia.com
+ACC-00439,Amberlight Logistics,New customers,EMEA,2026-09-21,active,,204,Avery Lowell,avery.lowell@amberlightlogistics.com
+ACC-00440,Aurora Studio,Standard,UK & Ireland,2024-08-05,active,,2056,Casey Carver,casey.carver@aurorastudio.com
+ACC-00441,Westbrook Labs,Standard,APAC,2026-07-21,active,,723,Reese Ashworth,reese.ashworth@westbrooklabs.com
+ACC-00442,Bluepeak Analytics,Standard,APAC,2026-11-01,active,,475,Elliot Ashworth,elliot.ashworth@bluepeakanalytics.com
+ACC-00443,Northwind Media,Self-serve,EMEA,2025-01-02,active,,288,Jamie Bennett,jamie.bennett@northwindmedia.com
+ACC-00444,Palefire Retail,Standard,EMEA,2025-12-07,active,,1023,Jordan Sinclair,jordan.sinclair@palefireretail.com
+ACC-00445,Aurora Health Group,Self-serve,North America,2026-10-20,active,,385,Rowan Harper,rowan.harper@aurorahealthgroup.com
+ACC-00446,Hartley Media,Standard,LATAM,2025-03-18,active,,1403,Drew Sinclair,drew.sinclair@hartleymedia.com
+ACC-00447,Thornbury & Co,Standard,EMEA,2025-08-14,active,,1427,Sam Fenwick,sam.fenwick@thornburyco.com
+ACC-00448,Driftwood Studio,New customers,EMEA,2024-11-18,active,,261,Alex Doherty,alex.doherty@driftwoodstudio.com
+ACC-00449,Fernwood Partners,Enterprise,EMEA,2026-04-19,active,,4989,Taylor Whitfield,taylor.whitfield@fernwoodpartners.com
+ACC-00450,Ridgeline Retail,Enterprise,North America,2025-01-27,active,,5829,Riley Carver,riley.carver@ridgelineretail.com
+ACC-00451,Palefire Media,Enterprise,North America,2025-08-16,active,,7816,Rowan Sinclair,rowan.sinclair@palefiremedia.com
+ACC-00452,Aurora Logistics,Enterprise,APAC,2026-04-09,active,,1849,Taylor Lowell,taylor.lowell@auroralogistics.com
+ACC-00453,Cobalt Partners,Enterprise,EMEA,2025-08-06,active,,8878,Jordan Sinclair,jordan.sinclair@cobaltpartners.com
+ACC-00454,Amberlight Media,Standard,North America,2024-08-10,active,,743,Reese Ashworth,reese.ashworth@amberlightmedia.com
+ACC-00455,Thornbury Energy,New customers,APAC,2025-12-13,active,,83,Sam Lowell,sam.lowell@thornburyenergy.com
+ACC-00456,Meridian Partners,Enterprise,LATAM,2026-02-12,active,,7637,Riley Carver,riley.carver@meridianpartners.com
+ACC-00457,Thornbury Freight,Self-serve,North America,2026-04-12,active,,391,Avery Harper,avery.harper@thornburyfreight.com
+ACC-00458,Westbrook Robotics,Self-serve,LATAM,2024-11-27,active,,85,Harper Whitfield,harper.whitfield@westbrookrobotics.com
+ACC-00459,Aurora Labs,Standard,APAC,2026-09-01,active,,1683,Elliot Whitfield,elliot.whitfield@auroralabs.com
+ACC-00460,Fernwood Freight,Standard,North America,2025-06-30,active,,1521,Drew Pemberton,drew.pemberton@fernwoodfreight.com
+ACC-00461,Kestrel & Co,Standard,UK & Ireland,2026-03-14,active,,1696,Jamie Doherty,jamie.doherty@kestrelco.com
+ACC-00462,Meridian Partners,Standard,UK & Ireland,2025-02-06,active,,645,Rowan Hargrove,rowan.hargrove@meridianpartners.com
+ACC-00463,Thornbury Health Group,Standard,LATAM,2025-03-03,active,,1132,Casey Bennett,casey.bennett@thornburyhealthgroup.com
+ACC-00464,Thornbury Robotics,New customers,UK & Ireland,2025-05-29,active,,167,Sam Pemberton,sam.pemberton@thornburyrobotics.com
+ACC-00465,Hartley Robotics,Self-serve,EMEA,2026-08-15,active,,420,Sam Doherty,sam.doherty@hartleyrobotics.com
+ACC-00466,Fernwood Robotics,Self-serve,APAC,2025-06-26,active,,438,Riley Bennett,riley.bennett@fernwoodrobotics.com
+ACC-00467,Solace Partners,New customers,APAC,2024-08-17,active,,239,Jordan Ashworth,jordan.ashworth@solacepartners.com
+ACC-00468,Ridgeline Retail,Self-serve,North America,2024-10-23,active,,424,Rowan Fenwick,rowan.fenwick@ridgelineretail.com
+ACC-00469,Westbrook Partners,Enterprise,LATAM,2025-03-31,active,,3457,Jamie Hargrove,jamie.hargrove@westbrookpartners.com
+ACC-00470,Northwind Media,New customers,EMEA,2025-07-16,churned,2026-06-22,129,Riley Harper,riley.harper@northwindmedia.com
+ACC-00471,Northwind Studio,Self-serve,EMEA,2025-07-28,active,,448,Riley Fenwick,riley.fenwick@northwindstudio.com
+ACC-00472,Meridian Freight,Standard,UK & Ireland,2026-10-13,active,,688,Morgan Hargrove,morgan.hargrove@meridianfreight.com
+ACC-00473,Westbrook Robotics,New customers,LATAM,2026-02-22,active,,258,Taylor Harper,taylor.harper@westbrookrobotics.com
+ACC-00474,Amberlight Labs,Self-serve,UK & Ireland,2026-05-14,churned,2026-08-14,356,Jordan Pemberton,jordan.pemberton@amberlightlabs.com
+ACC-00475,Fernwood Robotics,Standard,UK & Ireland,2025-09-09,active,,1171,Casey Pemberton,casey.pemberton@fernwoodrobotics.com
+ACC-00476,Amberlight Health Group,Standard,UK & Ireland,2025-12-08,active,,1330,Alex Pemberton,alex.pemberton@amberlighthealthgroup.com
+ACC-00477,Fernwood Partners,Self-serve,North America,2026-06-19,active,,429,Taylor Bennett,taylor.bennett@fernwoodpartners.com
+ACC-00478,Solace Freight,Enterprise,APAC,2026-05-13,active,,7825,Casey Whitfield,casey.whitfield@solacefreight.com
+ACC-00479,Bluepeak Robotics,Standard,APAC,2024-07-23,active,,994,Rowan Bennett,rowan.bennett@bluepeakrobotics.com
+ACC-00480,Fernwood & Co,Self-serve,EMEA,2025-03-18,active,,383,Morgan Harper,morgan.harper@fernwoodco.com
+ACC-00481,Bluepeak Media,Enterprise,APAC,2025-07-06,active,,4280,Elliot Hargrove,elliot.hargrove@bluepeakmedia.com
+ACC-00482,Solace Labs,Self-serve,North America,2026-07-04,active,,363,Jamie Fenwick,jamie.fenwick@solacelabs.com
+ACC-00483,Driftwood Studio,Standard,LATAM,2025-03-17,active,,1613,Drew Castellan,drew.castellan@driftwoodstudio.com
+ACC-00484,Ridgeline Labs,Self-serve,UK & Ireland,2025-09-13,active,,217,Sam Lowell,sam.lowell@ridgelinelabs.com
+ACC-00485,Northwind Robotics,New customers,North America,2025-05-04,active,,170,Morgan Doherty,morgan.doherty@northwindrobotics.com
+ACC-00486,Cobalt & Co,Standard,APAC,2026-09-21,active,,1079,Avery Fenwick,avery.fenwick@cobaltco.com
+ACC-00487,Amberlight & Co,Enterprise,LATAM,2025-10-05,active,,2366,Jamie Lowell,jamie.lowell@amberlightco.com
+ACC-00488,Fernwood Studio,Standard,UK & Ireland,2026-08-31,active,,711,Casey Castellan,casey.castellan@fernwoodstudio.com
+ACC-00489,Amberlight Energy,Self-serve,North America,2025-05-02,active,,353,Jordan Pemberton,jordan.pemberton@amberlightenergy.com
+ACC-00490,Amberlight Labs,Standard,North America,2025-12-18,active,,461,Jordan Sinclair,jordan.sinclair@amberlightlabs.com
+ACC-00491,Kestrel Logistics,Standard,UK & Ireland,2025-09-19,active,,1785,Sam Doherty,sam.doherty@kestrellogistics.com
+ACC-00492,Kestrel Media,Enterprise,UK & Ireland,2024-12-08,active,,2649,Casey Sinclair,casey.sinclair@kestrelmedia.com
+ACC-00493,Hollowgate Analytics,Enterprise,UK & Ireland,2025-05-25,active,,6477,Jordan Lowell,jordan.lowell@hollowgateanalytics.com
+ACC-00494,Amberlight Studio,Standard,LATAM,2026-09-09,active,,1833,Morgan Lowell,morgan.lowell@amberlightstudio.com
+ACC-00495,Driftwood Logistics,Standard,EMEA,2024-07-18,active,,554,Rowan Ashworth,rowan.ashworth@driftwoodlogistics.com
+ACC-00496,Palefire Retail,New customers,LATAM,2026-07-25,churned,2026-09-24,187,Reese Pemberton,reese.pemberton@palefireretail.com
+ACC-00497,Meridian Analytics,Standard,EMEA,2024-06-28,active,,630,Drew Carver,drew.carver@meridiananalytics.com
+ACC-00498,Thornbury Freight,Self-serve,LATAM,2026-06-12,churned,2026-07-01,136,Alex Carver,alex.carver@thornburyfreight.com
+ACC-00499,Palefire Analytics,New customers,UK & Ireland,2025-05-15,active,,200,Rowan Whitfield,rowan.whitfield@palefireanalytics.com
+ACC-00500,Cobalt Logistics,Standard,UK & Ireland,2026-01-31,active,,1724,Morgan Lowell,morgan.lowell@cobaltlogistics.com
+ACC-00501,Westbrook Retail,Enterprise,APAC,2025-01-15,active,,5076,Quinn Whitfield,quinn.whitfield@westbrookretail.com
+ACC-00502,Kestrel Media,Standard,LATAM,2024-11-14,active,,702,Reese Lowell,reese.lowell@kestrelmedia.com
+ACC-00503,Hartley & Co,Self-serve,LATAM,2026-09-05,churned,2026-10-05,223,Reese Sinclair,reese.sinclair@hartleyco.com
+ACC-00504,Bluepeak & Co,Self-serve,LATAM,2024-12-17,active,,115,Taylor Fenwick,taylor.fenwick@bluepeakco.com
+ACC-00505,Fernwood Health Group,Enterprise,UK & Ireland,2024-11-27,active,,7405,Avery Castellan,avery.castellan@fernwoodhealthgroup.com
+ACC-00506,Ridgeline Analytics,Enterprise,North America,2024-11-14,active,,2845,Elliot Sinclair,elliot.sinclair@ridgelineanalytics.com
+ACC-00507,Bluepeak Energy,Self-serve,LATAM,2024-07-29,active,,266,Jamie Ashworth,jamie.ashworth@bluepeakenergy.com
+ACC-00508,Cobalt Retail,Enterprise,APAC,2026-10-17,active,,5073,Reese Harper,reese.harper@cobaltretail.com
+ACC-00509,Meridian Media,Self-serve,APAC,2024-12-03,churned,2026-06-25,327,Elliot Bennett,elliot.bennett@meridianmedia.com
+ACC-00510,Northwind Studio,Standard,APAC,2025-06-07,active,,2117,Riley Ashworth,riley.ashworth@northwindstudio.com
+ACC-00511,Amberlight Retail,New customers,APAC,2024-07-18,active,,127,Jordan Fenwick,jordan.fenwick@amberlightretail.com
+ACC-00512,Cobalt Studio,Self-serve,LATAM,2025-05-24,active,,285,Riley Castellan,riley.castellan@cobaltstudio.com
+ACC-00513,Meridian Partners,Standard,APAC,2024-11-20,active,,727,Harper Pemberton,harper.pemberton@meridianpartners.com
+ACC-00514,Kestrel Partners,Standard,North America,2025-09-20,active,,404,Morgan Castellan,morgan.castellan@kestrelpartners.com
+ACC-00515,Thornbury Health Group,Self-serve,APAC,2024-10-29,active,,187,Avery Hargrove,avery.hargrove@thornburyhealthgroup.com
+ACC-00516,Bluepeak Labs,Self-serve,North America,2025-05-18,active,,133,Alex Harper,alex.harper@bluepeaklabs.com
+ACC-00517,Driftwood Studio,Standard,EMEA,2026-02-26,active,,480,Drew Castellan,drew.castellan@driftwoodstudio.com
+ACC-00518,Amberlight Health Group,New customers,North America,2026-11-12,active,,136,Harper Ashworth,harper.ashworth@amberlighthealthgroup.com
+ACC-00519,Bluepeak Retail,Self-serve,UK & Ireland,2026-10-24,active,,137,Jamie Ashworth,jamie.ashworth@bluepeakretail.com
+ACC-00520,Amberlight Logistics,Enterprise,APAC,2026-05-10,active,,7730,Taylor Doherty,taylor.doherty@amberlightlogistics.com
+ACC-00521,Kestrel Freight,New customers,UK & Ireland,2024-12-29,active,,276,Riley Sinclair,riley.sinclair@kestrelfreight.com
+ACC-00522,Hartley Retail,Enterprise,EMEA,2026-05-18,active,,2801,Elliot Ashworth,elliot.ashworth@hartleyretail.com
+ACC-00523,Hartley Partners,Standard,EMEA,2026-02-04,active,,1900,Taylor Pemberton,taylor.pemberton@hartleypartners.com
+ACC-00524,Northwind Health Group,Standard,LATAM,2024-07-07,churned,2026-06-25,889,Riley Doherty,riley.doherty@northwindhealthgroup.com
+ACC-00525,Driftwood Labs,Self-serve,EMEA,2025-09-01,active,,255,Elliot Pemberton,elliot.pemberton@driftwoodlabs.com
+ACC-00526,Solace Health Group,New customers,UK & Ireland,2025-03-26,active,,174,Jamie Whitfield,jamie.whitfield@solacehealthgroup.com
+ACC-00527,Westbrook Robotics,Standard,LATAM,2025-05-15,active,,1165,Taylor Ashworth,taylor.ashworth@westbrookrobotics.com
+ACC-00528,Kestrel Partners,Standard,EMEA,2025-10-24,active,,1845,Reese Ashworth,reese.ashworth@kestrelpartners.com
+ACC-00529,Bluepeak Logistics,Standard,EMEA,2026-10-06,active,,1965,Rowan Doherty,rowan.doherty@bluepeaklogistics.com
+ACC-00530,Hollowgate Analytics,Standard,North America,2025-07-03,active,,1090,Taylor Sinclair,taylor.sinclair@hollowgateanalytics.com
+ACC-00531,Amberlight & Co,New customers,EMEA,2026-02-01,active,,250,Rowan Harper,rowan.harper@amberlightco.com
+ACC-00532,Bluepeak & Co,New customers,LATAM,2025-09-20,churned,2026-05-31,122,Quinn Castellan,quinn.castellan@bluepeakco.com
+ACC-00533,Hartley Media,Self-serve,North America,2026-10-27,active,,128,Jordan Sinclair,jordan.sinclair@hartleymedia.com
+ACC-00534,Kestrel Media,Standard,North America,2026-09-28,active,,1997,Jamie Doherty,jamie.doherty@kestrelmedia.com
+ACC-00535,Bluepeak Health Group,Enterprise,North America,2024-11-01,active,,5089,Rowan Pemberton,rowan.pemberton@bluepeakhealthgroup.com
+ACC-00536,Palefire Freight,Self-serve,North America,2026-01-07,active,,428,Elliot Harper,elliot.harper@palefirefreight.com
+ACC-00537,Thornbury Labs,Standard,APAC,2026-04-15,active,,1143,Sam Castellan,sam.castellan@thornburylabs.com
+ACC-00538,Fernwood Media,Standard,APAC,2025-11-19,active,,2114,Sam Pemberton,sam.pemberton@fernwoodmedia.com
+ACC-00539,Palefire Analytics,Standard,EMEA,2024-09-19,active,,1440,Elliot Castellan,elliot.castellan@palefireanalytics.com
+ACC-00540,Fernwood Partners,Standard,EMEA,2024-09-12,active,,1374,Drew Castellan,drew.castellan@fernwoodpartners.com
+ACC-00541,Hollowgate Media,New customers,LATAM,2026-10-09,active,,76,Casey Hargrove,casey.hargrove@hollowgatemedia.com
+ACC-00542,Ridgeline Analytics,Standard,UK & Ireland,2024-11-27,active,,1139,Taylor Ashworth,taylor.ashworth@ridgelineanalytics.com
+ACC-00543,Amberlight Robotics,Standard,EMEA,2026-05-22,active,,665,Riley Carver,riley.carver@amberlightrobotics.com
+ACC-00544,Thornbury Analytics,Self-serve,LATAM,2025-09-12,active,,262,Quinn Doherty,quinn.doherty@thornburyanalytics.com
+ACC-00545,Hollowgate Labs,Standard,UK & Ireland,2025-12-05,active,,742,Harper Bennett,harper.bennett@hollowgatelabs.com
+ACC-00546,Solace Energy,New customers,LATAM,2026-03-30,active,,226,Jamie Bennett,jamie.bennett@solaceenergy.com
+ACC-00547,Northwind Freight,Standard,LATAM,2026-09-29,active,,849,Quinn Whitfield,quinn.whitfield@northwindfreight.com
+ACC-00548,Westbrook Robotics,Self-serve,UK & Ireland,2026-08-30,active,,330,Alex Fenwick,alex.fenwick@westbrookrobotics.com
+ACC-00549,Hartley Health Group,Enterprise,UK & Ireland,2024-07-11,active,,9044,Taylor Doherty,taylor.doherty@hartleyhealthgroup.com
+ACC-00550,Westbrook Robotics,Enterprise,LATAM,2026-10-09,active,,3560,Jamie Whitfield,jamie.whitfield@westbrookrobotics.com
+ACC-00551,Northwind Logistics,Self-serve,North America,2025-07-20,churned,2026-11-07,299,Sam Doherty,sam.doherty@northwindlogistics.com
+ACC-00552,Driftwood Labs,Enterprise,LATAM,2025-01-12,active,,9543,Sam Fenwick,sam.fenwick@driftwoodlabs.com
+ACC-00553,Bluepeak Logistics,Enterprise,North America,2025-12-10,active,,5615,Avery Ashworth,avery.ashworth@bluepeaklogistics.com
+ACC-00554,Hartley Health Group,Self-serve,EMEA,2024-10-26,active,,138,Avery Hargrove,avery.hargrove@hartleyhealthgroup.com
+ACC-00555,Kestrel Freight,Standard,EMEA,2025-04-11,active,,1515,Quinn Ashworth,quinn.ashworth@kestrelfreight.com
+ACC-00556,Meridian Analytics,Standard,North America,2025-03-06,active,,1472,Quinn Doherty,quinn.doherty@meridiananalytics.com
+ACC-00557,Hollowgate & Co,Enterprise,EMEA,2025-11-12,active,,5617,Alex Hargrove,alex.hargrove@hollowgateco.com
+ACC-00558,Cobalt Media,Standard,UK & Ireland,2026-07-09,active,,1597,Quinn Fenwick,quinn.fenwick@cobaltmedia.com
+ACC-00559,Amberlight Freight,Standard,North America,2026-01-15,active,,1270,Quinn Hargrove,quinn.hargrove@amberlightfreight.com
+ACC-00560,Aurora & Co,Standard,UK & Ireland,2025-05-14,active,,1030,Avery Pemberton,avery.pemberton@auroraco.com
+ACC-00561,Ridgeline Analytics,Self-serve,North America,2026-06-16,active,,375,Drew Hargrove,drew.hargrove@ridgelineanalytics.com
+ACC-00562,Hollowgate Health Group,Standard,APAC,2025-12-23,active,,2148,Avery Whitfield,avery.whitfield@hollowgatehealthgroup.com
+ACC-00563,Westbrook & Co,New customers,UK & Ireland,2025-12-15,active,,181,Casey Bennett,casey.bennett@westbrookco.com
+ACC-00564,Northwind Freight,Self-serve,UK & Ireland,2024-09-22,active,,375,Alex Ashworth,alex.ashworth@northwindfreight.com
+ACC-00565,Driftwood Energy,Self-serve,EMEA,2025-10-22,active,,442,Avery Carver,avery.carver@driftwoodenergy.com
+ACC-00566,Thornbury Partners,Standard,UK & Ireland,2026-10-24,churned,2026-10-30,1043,Elliot Harper,elliot.harper@thornburypartners.com
+ACC-00567,Solace Health Group,Enterprise,North America,2025-07-25,active,,9204,Jordan Carver,jordan.carver@solacehealthgroup.com
+ACC-00568,Hartley Energy,Self-serve,North America,2025-12-09,active,,388,Morgan Hargrove,morgan.hargrove@hartleyenergy.com
+ACC-00569,Northwind & Co,Enterprise,APAC,2024-09-30,active,,8802,Casey Doherty,casey.doherty@northwindco.com
+ACC-00570,Solace Health Group,Self-serve,APAC,2024-12-12,active,,178,Morgan Castellan,morgan.castellan@solacehealthgroup.com
+ACC-00571,Fernwood Logistics,Enterprise,North America,2026-06-10,active,,5457,Reese Sinclair,reese.sinclair@fernwoodlogistics.com
+ACC-00572,Kestrel Logistics,Enterprise,North America,2025-10-24,active,,4533,Alex Ashworth,alex.ashworth@kestrellogistics.com
+ACC-00573,Solace Robotics,Standard,EMEA,2026-09-08,churned,2026-11-18,1390,Rowan Carver,rowan.carver@solacerobotics.com
+ACC-00574,Thornbury Labs,Self-serve,UK & Ireland,2025-12-11,active,,202,Alex Doherty,alex.doherty@thornburylabs.com
+ACC-00575,Solace Partners,Enterprise,UK & Ireland,2024-11-07,active,,4234,Rowan Ashworth,rowan.ashworth@solacepartners.com
+ACC-00576,Hollowgate & Co,Enterprise,EMEA,2026-05-14,active,,6382,Jordan Whitfield,jordan.whitfield@hollowgateco.com
+ACC-00577,Kestrel Retail,Standard,UK & Ireland,2024-08-26,active,,1261,Harper Hargrove,harper.hargrove@kestrelretail.com
+ACC-00578,Meridian Health Group,Self-serve,UK & Ireland,2025-12-13,active,,164,Avery Carver,avery.carver@meridianhealthgroup.com
+ACC-00579,Thornbury Health Group,Standard,EMEA,2024-07-14,active,,463,Riley Hargrove,riley.hargrove@thornburyhealthgroup.com
+ACC-00580,Kestrel Partners,Self-serve,APAC,2025-03-06,active,,235,Sam Castellan,sam.castellan@kestrelpartners.com
+ACC-00581,Northwind Energy,Self-serve,UK & Ireland,2026-03-21,active,,433,Reese Lowell,reese.lowell@northwindenergy.com
+ACC-00582,Fernwood Health Group,Self-serve,APAC,2025-02-01,churned,2026-09-06,359,Jamie Pemberton,jamie.pemberton@fernwoodhealthgroup.com
+ACC-00583,Hartley Analytics,Self-serve,EMEA,2025-09-26,active,,276,Drew Hargrove,drew.hargrove@hartleyanalytics.com
+ACC-00584,Ridgeline & Co,Enterprise,APAC,2026-07-18,active,,3638,Jamie Ashworth,jamie.ashworth@ridgelineco.com
+ACC-00585,Northwind Retail,Self-serve,APAC,2025-05-30,active,,222,Reese Sinclair,reese.sinclair@northwindretail.com
+ACC-00586,Westbrook Studio,New customers,North America,2026-11-04,active,,72,Rowan Hargrove,rowan.hargrove@westbrookstudio.com
+ACC-00587,Cobalt Health Group,Standard,North America,2026-05-14,active,,2065,Rowan Doherty,rowan.doherty@cobalthealthgroup.com
+ACC-00588,Aurora Robotics,Self-serve,LATAM,2024-08-20,active,,385,Jamie Carver,jamie.carver@aurorarobotics.com
+ACC-00589,Amberlight & Co,Self-serve,EMEA,2024-11-17,active,,110,Casey Sinclair,casey.sinclair@amberlightco.com
+ACC-00590,Thornbury Robotics,New customers,LATAM,2025-03-04,churned,2026-08-20,103,Harper Harper,harper.harper@thornburyrobotics.com
+ACC-00591,Driftwood Analytics,Self-serve,EMEA,2025-03-11,active,,390,Jordan Ashworth,jordan.ashworth@driftwoodanalytics.com
+ACC-00592,Thornbury Freight,Self-serve,UK & Ireland,2026-09-23,active,,301,Sam Hargrove,sam.hargrove@thornburyfreight.com
+ACC-00593,Fernwood Partners,Self-serve,LATAM,2024-10-20,active,,176,Taylor Sinclair,taylor.sinclair@fernwoodpartners.com
+ACC-00594,Hartley Labs,New customers,EMEA,2026-06-29,churned,2026-07-25,134,Rowan Castellan,rowan.castellan@hartleylabs.com
+ACC-00595,Ridgeline Robotics,Enterprise,APAC,2025-04-15,active,,7724,Morgan Ashworth,morgan.ashworth@ridgelinerobotics.com
+ACC-00596,Amberlight & Co,New customers,EMEA,2026-07-03,active,,83,Riley Harper,riley.harper@amberlightco.com
+ACC-00597,Ridgeline Freight,Standard,APAC,2026-08-12,churned,2026-09-15,1166,Quinn Castellan,quinn.castellan@ridgelinefreight.com
+ACC-00598,Fernwood & Co,Standard,APAC,2025-08-08,active,,890,Harper Castellan,harper.castellan@fernwoodco.com
+ACC-00599,Hartley Media,Self-serve,APAC,2026-06-16,active,,84,Drew Hargrove,drew.hargrove@hartleymedia.com
+ACC-00600,Hartley Logistics,Self-serve,LATAM,2026-06-15,active,,216,Casey Pemberton,casey.pemberton@hartleylogistics.com
+ACC-00601,Fernwood Retail,Enterprise,EMEA,2026-08-12,active,,8083,Avery Bennett,avery.bennett@fernwoodretail.com
+ACC-00602,Fernwood Studio,Standard,APAC,2026-01-06,active,,1046,Sam Whitfield,sam.whitfield@fernwoodstudio.com
+ACC-00603,Driftwood Studio,New customers,LATAM,2026-05-01,active,,88,Taylor Castellan,taylor.castellan@driftwoodstudio.com
+ACC-00604,Hollowgate Partners,Standard,North America,2026-10-28,active,,1119,Reese Pemberton,reese.pemberton@hollowgatepartners.com
+ACC-00605,Thornbury Robotics,Self-serve,APAC,2025-08-17,active,,152,Quinn Harper,quinn.harper@thornburyrobotics.com
+ACC-00606,Amberlight Freight,Enterprise,LATAM,2025-08-09,active,,6952,Reese Castellan,reese.castellan@amberlightfreight.com
+ACC-00607,Fernwood Retail,Self-serve,UK & Ireland,2024-11-14,active,,117,Reese Castellan,reese.castellan@fernwoodretail.com
+ACC-00608,Hartley Retail,Standard,UK & Ireland,2024-11-27,active,,689,Harper Pemberton,harper.pemberton@hartleyretail.com
+ACC-00609,Northwind Labs,New customers,North America,2026-03-26,active,,112,Reese Fenwick,reese.fenwick@northwindlabs.com
+ACC-00610,Hollowgate Health Group,Standard,North America,2026-03-20,active,,544,Casey Lowell,casey.lowell@hollowgatehealthgroup.com
+ACC-00611,Hollowgate Logistics,Self-serve,North America,2024-09-11,active,,284,Avery Lowell,avery.lowell@hollowgatelogistics.com
+ACC-00612,Kestrel Analytics,Enterprise,UK & Ireland,2025-02-08,active,,8170,Casey Hargrove,casey.hargrove@kestrelanalytics.com
+ACC-00613,Solace Freight,Standard,APAC,2025-10-03,churned,2026-06-18,1257,Taylor Pemberton,taylor.pemberton@solacefreight.com
+ACC-00614,Driftwood Energy,Enterprise,North America,2025-12-21,active,,5434,Sam Hargrove,sam.hargrove@driftwoodenergy.com
+ACC-00615,Fernwood Retail,Standard,North America,2025-06-04,active,,1348,Avery Pemberton,avery.pemberton@fernwoodretail.com
+ACC-00616,Ridgeline Labs,Standard,EMEA,2024-10-10,active,,1203,Jordan Harper,jordan.harper@ridgelinelabs.com
+ACC-00617,Aurora & Co,Enterprise,North America,2026-04-01,active,,2865,Jamie Doherty,jamie.doherty@auroraco.com
+ACC-00618,Thornbury Logistics,Enterprise,EMEA,2024-12-07,active,,2099,Drew Harper,drew.harper@thornburylogistics.com
+ACC-00619,Fernwood Freight,Self-serve,LATAM,2026-01-17,active,,220,Jordan Doherty,jordan.doherty@fernwoodfreight.com
+ACC-00620,Westbrook Partners,Standard,APAC,2025-02-13,churned,2026-11-08,1290,Jamie Sinclair,jamie.sinclair@westbrookpartners.com
+ACC-00621,Northwind Energy,Standard,LATAM,2025-07-23,active,,1512,Taylor Fenwick,taylor.fenwick@northwindenergy.com
+ACC-00622,Amberlight Logistics,Standard,UK & Ireland,2025-10-21,active,,1825,Jordan Ashworth,jordan.ashworth@amberlightlogistics.com
+ACC-00623,Westbrook Energy,Self-serve,UK & Ireland,2024-07-27,active,,173,Drew Fenwick,drew.fenwick@westbrookenergy.com
+ACC-00624,Thornbury Analytics,Enterprise,EMEA,2025-07-06,active,,5376,Sam Hargrove,sam.hargrove@thornburyanalytics.com
+ACC-00625,Fernwood Freight,Enterprise,EMEA,2025-05-23,active,,4717,Drew Pemberton,drew.pemberton@fernwoodfreight.com
+ACC-00626,Fernwood Studio,Enterprise,UK & Ireland,2025-06-01,active,,2444,Harper Whitfield,harper.whitfield@fernwoodstudio.com
+ACC-00627,Kestrel Partners,Self-serve,LATAM,2025-03-11,active,,247,Casey Doherty,casey.doherty@kestrelpartners.com
+ACC-00628,Fernwood Media,Enterprise,North America,2026-10-04,active,,5620,Morgan Carver,morgan.carver@fernwoodmedia.com
+ACC-00629,Hollowgate Labs,Self-serve,APAC,2026-03-12,active,,416,Riley Carver,riley.carver@hollowgatelabs.com
+ACC-00630,Ridgeline Media,Standard,UK & Ireland,2025-05-20,active,,2169,Alex Lowell,alex.lowell@ridgelinemedia.com
+ACC-00631,Palefire Analytics,Standard,LATAM,2024-12-26,active,,1071,Drew Whitfield,drew.whitfield@palefireanalytics.com
+ACC-00632,Fernwood Logistics,Self-serve,EMEA,2024-11-13,active,,131,Harper Castellan,harper.castellan@fernwoodlogistics.com
+ACC-00633,Hartley & Co,Self-serve,APAC,2026-03-03,active,,207,Harper Ashworth,harper.ashworth@hartleyco.com
+ACC-00634,Driftwood Energy,New customers,APAC,2024-07-28,active,,147,Quinn Carver,quinn.carver@driftwoodenergy.com
+ACC-00635,Kestrel Logistics,New customers,APAC,2026-09-18,active,,171,Avery Whitfield,avery.whitfield@kestrellogistics.com
+ACC-00636,Aurora Logistics,Standard,EMEA,2026-07-29,active,,1103,Sam Doherty,sam.doherty@auroralogistics.com
+ACC-00637,Westbrook Studio,Self-serve,LATAM,2025-05-16,active,,321,Jamie Harper,jamie.harper@westbrookstudio.com
+ACC-00638,Westbrook Energy,New customers,EMEA,2026-03-18,active,,245,Quinn Ashworth,quinn.ashworth@westbrookenergy.com
+ACC-00639,Ridgeline Labs,Enterprise,EMEA,2026-03-21,churned,2026-09-27,9424,Taylor Fenwick,taylor.fenwick@ridgelinelabs.com
+ACC-00640,Thornbury Retail,Enterprise,LATAM,2025-04-11,active,,3174,Quinn Harper,quinn.harper@thornburyretail.com
+ACC-00641,Aurora Analytics,Self-serve,North America,2024-11-25,active,,292,Rowan Sinclair,rowan.sinclair@auroraanalytics.com
+ACC-00642,Palefire Media,Enterprise,EMEA,2026-05-30,churned,2026-09-21,5213,Quinn Hargrove,quinn.hargrove@palefiremedia.com
+ACC-00643,Kestrel Logistics,Self-serve,North America,2026-01-11,active,,415,Elliot Whitfield,elliot.whitfield@kestrellogistics.com
+ACC-00644,Aurora Analytics,Standard,EMEA,2026-08-24,active,,1657,Taylor Pemberton,taylor.pemberton@auroraanalytics.com
+ACC-00645,Meridian Robotics,Self-serve,LATAM,2025-08-31,churned,2026-10-30,431,Sam Whitfield,sam.whitfield@meridianrobotics.com
+ACC-00646,Hollowgate Partners,New customers,North America,2026-01-16,active,,232,Quinn Lowell,quinn.lowell@hollowgatepartners.com
+ACC-00647,Palefire Media,Standard,APAC,2025-03-01,active,,1156,Jordan Pemberton,jordan.pemberton@palefiremedia.com
+ACC-00648,Solace Energy,Enterprise,LATAM,2024-12-29,active,,2072,Elliot Doherty,elliot.doherty@solaceenergy.com
+ACC-00649,Ridgeline Media,Self-serve,UK & Ireland,2026-04-16,active,,135,Rowan Doherty,rowan.doherty@ridgelinemedia.com
+ACC-00650,Northwind Analytics,New customers,UK & Ireland,2026-03-17,active,,246,Morgan Ashworth,morgan.ashworth@northwindanalytics.com
+ACC-00651,Fernwood Health Group,Self-serve,LATAM,2025-04-24,active,,348,Taylor Carver,taylor.carver@fernwoodhealthgroup.com
+ACC-00652,Meridian Health Group,Standard,LATAM,2024-12-15,churned,2026-07-31,1854,Reese Bennett,reese.bennett@meridianhealthgroup.com
+ACC-00653,Thornbury Energy,Enterprise,North America,2025-02-25,active,,4101,Jordan Ashworth,jordan.ashworth@thornburyenergy.com
+ACC-00654,Hartley Robotics,New customers,EMEA,2024-07-31,active,,180,Jamie Harper,jamie.harper@hartleyrobotics.com
+ACC-00655,Hollowgate Studio,Standard,UK & Ireland,2026-10-03,active,,1396,Reese Whitfield,reese.whitfield@hollowgatestudio.com
+ACC-00656,Fernwood Analytics,New customers,UK & Ireland,2024-12-10,active,,161,Avery Harper,avery.harper@fernwoodanalytics.com
+ACC-00657,Palefire & Co,Standard,APAC,2026-08-28,active,,462,Casey Sinclair,casey.sinclair@palefireco.com
+ACC-00658,Solace Studio,Standard,UK & Ireland,2025-11-22,active,,2089,Riley Harper,riley.harper@solacestudio.com
+ACC-00659,Driftwood Energy,New customers,APAC,2025-08-08,churned,2026-08-06,276,Drew Harper,drew.harper@driftwoodenergy.com
+ACC-00660,Driftwood Energy,Standard,LATAM,2025-01-18,active,,827,Elliot Ashworth,elliot.ashworth@driftwoodenergy.com
+ACC-00661,Westbrook Studio,Standard,UK & Ireland,2025-04-27,active,,1510,Sam Whitfield,sam.whitfield@westbrookstudio.com
+ACC-00662,Ridgeline Health Group,Self-serve,APAC,2026-07-09,active,,115,Elliot Harper,elliot.harper@ridgelinehealthgroup.com
+ACC-00663,Bluepeak Media,Standard,LATAM,2025-12-09,active,,593,Riley Sinclair,riley.sinclair@bluepeakmedia.com
+ACC-00664,Amberlight Freight,Standard,UK & Ireland,2024-08-27,active,,1139,Riley Carver,riley.carver@amberlightfreight.com
+ACC-00665,Palefire Robotics,Standard,North America,2025-07-10,active,,521,Sam Castellan,sam.castellan@palefirerobotics.com
+ACC-00666,Palefire Logistics,Self-serve,LATAM,2025-01-31,active,,158,Jordan Lowell,jordan.lowell@palefirelogistics.com
+ACC-00667,Aurora Partners,Enterprise,APAC,2026-04-27,active,,9392,Morgan Whitfield,morgan.whitfield@aurorapartners.com
+ACC-00668,Palefire Media,Standard,EMEA,2024-11-21,active,,2075,Jamie Harper,jamie.harper@palefiremedia.com
+ACC-00669,Aurora Freight,Standard,APAC,2026-09-23,active,,1552,Drew Fenwick,drew.fenwick@aurorafreight.com
+ACC-00670,Hartley Studio,Standard,North America,2026-06-14,active,,1552,Jamie Whitfield,jamie.whitfield@hartleystudio.com
+ACC-00671,Northwind Logistics,New customers,EMEA,2026-10-14,active,,201,Harper Doherty,harper.doherty@northwindlogistics.com
+ACC-00672,Cobalt Energy,Self-serve,APAC,2024-09-26,active,,260,Taylor Castellan,taylor.castellan@cobaltenergy.com
+ACC-00673,Hartley & Co,Standard,North America,2025-03-31,active,,1031,Sam Doherty,sam.doherty@hartleyco.com
+ACC-00674,Thornbury Studio,Self-serve,UK & Ireland,2026-10-08,active,,177,Quinn Sinclair,quinn.sinclair@thornburystudio.com
+ACC-00675,Bluepeak Health Group,Self-serve,UK & Ireland,2025-10-31,active,,250,Morgan Hargrove,morgan.hargrove@bluepeakhealthgroup.com
+ACC-00676,Bluepeak Robotics,Standard,LATAM,2026-04-05,active,,570,Reese Bennett,reese.bennett@bluepeakrobotics.com
+ACC-00677,Hartley Health Group,Enterprise,APAC,2025-12-31,active,,6698,Taylor Carver,taylor.carver@hartleyhealthgroup.com
+ACC-00678,Thornbury Retail,Self-serve,APAC,2026-02-26,active,,187,Riley Sinclair,riley.sinclair@thornburyretail.com
+ACC-00679,Fernwood Logistics,Self-serve,North America,2024-10-01,churned,2026-06-02,222,Riley Ashworth,riley.ashworth@fernwoodlogistics.com
+ACC-00680,Westbrook Partners,Standard,EMEA,2026-07-20,active,,2118,Casey Ashworth,casey.ashworth@westbrookpartners.com
+ACC-00681,Kestrel Health Group,Self-serve,LATAM,2024-12-20,active,,88,Rowan Whitfield,rowan.whitfield@kestrelhealthgroup.com
+ACC-00682,Hollowgate Studio,Standard,EMEA,2025-02-09,churned,2026-08-01,467,Quinn Fenwick,quinn.fenwick@hollowgatestudio.com
+ACC-00683,Northwind Studio,Standard,LATAM,2024-06-30,active,,792,Morgan Ashworth,morgan.ashworth@northwindstudio.com
+ACC-00684,Hartley Studio,Enterprise,North America,2024-12-25,active,,9745,Elliot Pemberton,elliot.pemberton@hartleystudio.com
+ACC-00685,Solace Analytics,Standard,UK & Ireland,2026-02-11,active,,532,Taylor Fenwick,taylor.fenwick@solaceanalytics.com
+ACC-00686,Fernwood Labs,Enterprise,North America,2026-10-05,active,,6169,Rowan Lowell,rowan.lowell@fernwoodlabs.com
+ACC-00687,Westbrook Analytics,Self-serve,LATAM,2026-10-04,active,,144,Reese Fenwick,reese.fenwick@westbrookanalytics.com
+ACC-00688,Kestrel Energy,Self-serve,UK & Ireland,2026-05-04,active,,92,Reese Castellan,reese.castellan@kestrelenergy.com
+ACC-00689,Kestrel Retail,Standard,UK & Ireland,2025-08-09,churned,2026-08-29,2146,Casey Carver,casey.carver@kestrelretail.com
+ACC-00690,Palefire Partners,Self-serve,APAC,2026-10-16,active,,150,Drew Lowell,drew.lowell@palefirepartners.com
+ACC-00691,Cobalt Robotics,Standard,LATAM,2024-09-07,active,,988,Taylor Fenwick,taylor.fenwick@cobaltrobotics.com
+ACC-00692,Driftwood Analytics,Standard,EMEA,2025-12-28,churned,2026-12-12,1629,Taylor Hargrove,taylor.hargrove@driftwoodanalytics.com
+ACC-00693,Cobalt Logistics,Standard,LATAM,2026-01-11,active,,1974,Avery Whitfield,avery.whitfield@cobaltlogistics.com
+ACC-00694,Hartley Robotics,Enterprise,APAC,2026-07-19,active,,6822,Reese Lowell,reese.lowell@hartleyrobotics.com
+ACC-00695,Cobalt Partners,Standard,EMEA,2026-11-04,active,,1211,Jamie Castellan,jamie.castellan@cobaltpartners.com
+ACC-00696,Driftwood Retail,Standard,North America,2026-05-22,active,,1285,Riley Fenwick,riley.fenwick@driftwoodretail.com
+ACC-00697,Driftwood Energy,Standard,LATAM,2024-10-13,active,,1755,Riley Bennett,riley.bennett@driftwoodenergy.com
+ACC-00698,Ridgeline Labs,Enterprise,UK & Ireland,2025-11-19,active,,7718,Riley Lowell,riley.lowell@ridgelinelabs.com
+ACC-00699,Amberlight Labs,Standard,APAC,2026-08-28,active,,1549,Morgan Doherty,morgan.doherty@amberlightlabs.com
+ACC-00700,Ridgeline Studio,Enterprise,UK & Ireland,2026-10-14,active,,2906,Sam Whitfield,sam.whitfield@ridgelinestudio.com
+ACC-00701,Solace Logistics,Self-serve,UK & Ireland,2025-08-20,active,,240,Reese Ashworth,reese.ashworth@solacelogistics.com
+ACC-00702,Northwind Freight,Standard,EMEA,2025-03-07,active,,696,Morgan Ashworth,morgan.ashworth@northwindfreight.com
+ACC-00703,Solace Logistics,Standard,EMEA,2024-11-06,active,,1470,Riley Carver,riley.carver@solacelogistics.com
+ACC-00704,Amberlight Logistics,Standard,North America,2026-05-31,active,,473,Drew Ashworth,drew.ashworth@amberlightlogistics.com
+ACC-00705,Cobalt Analytics,New customers,North America,2025-02-19,active,,94,Riley Doherty,riley.doherty@cobaltanalytics.com
+ACC-00706,Thornbury Partners,Enterprise,EMEA,2025-08-06,churned,2026-07-24,6513,Sam Sinclair,sam.sinclair@thornburypartners.com
+ACC-00707,Driftwood Retail,Standard,LATAM,2026-03-28,active,,695,Sam Harper,sam.harper@driftwoodretail.com
+ACC-00708,Ridgeline Retail,Enterprise,APAC,2026-10-23,active,,5864,Drew Harper,drew.harper@ridgelineretail.com
+ACC-00709,Driftwood & Co,Self-serve,APAC,2025-07-17,active,,122,Morgan Harper,morgan.harper@driftwoodco.com
+ACC-00710,Amberlight Partners,Standard,APAC,2026-07-13,active,,2021,Avery Castellan,avery.castellan@amberlightpartners.com
+ACC-00711,Ridgeline Retail,Enterprise,APAC,2026-05-12,churned,2026-12-11,4051,Alex Sinclair,alex.sinclair@ridgelineretail.com
+ACC-00712,Northwind Health Group,Self-serve,North America,2025-12-18,active,,132,Drew Lowell,drew.lowell@northwindhealthgroup.com
+ACC-00713,Hollowgate Freight,Self-serve,EMEA,2025-08-25,active,,242,Alex Lowell,alex.lowell@hollowgatefreight.com
+ACC-00714,Cobalt Freight,Self-serve,APAC,2024-07-20,active,,108,Drew Ashworth,drew.ashworth@cobaltfreight.com
+ACC-00715,Cobalt Media,Self-serve,UK & Ireland,2025-08-19,active,,279,Jordan Sinclair,jordan.sinclair@cobaltmedia.com
+ACC-00716,Bluepeak Partners,Standard,North America,2026-07-24,active,,1455,Reese Bennett,reese.bennett@bluepeakpartners.com
+ACC-00717,Driftwood Partners,Self-serve,UK & Ireland,2024-08-19,active,,360,Elliot Carver,elliot.carver@driftwoodpartners.com
+ACC-00718,Aurora Logistics,Enterprise,North America,2025-02-21,active,,6254,Jamie Fenwick,jamie.fenwick@auroralogistics.com
+ACC-00719,Thornbury Labs,Standard,APAC,2025-04-06,active,,2116,Reese Sinclair,reese.sinclair@thornburylabs.com
+ACC-00720,Palefire Analytics,Standard,APAC,2026-04-14,active,,1981,Drew Ashworth,drew.ashworth@palefireanalytics.com
+ACC-00721,Kestrel Studio,Standard,LATAM,2026-08-31,active,,2107,Alex Harper,alex.harper@kestrelstudio.com
+ACC-00722,Bluepeak Analytics,Enterprise,LATAM,2025-06-17,active,,5867,Riley Harper,riley.harper@bluepeakanalytics.com
+ACC-00723,Ridgeline Partners,Standard,North America,2025-12-05,active,,1821,Jordan Doherty,jordan.doherty@ridgelinepartners.com
+ACC-00724,Hollowgate Energy,New customers,UK & Ireland,2026-11-05,churned,2026-12-07,64,Rowan Pemberton,rowan.pemberton@hollowgateenergy.com
+ACC-00725,Solace Partners,Enterprise,UK & Ireland,2026-04-06,active,,4690,Jamie Fenwick,jamie.fenwick@solacepartners.com
+ACC-00726,Hartley & Co,Enterprise,LATAM,2025-07-23,active,,4882,Morgan Bennett,morgan.bennett@hartleyco.com
+ACC-00727,Fernwood Freight,Self-serve,LATAM,2024-07-22,active,,201,Rowan Ashworth,rowan.ashworth@fernwoodfreight.com
+ACC-00728,Palefire Energy,Standard,APAC,2025-10-04,active,,1758,Harper Harper,harper.harper@palefireenergy.com
+ACC-00729,Westbrook Freight,Standard,UK & Ireland,2025-09-05,active,,881,Harper Lowell,harper.lowell@westbrookfreight.com
+ACC-00730,Cobalt Analytics,Standard,UK & Ireland,2025-03-15,active,,1379,Harper Harper,harper.harper@cobaltanalytics.com
+ACC-00731,Kestrel Robotics,Standard,UK & Ireland,2026-01-10,active,,1105,Alex Sinclair,alex.sinclair@kestrelrobotics.com
+ACC-00732,Westbrook & Co,Enterprise,APAC,2025-03-15,active,,4780,Avery Ashworth,avery.ashworth@westbrookco.com
+ACC-00733,Bluepeak Logistics,Standard,APAC,2025-10-23,active,,1677,Jordan Hargrove,jordan.hargrove@bluepeaklogistics.com
+ACC-00734,Aurora Energy,Enterprise,UK & Ireland,2025-06-30,active,,2944,Morgan Doherty,morgan.doherty@auroraenergy.com
+ACC-00735,Northwind Partners,Standard,North America,2025-08-14,active,,1773,Morgan Pemberton,morgan.pemberton@northwindpartners.com
+ACC-00736,Hollowgate Robotics,Standard,EMEA,2025-07-10,active,,1696,Reese Castellan,reese.castellan@hollowgaterobotics.com
+ACC-00737,Palefire Labs,Standard,EMEA,2025-12-23,active,,1174,Harper Fenwick,harper.fenwick@palefirelabs.com
+ACC-00738,Hollowgate Retail,Enterprise,APAC,2025-03-30,active,,7982,Rowan Castellan,rowan.castellan@hollowgateretail.com
+ACC-00739,Kestrel Labs,Self-serve,North America,2026-05-14,active,,339,Taylor Hargrove,taylor.hargrove@kestrellabs.com
+ACC-00740,Meridian Energy,Self-serve,APAC,2024-12-14,active,,114,Reese Hargrove,reese.hargrove@meridianenergy.com
+ACC-00741,Fernwood Studio,New customers,LATAM,2026-06-17,active,,233,Sam Whitfield,sam.whitfield@fernwoodstudio.com
+ACC-00742,Fernwood Labs,Standard,North America,2024-10-22,active,,1299,Jordan Whitfield,jordan.whitfield@fernwoodlabs.com
+ACC-00743,Westbrook Logistics,Self-serve,North America,2025-11-10,active,,244,Drew Carver,drew.carver@westbrooklogistics.com
+ACC-00744,Thornbury Media,New customers,UK & Ireland,2025-12-24,churned,2026-12-07,119,Jamie Sinclair,jamie.sinclair@thornburymedia.com
+ACC-00745,Hartley Robotics,Self-serve,EMEA,2026-03-26,active,,408,Casey Doherty,casey.doherty@hartleyrobotics.com
+ACC-00746,Driftwood Analytics,Enterprise,EMEA,2026-05-04,active,,4189,Rowan Lowell,rowan.lowell@driftwoodanalytics.com
+ACC-00747,Hollowgate Studio,Self-serve,LATAM,2024-10-25,active,,419,Sam Fenwick,sam.fenwick@hollowgatestudio.com
+ACC-00748,Cobalt Partners,Standard,LATAM,2025-09-06,active,,1241,Alex Bennett,alex.bennett@cobaltpartners.com
+ACC-00749,Northwind Retail,New customers,APAC,2025-03-14,active,,284,Reese Bennett,reese.bennett@northwindretail.com
+ACC-00750,Palefire & Co,Self-serve,EMEA,2025-11-16,active,,297,Reese Sinclair,reese.sinclair@palefireco.com
+ACC-00751,Bluepeak Partners,Standard,EMEA,2026-05-07,churned,2026-10-02,2065,Harper Doherty,harper.doherty@bluepeakpartners.com
+ACC-00752,Thornbury Labs,New customers,LATAM,2024-07-28,active,,254,Morgan Castellan,morgan.castellan@thornburylabs.com
+ACC-00753,Thornbury Studio,Standard,APAC,2025-07-12,active,,2121,Taylor Ashworth,taylor.ashworth@thornburystudio.com
+ACC-00754,Meridian Robotics,Standard,LATAM,2026-07-06,active,,986,Alex Hargrove,alex.hargrove@meridianrobotics.com
+ACC-00755,Cobalt Logistics,Enterprise,UK & Ireland,2025-07-13,active,,4041,Jamie Doherty,jamie.doherty@cobaltlogistics.com
+ACC-00756,Northwind Energy,Self-serve,EMEA,2026-02-15,active,,373,Avery Whitfield,avery.whitfield@northwindenergy.com
+ACC-00757,Amberlight Studio,Self-serve,LATAM,2025-07-17,active,,394,Harper Sinclair,harper.sinclair@amberlightstudio.com
+ACC-00758,Westbrook Labs,Standard,North America,2024-09-10,active,,1430,Reese Doherty,reese.doherty@westbrooklabs.com
+ACC-00759,Hollowgate Studio,Enterprise,EMEA,2026-10-07,active,,6552,Casey Carver,casey.carver@hollowgatestudio.com
+ACC-00760,Aurora Health Group,Enterprise,APAC,2025-07-27,active,,4312,Avery Carver,avery.carver@aurorahealthgroup.com
+ACC-00761,Amberlight Media,Standard,North America,2026-07-03,active,,1700,Taylor Sinclair,taylor.sinclair@amberlightmedia.com
+ACC-00762,Solace Partners,Enterprise,North America,2024-09-27,active,,8749,Jordan Ashworth,jordan.ashworth@solacepartners.com
+ACC-00763,Westbrook Logistics,Standard,APAC,2025-09-18,active,,1449,Taylor Ashworth,taylor.ashworth@westbrooklogistics.com
+ACC-00764,Palefire Retail,Standard,LATAM,2026-06-26,active,,525,Harper Sinclair,harper.sinclair@palefireretail.com
+ACC-00765,Hollowgate Robotics,Self-serve,LATAM,2025-12-15,active,,233,Reese Castellan,reese.castellan@hollowgaterobotics.com
+ACC-00766,Driftwood Robotics,Standard,UK & Ireland,2025-09-10,active,,463,Jordan Hargrove,jordan.hargrove@driftwoodrobotics.com
+ACC-00767,Hollowgate & Co,New customers,LATAM,2025-06-21,active,,119,Elliot Bennett,elliot.bennett@hollowgateco.com
+ACC-00768,Driftwood Studio,Standard,North America,2025-04-15,active,,1292,Drew Pemberton,drew.pemberton@driftwoodstudio.com
+ACC-00769,Kestrel Robotics,Self-serve,UK & Ireland,2026-03-25,active,,287,Reese Castellan,reese.castellan@kestrelrobotics.com
+ACC-00770,Amberlight Robotics,Enterprise,APAC,2024-07-05,churned,2026-06-24,5881,Riley Doherty,riley.doherty@amberlightrobotics.com
+ACC-00771,Ridgeline Health Group,Self-serve,APAC,2024-07-24,active,,101,Rowan Pemberton,rowan.pemberton@ridgelinehealthgroup.com
+ACC-00772,Aurora Labs,Standard,APAC,2025-01-04,active,,2091,Quinn Hargrove,quinn.hargrove@auroralabs.com
+ACC-00773,Cobalt & Co,Self-serve,UK & Ireland,2024-07-03,active,,400,Jordan Carver,jordan.carver@cobaltco.com
+ACC-00774,Hartley Studio,Standard,EMEA,2024-09-17,active,,1831,Alex Fenwick,alex.fenwick@hartleystudio.com
+ACC-00775,Aurora Labs,Self-serve,EMEA,2024-11-07,active,,294,Jordan Ashworth,jordan.ashworth@auroralabs.com
+ACC-00776,Bluepeak Partners,New customers,North America,2025-12-29,active,,172,Taylor Hargrove,taylor.hargrove@bluepeakpartners.com
+ACC-00777,Meridian Robotics,Standard,UK & Ireland,2025-04-20,active,,2095,Reese Bennett,reese.bennett@meridianrobotics.com
+ACC-00778,Amberlight Retail,Self-serve,North America,2026-02-19,churned,2026-07-11,266,Reese Bennett,reese.bennett@amberlightretail.com
+ACC-00779,Meridian Health Group,Enterprise,LATAM,2024-09-04,active,,8389,Casey Doherty,casey.doherty@meridianhealthgroup.com
+ACC-00780,Meridian Health Group,Enterprise,LATAM,2026-03-11,active,,2850,Elliot Castellan,elliot.castellan@meridianhealthgroup.com
+ACC-00781,Northwind Labs,Standard,North America,2025-08-18,active,,765,Alex Doherty,alex.doherty@northwindlabs.com
+ACC-00782,Hartley Studio,Enterprise,UK & Ireland,2024-09-07,active,,8217,Morgan Harper,morgan.harper@hartleystudio.com
+ACC-00783,Westbrook Media,New customers,North America,2025-07-12,active,,299,Avery Ashworth,avery.ashworth@westbrookmedia.com
+ACC-00784,Hollowgate Logistics,Enterprise,North America,2026-09-23,active,,4419,Quinn Harper,quinn.harper@hollowgatelogistics.com
+ACC-00785,Cobalt Analytics,Self-serve,APAC,2025-05-14,active,,193,Jamie Hargrove,jamie.hargrove@cobaltanalytics.com
+ACC-00786,Palefire & Co,New customers,APAC,2026-03-16,active,,120,Taylor Fenwick,taylor.fenwick@palefireco.com
+ACC-00787,Palefire Freight,Enterprise,EMEA,2026-03-18,active,,7035,Riley Bennett,riley.bennett@palefirefreight.com
+ACC-00788,Cobalt Logistics,Standard,North America,2025-12-20,active,,915,Alex Lowell,alex.lowell@cobaltlogistics.com
+ACC-00789,Westbrook Health Group,New customers,EMEA,2026-04-19,active,,263,Quinn Harper,quinn.harper@westbrookhealthgroup.com
+ACC-00790,Driftwood Health Group,Standard,North America,2025-02-17,active,,666,Morgan Harper,morgan.harper@driftwoodhealthgroup.com
+ACC-00791,Driftwood Media,Standard,UK & Ireland,2024-09-16,active,,877,Avery Pemberton,avery.pemberton@driftwoodmedia.com
+ACC-00792,Cobalt Energy,Standard,EMEA,2026-06-02,active,,536,Jordan Bennett,jordan.bennett@cobaltenergy.com
+ACC-00793,Solace Partners,New customers,LATAM,2025-04-22,active,,75,Drew Whitfield,drew.whitfield@solacepartners.com
+ACC-00794,Hartley Labs,New customers,UK & Ireland,2025-11-21,active,,297,Jamie Lowell,jamie.lowell@hartleylabs.com
+ACC-00795,Amberlight & Co,Standard,EMEA,2025-09-05,active,,681,Elliot Bennett,elliot.bennett@amberlightco.com
+ACC-00796,Meridian Health Group,New customers,North America,2026-07-14,active,,179,Avery Lowell,avery.lowell@meridianhealthgroup.com
+ACC-00797,Hollowgate & Co,Standard,UK & Ireland,2025-10-08,active,,1419,Alex Harper,alex.harper@hollowgateco.com
+ACC-00798,Bluepeak & Co,Standard,UK & Ireland,2026-02-22,active,,1232,Harper Lowell,harper.lowell@bluepeakco.com
+ACC-00799,Meridian Freight,Standard,LATAM,2026-02-19,active,,1544,Taylor Hargrove,taylor.hargrove@meridianfreight.com
+ACC-00800,Thornbury Health Group,Standard,EMEA,2025-02-25,active,,1481,Harper Fenwick,harper.fenwick@thornburyhealthgroup.com
+ACC-00801,Ridgeline Studio,Self-serve,APAC,2026-09-03,churned,2026-11-23,318,Harper Pemberton,harper.pemberton@ridgelinestudio.com
+ACC-00802,Solace Logistics,Standard,LATAM,2026-08-30,churned,2026-09-05,997,Jordan Castellan,jordan.castellan@solacelogistics.com
+ACC-00803,Kestrel Freight,Self-serve,LATAM,2024-12-24,active,,106,Elliot Ashworth,elliot.ashworth@kestrelfreight.com
+ACC-00804,Amberlight & Co,Enterprise,APAC,2026-07-17,active,,5355,Harper Ashworth,harper.ashworth@amberlightco.com
+ACC-00805,Meridian Freight,Standard,North America,2026-04-24,active,,803,Quinn Castellan,quinn.castellan@meridianfreight.com
+ACC-00806,Westbrook Robotics,New customers,EMEA,2025-04-08,active,,119,Elliot Pemberton,elliot.pemberton@westbrookrobotics.com
+ACC-00807,Amberlight Energy,Standard,North America,2024-08-07,churned,2026-10-26,2177,Morgan Bennett,morgan.bennett@amberlightenergy.com
+ACC-00808,Hollowgate Labs,Standard,North America,2025-08-10,active,,979,Jordan Castellan,jordan.castellan@hollowgatelabs.com
+ACC-00809,Meridian Freight,Self-serve,North America,2024-11-25,active,,222,Morgan Pemberton,morgan.pemberton@meridianfreight.com
+ACC-00810,Solace Logistics,Self-serve,UK & Ireland,2025-05-23,active,,156,Jamie Pemberton,jamie.pemberton@solacelogistics.com
+ACC-00811,Westbrook Freight,New customers,UK & Ireland,2024-08-06,active,,255,Casey Harper,casey.harper@westbrookfreight.com
+ACC-00812,Amberlight Health Group,Standard,APAC,2026-10-24,active,,2175,Casey Pemberton,casey.pemberton@amberlighthealthgroup.com
+ACC-00813,Amberlight Studio,Self-serve,UK & Ireland,2026-05-09,active,,223,Taylor Carver,taylor.carver@amberlightstudio.com
+ACC-00814,Cobalt Freight,Standard,North America,2024-08-30,active,,401,Elliot Doherty,elliot.doherty@cobaltfreight.com
+ACC-00815,Bluepeak Energy,Self-serve,UK & Ireland,2026-06-16,churned,2026-10-23,248,Rowan Harper,rowan.harper@bluepeakenergy.com
+ACC-00816,Driftwood Energy,New customers,UK & Ireland,2025-09-25,churned,2026-06-20,156,Avery Carver,avery.carver@driftwoodenergy.com
+ACC-00817,Fernwood Analytics,Standard,UK & Ireland,2026-01-16,active,,738,Reese Hargrove,reese.hargrove@fernwoodanalytics.com
+ACC-00818,Solace Partners,New customers,LATAM,2025-07-07,churned,2026-12-06,114,Taylor Hargrove,taylor.hargrove@solacepartners.com
+ACC-00819,Hartley Logistics,Standard,EMEA,2026-05-13,active,,813,Sam Fenwick,sam.fenwick@hartleylogistics.com
+ACC-00820,Ridgeline Energy,New customers,North America,2025-02-17,active,,97,Morgan Bennett,morgan.bennett@ridgelineenergy.com
+ACC-00821,Solace Studio,Self-serve,LATAM,2024-07-27,active,,283,Elliot Lowell,elliot.lowell@solacestudio.com
+ACC-00822,Aurora Analytics,Self-serve,UK & Ireland,2024-12-19,active,,240,Taylor Doherty,taylor.doherty@auroraanalytics.com
+ACC-00823,Northwind Logistics,Self-serve,APAC,2026-09-04,churned,2026-09-14,188,Avery Sinclair,avery.sinclair@northwindlogistics.com
+ACC-00824,Bluepeak Labs,Self-serve,UK & Ireland,2026-04-15,active,,159,Riley Ashworth,riley.ashworth@bluepeaklabs.com
+ACC-00825,Thornbury Energy,Enterprise,North America,2024-09-21,active,,3191,Jamie Sinclair,jamie.sinclair@thornburyenergy.com
+ACC-00826,Meridian Logistics,Self-serve,EMEA,2026-02-17,active,,238,Harper Hargrove,harper.hargrove@meridianlogistics.com
+ACC-00827,Thornbury Studio,Self-serve,EMEA,2024-10-14,active,,365,Alex Fenwick,alex.fenwick@thornburystudio.com
+ACC-00828,Thornbury Freight,Standard,North America,2024-12-18,active,,458,Elliot Whitfield,elliot.whitfield@thornburyfreight.com
+ACC-00829,Ridgeline Robotics,Standard,APAC,2024-12-17,active,,1271,Harper Hargrove,harper.hargrove@ridgelinerobotics.com
+ACC-00830,Ridgeline Partners,Enterprise,North America,2026-06-17,active,,6416,Casey Doherty,casey.doherty@ridgelinepartners.com
+ACC-00831,Amberlight Freight,Standard,North America,2025-09-12,active,,592,Alex Sinclair,alex.sinclair@amberlightfreight.com
+ACC-00832,Thornbury Energy,Standard,LATAM,2025-07-30,active,,1492,Jamie Lowell,jamie.lowell@thornburyenergy.com
+ACC-00833,Driftwood Studio,Standard,UK & Ireland,2025-06-12,active,,1923,Morgan Carver,morgan.carver@driftwoodstudio.com
+ACC-00834,Solace Logistics,Enterprise,UK & Ireland,2025-03-14,active,,8818,Drew Whitfield,drew.whitfield@solacelogistics.com
+ACC-00835,Bluepeak Health Group,Standard,LATAM,2026-11-05,active,,1695,Reese Castellan,reese.castellan@bluepeakhealthgroup.com
+ACC-00836,Cobalt Partners,Enterprise,APAC,2024-07-05,active,,3444,Morgan Whitfield,morgan.whitfield@cobaltpartners.com
+ACC-00837,Hartley Retail,Enterprise,UK & Ireland,2026-06-22,active,,6155,Drew Bennett,drew.bennett@hartleyretail.com
+ACC-00838,Ridgeline Energy,New customers,North America,2025-01-23,active,,249,Riley Bennett,riley.bennett@ridgelineenergy.com
+ACC-00839,Bluepeak Analytics,Standard,EMEA,2025-09-17,active,,987,Alex Doherty,alex.doherty@bluepeakanalytics.com
+ACC-00840,Amberlight Labs,Enterprise,North America,2025-04-05,active,,7521,Drew Ashworth,drew.ashworth@amberlightlabs.com
+ACC-00841,Driftwood & Co,Self-serve,LATAM,2025-12-03,active,,391,Elliot Ashworth,elliot.ashworth@driftwoodco.com
+ACC-00842,Hartley Analytics,Enterprise,North America,2026-05-18,active,,9309,Harper Lowell,harper.lowell@hartleyanalytics.com
+ACC-00843,Westbrook Freight,New customers,LATAM,2024-09-04,active,,176,Sam Pemberton,sam.pemberton@westbrookfreight.com
+ACC-00844,Hartley Freight,New customers,APAC,2026-02-26,active,,135,Morgan Ashworth,morgan.ashworth@hartleyfreight.com
+ACC-00845,Hartley Logistics,Standard,APAC,2025-07-21,active,,1428,Elliot Fenwick,elliot.fenwick@hartleylogistics.com
+ACC-00846,Hartley Retail,Standard,EMEA,2026-09-28,active,,912,Drew Whitfield,drew.whitfield@hartleyretail.com
+ACC-00847,Ridgeline Logistics,Enterprise,APAC,2024-12-22,active,,7480,Morgan Fenwick,morgan.fenwick@ridgelinelogistics.com
+ACC-00848,Westbrook Energy,Standard,UK & Ireland,2025-12-10,active,,1527,Riley Sinclair,riley.sinclair@westbrookenergy.com
+ACC-00849,Palefire Robotics,Self-serve,North America,2025-07-11,active,,132,Jamie Lowell,jamie.lowell@palefirerobotics.com
+ACC-00850,Driftwood Media,Standard,LATAM,2025-06-18,active,,670,Quinn Fenwick,quinn.fenwick@driftwoodmedia.com
+ACC-00851,Westbrook Labs,Standard,APAC,2024-09-28,active,,1651,Taylor Whitfield,taylor.whitfield@westbrooklabs.com
+ACC-00852,Kestrel Health Group,Self-serve,North America,2026-02-24,active,,152,Reese Carver,reese.carver@kestrelhealthgroup.com
+ACC-00853,Fernwood Freight,Standard,APAC,2024-10-30,active,,1504,Sam Whitfield,sam.whitfield@fernwoodfreight.com
+ACC-00854,Northwind & Co,Enterprise,EMEA,2025-03-09,active,,9551,Rowan Doherty,rowan.doherty@northwindco.com
+ACC-00855,Solace Studio,Self-serve,APAC,2025-07-02,active,,89,Sam Doherty,sam.doherty@solacestudio.com
+ACC-00856,Driftwood Robotics,Standard,APAC,2025-03-04,active,,1629,Casey Harper,casey.harper@driftwoodrobotics.com
+ACC-00857,Solace Freight,Enterprise,APAC,2026-03-15,active,,8382,Elliot Ashworth,elliot.ashworth@solacefreight.com
+ACC-00858,Bluepeak Logistics,Enterprise,APAC,2026-09-05,active,,8920,Morgan Sinclair,morgan.sinclair@bluepeaklogistics.com
+ACC-00859,Bluepeak Analytics,Standard,LATAM,2025-03-31,active,,2164,Rowan Fenwick,rowan.fenwick@bluepeakanalytics.com
+ACC-00860,Solace Energy,Self-serve,APAC,2026-02-14,active,,315,Drew Sinclair,drew.sinclair@solaceenergy.com
+ACC-00861,Palefire & Co,Enterprise,North America,2025-09-24,active,,3517,Jamie Doherty,jamie.doherty@palefireco.com
+ACC-00862,Palefire & Co,Self-serve,LATAM,2025-12-16,active,,167,Reese Carver,reese.carver@palefireco.com
+ACC-00863,Palefire Partners,Standard,LATAM,2024-09-10,active,,1702,Casey Hargrove,casey.hargrove@palefirepartners.com
+ACC-00864,Kestrel Studio,New customers,LATAM,2025-09-17,churned,2026-07-27,212,Sam Ashworth,sam.ashworth@kestrelstudio.com
+ACC-00865,Fernwood Health Group,Self-serve,APAC,2026-04-17,active,,320,Reese Sinclair,reese.sinclair@fernwoodhealthgroup.com
+ACC-00866,Aurora Energy,Enterprise,EMEA,2024-11-26,active,,5041,Taylor Pemberton,taylor.pemberton@auroraenergy.com
+ACC-00867,Palefire Analytics,Standard,EMEA,2024-08-02,active,,1439,Avery Lowell,avery.lowell@palefireanalytics.com
+ACC-00868,Driftwood Labs,Self-serve,APAC,2025-03-22,active,,376,Taylor Hargrove,taylor.hargrove@driftwoodlabs.com
+ACC-00869,Westbrook Studio,Self-serve,EMEA,2024-07-03,active,,322,Sam Fenwick,sam.fenwick@westbrookstudio.com
+ACC-00870,Westbrook Robotics,Self-serve,UK & Ireland,2024-09-05,active,,86,Reese Castellan,reese.castellan@westbrookrobotics.com
+ACC-00871,Driftwood Energy,Self-serve,LATAM,2026-10-03,active,,276,Casey Bennett,casey.bennett@driftwoodenergy.com
+ACC-00872,Amberlight Studio,Standard,LATAM,2024-08-10,active,,1786,Morgan Harper,morgan.harper@amberlightstudio.com
+ACC-00873,Cobalt & Co,Standard,LATAM,2026-05-22,active,,541,Avery Pemberton,avery.pemberton@cobaltco.com
+ACC-00874,Cobalt Analytics,Standard,North America,2026-10-31,active,,1756,Jordan Fenwick,jordan.fenwick@cobaltanalytics.com
+ACC-00875,Hollowgate Logistics,Standard,EMEA,2026-05-27,active,,681,Jamie Whitfield,jamie.whitfield@hollowgatelogistics.com
+ACC-00876,Fernwood Studio,Self-serve,UK & Ireland,2026-08-05,active,,125,Alex Whitfield,alex.whitfield@fernwoodstudio.com
+ACC-00877,Amberlight Studio,Standard,LATAM,2025-09-24,active,,692,Avery Whitfield,avery.whitfield@amberlightstudio.com
+ACC-00878,Meridian Retail,Standard,UK & Ireland,2025-08-20,active,,1904,Taylor Fenwick,taylor.fenwick@meridianretail.com
+ACC-00879,Fernwood Studio,New customers,North America,2026-03-05,churned,2026-11-26,279,Harper Harper,harper.harper@fernwoodstudio.com
+ACC-00880,Amberlight Logistics,Enterprise,North America,2024-08-26,active,,1853,Quinn Fenwick,quinn.fenwick@amberlightlogistics.com
+ACC-00881,Aurora Health Group,Self-serve,North America,2025-02-28,active,,255,Sam Doherty,sam.doherty@aurorahealthgroup.com
+ACC-00882,Fernwood Robotics,Standard,APAC,2026-10-21,active,,1904,Taylor Hargrove,taylor.hargrove@fernwoodrobotics.com
+ACC-00883,Hartley Partners,Standard,APAC,2025-06-10,active,,1217,Morgan Doherty,morgan.doherty@hartleypartners.com
+ACC-00884,Palefire Freight,Enterprise,EMEA,2026-06-10,active,,8149,Elliot Ashworth,elliot.ashworth@palefirefreight.com
+ACC-00885,Solace Media,Enterprise,EMEA,2024-07-26,active,,8813,Avery Hargrove,avery.hargrove@solacemedia.com
+ACC-00886,Hartley Analytics,Enterprise,North America,2024-07-02,active,,7262,Sam Doherty,sam.doherty@hartleyanalytics.com
+ACC-00887,Cobalt Energy,Self-serve,North America,2024-12-03,active,,285,Taylor Ashworth,taylor.ashworth@cobaltenergy.com
+ACC-00888,Aurora Freight,Enterprise,APAC,2025-04-03,active,,8836,Taylor Whitfield,taylor.whitfield@aurorafreight.com
+ACC-00889,Aurora Media,New customers,EMEA,2025-02-24,active,,206,Drew Sinclair,drew.sinclair@auroramedia.com
+ACC-00890,Thornbury Analytics,Self-serve,EMEA,2025-03-05,churned,2026-11-15,108,Elliot Pemberton,elliot.pemberton@thornburyanalytics.com
+ACC-00891,Northwind Logistics,Enterprise,EMEA,2026-01-21,active,,3366,Alex Ashworth,alex.ashworth@northwindlogistics.com
+ACC-00892,Aurora Retail,Standard,UK & Ireland,2024-10-26,active,,1521,Reese Bennett,reese.bennett@auroraretail.com
+ACC-00893,Cobalt Health Group,Standard,UK & Ireland,2026-07-12,active,,1272,Rowan Carver,rowan.carver@cobalthealthgroup.com
+ACC-00894,Hollowgate Freight,Standard,LATAM,2024-10-09,active,,459,Casey Carver,casey.carver@hollowgatefreight.com
+ACC-00895,Hollowgate Retail,Standard,APAC,2024-10-29,active,,1976,Alex Hargrove,alex.hargrove@hollowgateretail.com
+ACC-00896,Palefire Analytics,Self-serve,APAC,2026-04-17,active,,376,Reese Sinclair,reese.sinclair@palefireanalytics.com
+ACC-00897,Westbrook Media,Self-serve,APAC,2025-04-23,active,,349,Morgan Hargrove,morgan.hargrove@westbrookmedia.com
+ACC-00898,Hartley Freight,Standard,LATAM,2025-11-13,active,,1755,Riley Carver,riley.carver@hartleyfreight.com
+ACC-00899,Palefire Robotics,Self-serve,APAC,2025-02-09,active,,239,Rowan Pemberton,rowan.pemberton@palefirerobotics.com
+ACC-00900,Kestrel Analytics,New customers,UK & Ireland,2025-09-02,active,,71,Harper Sinclair,harper.sinclair@kestrelanalytics.com

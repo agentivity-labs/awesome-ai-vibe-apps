@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+/* Ported from the validated mockup. Flashy-but-professional brand: coral→amber for
+   brand/CTA only, a single blue as the data color across every chart. */
+:root {
+  --bg: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-2: #F1F3F7;
+  --surface-3: #E7EAF0;
+  --border: rgba(16, 24, 40, 0.1);
+  --border-strong: rgba(16, 24, 40, 0.16);
+  --text: #12141C;
+  --text-dim: #5B6472;
+  --text-faint: #8F97A6;
+
+  --accent-1: #FF3D81;
+  --accent-2: #FFB020;
+  --accent-3: #0EA5E9;
+  --gradient: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+
+  --good: #16A34A;
+  --good-bg: #DCFCE7;
+  --warn: #B45309;
+  --warn-bg: #FEF3C7;
+  --bad: #DC2626;
+  --bad-bg: #FEE2E2;
+
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.04), 0 1px 10px -4px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 12px 28px -10px rgba(16, 24, 40, 0.16);
+
+  --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  color-scheme: light;
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+button {
+  font-family: inherit;
+}

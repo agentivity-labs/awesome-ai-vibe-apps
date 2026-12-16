@@ -167,6 +167,30 @@ The guide: [The ID of what the app starts](https://www.agentivity.io/docs/vibeap
   </tr>
 </table>
 
+### 📊 Productivity
+
+<table>
+  <tr>
+    <td width="46%"><a href="https://www.agentivity.io/apps/the-cube/"><img src="productivity/the_cube/docs/cover.jpg" alt="theCube: ask your data a question, a team of 5 AI agents answers with a dashboard"></a></td>
+    <td>
+      <h3><a href="productivity/the_cube/">theCube</a></h3>
+      Ask your company data a question in plain words. A team of 5 AI agents reads the data tables with read-only SQL,
+      keeps only the claims the numbers support and answers with a dashboard. <b>How it was computed</b> shows the
+      query behind every number.
+      <br><br>
+      <img src="productivity/the_cube/app/public/img/avatars/cube-lead.webp" width="44" alt="Cube Lead">
+      <img src="productivity/the_cube/app/public/img/avatars/planner.webp" width="44" alt="Planner">
+      <img src="productivity/the_cube/app/public/img/avatars/data-analyst.webp" width="44" alt="Data Analyst">
+      <img src="productivity/the_cube/app/public/img/avatars/insight-analyst.webp" width="44" alt="Insight Analyst">
+      <img src="productivity/the_cube/app/public/img/avatars/board-designer.webp" width="44" alt="Board Designer">
+      <br><sub>5 agents · every number from SQL · sample data included · no accounts · React SDK · MIT</sub>
+      <br><br>
+      <a href="https://www.agentivity.io/apps/the-cube/"><b>See the app</b></a> ·
+      <a href="productivity/the_cube/"><b>Code</b></a>
+    </td>
+  </tr>
+</table>
+
 More apps are on the way. **Which one should we build next?** [Tell us in an issue](https://github.com/agentivity-labs/awesome-ai-vibe-apps/issues/new?title=App%20idea:%20). They go in these folders:
 
 | Folder | For apps about |
@@ -175,6 +199,7 @@ More apps are on the way. **Which one should we build next?** [Tell us in an iss
 | `travel_and_leisure/` | Trips, outings, events |
 | `shopping_and_money/` | Comparing, buying, budgets |
 | `work_and_business/` | Support, finance, hiring, sales |
+| `productivity/` | Data, reports, everyday work tools |
 | `creative_and_media/` | Images, video, writing, music |
 | `learning/` | Lessons, practice, tutoring |
 | `games_and_fun/` | Games, stories, quizzes |
