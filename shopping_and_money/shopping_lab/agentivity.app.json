@@ -2,7 +2,7 @@
   "schema": "agentivity.app",
   "schemaVersion": 1,
   "id": "shopping-lab",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "name": "Shopping Lab",
   "tagline": "A shopping app where a team of 9 AI agents compares the stores for you.",
   "description": "Shopping Lab is a phone app for shoppers. You say what you want in your own words. The Needs Analyst asks only what is missing (budget, must-haves, what to avoid) with forms you tap, and nothing is read before you confirm the brief. Then the team reads each store's own pages, finds the same product across stores, puts the specs in the same units, reads the reviews, scores every product with your priorities and writes a visual report: the pick, the others and the sources. When nothing fits the budget, the closest products are kept and marked over budget. Ask a question about the report afterwards: the team works by handoff, so the agent that can answer does, without searching again. There is no account: each phone is a guest with its own searches and saved products. Shopping Lab is a demo: nothing is bought, and prices change on the stores' pages.",
