@@ -4,7 +4,7 @@ import { AgentivityProvider, useAgentivityClient } from '@agentivity-labs/sdk-re
 import { BASE_URL, TABLES, initials, type Row } from './agentivity';
 import { SignIn, restore, signOut, type Adviser } from './SignIn';
 import { House, Inbox, LifeBuoy, LogOut, Map, MessageSquarePlus, Plane, Sparkles, Users } from 'lucide-react';
-import { PersonFace } from './ui';
+import { PersonFace, TeamFaces } from './ui';
 import Home from './screens/Home';
 import ClientDetail from './screens/ClientDetail';
 import TripDetail from './screens/TripDetail';
@@ -45,7 +45,7 @@ function Desk() {
   useEffect(() => { restore(client).then(setMe).finally(() => setChecked(true)); }, [client]);
   if (!checked) return <div className="signin" />;
   if (!me) return <SignIn onIn={setMe} />;
-  return <Signed me={me} out={() => { void signOut(client); setMe(undefined); }} />;
+  return <TeamFaces><Signed me={me} out={() => { void signOut(client); setMe(undefined); }} /></TeamFaces>;
 }
 
 function Signed({ me, out }: { me: Adviser; out: () => void }) {

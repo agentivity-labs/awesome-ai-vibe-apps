@@ -1,5 +1,8 @@
+import { createContext, useContext, type ReactNode } from 'react';
+import { faceAvatarResolver, findFace, useFaces, type AgentivityFace, type AgentivityFaces } from '@agentivity-labs/sdk-react';
+import { BASE_URL, TEAM_ID } from './agentivity';
 import { DEMO } from './demo';
-/** The 9 agents of the Shopping Lab team, as the app shows them. Their names are the team's own. */
+/** The 9 agents of the Shopping Lab team, as the app shows them when the workspace does not say (their colour and initials always). Their names are the team's own. */
 export interface Agent { key: string; name: string; short: string; color: string; job: string }
 
 export const AGENTS: Agent[] = [
@@ -17,14 +20,30 @@ export const AGENTS: Agent[] = [
 const plain = (s: string) => s.toLowerCase().replace(/[^a-z]/g, '');
 /** Our agent for a member name as the workspace gives it. */
 export const agentNamed = (name = '') => AGENTS.find((a) => plain(a.name) === plain(name)) ?? AGENTS.find((a) => plain(name).includes(plain(a.name).slice(0, 8)));
-export const avatarUrl = (a: Agent) => `/img/avatars/${a.key}.webp`;
+const Faces = createContext<AgentivityFaces | undefined>(undefined);
+/** Who works in the team, as the workspace keeps them (names, lines, portraits), read once for the whole app; none in the demo. */
+export function TeamFaces({ children }: { children: ReactNode }) {
+  const faces = useFaces(!DEMO && BASE_URL ? TEAM_ID : undefined);
+  return <Faces.Provider value={faces}>{children}</Faces.Provider>;
+}
+export const useTeamFaces = () => useContext(Faces);
+/** The workspace's face of one of our agents, by its name. */
+export const useFaceOf = (agent: Agent): AgentivityFace | undefined => findFace(useTeamFaces(), { name: agent.name });
 
-/** An agent's portrait, with its initials on its colour underneath in case the image is missing. */
+/** Each agent of the chat with its portrait from the workspace, on its colour. */
+export const avatarResolver = (faces: AgentivityFaces | undefined) =>
+  faceAvatarResolver(faces, (m) => {
+    const a = agentNamed(m.displayName);
+    return a ? { color: a.color } : undefined;
+  });
+
+/** An agent's portrait (the workspace's), with its initials on its colour underneath, shown when it has none or it is missing. */
 export function Face({ agent, size = 30, state }: { agent: Agent; size?: number; state?: 'done' | 'live' | 'wait' }) {
+  const portrait = useFaceOf(agent)?.portraitUrl;
   return (
     <div className={`av ${state ?? ''}`} style={{ background: agent.color, width: size, height: size, borderRadius: Math.round(size * 0.3) }} title={agent.name}>
       <span>{agent.short}</span>
-      <img src={avatarUrl(agent)} alt="" onError={(e) => e.currentTarget.remove()} />
+      {portrait && <img src={portrait} alt="" onError={(e) => e.currentTarget.remove()} />}
     </div>
   );
 }

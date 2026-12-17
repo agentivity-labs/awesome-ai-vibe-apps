@@ -162,4 +162,3 @@ export const ABROAD = [
 ];
 
 export const img = (name: string) => `/img/${name}.jpg`;
-export const avatar = (key: AgentKey) => `/img/avatars/${key}.webp`;

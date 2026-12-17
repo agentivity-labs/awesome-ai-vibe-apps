@@ -4,8 +4,8 @@ import { RefreshCw } from 'lucide-react';
 import { TABLES, day, fullName, text, type Row } from '../agentivity';
 import { readConversations, tripOf as tripOfConvo, type Convo } from '../conversations';
 import { photoFor } from '../photos';
-import { AGENTS } from '../data';
-import { AgentFace } from '../ui';
+import { AGENTS, type AgentKey } from '../data';
+import { AgentFace, useAgentFace } from '../ui';
 import { useRows } from '../useRows';
 
 const STATE: Record<string, [string, string]> = {
@@ -104,7 +104,7 @@ export default function Team({ openTrip, openTalk }: { openTrip: (t: Row) => voi
             <article key={a.key} className={'agent' + (i === 0 ? ' lead' : '') + (working(a.name) ? ' busy' : '')}>
               <AgentFace who={a.key} size={i === 0 ? 96 : 64} />
               <div>
-                <b>{a.name}</b><small>{a.job}</small>
+                <Said who={a.key} name={a.name} job={a.job} />
                 <span className="inconv">{inConvs.length ? `In ${inConvs.length} open conversation${inConvs.length > 1 ? 's' : ''}: ${inConvs.map((c) => { const p = clientOf(c.clientId); return p ? text(p.firstName) : c.startedBy; }).join(', ')}` : 'In no open conversation'}</span>
               </div>
             </article>
@@ -113,4 +113,10 @@ export default function Team({ openTrip, openTalk }: { openTrip: (t: Row) => voi
       </div>
     </div>
   );
+}
+
+/** An agent's name and line as the workspace says them, else the app's own. */
+function Said({ who, name, job }: { who: AgentKey; name: string; job: string }) {
+  const face = useAgentFace(who);
+  return <><b>{face?.name || name}</b><small>{face?.line || job}</small></>;
 }

@@ -7,18 +7,19 @@ import {
   WaitNotice,
   buildArtifactsBundle,
   displayWidget,
+  faceAvatarResolver,
   retryWithBackoff,
   teamAvatarResolver,
   teamMembersFromStructure,
   useAgentivityClient,
   useExecutionStatuses,
+  useFaces,
   useRunStream,
   type ChatHilGate,
   type ChatMessage,
   type TeamStructure,
 } from '@agentivity-labs/sdk-react';
 import { COACH_TEAM_ID } from '../config';
-import { coachPortrait } from '../coaches';
 import { rateLastSession, teamContext, useApp } from '../plan';
 import { Back } from './Screens';
 import { ChangeCard } from '../widgets/ChangeCard';
@@ -132,7 +133,10 @@ function Conversation({ context, onBack, canGoBack, sent, draft, onNew }: ChatPr
   const transcribe = (audio: Blob, mimeType: string) => client.voice.transcribe(audio, mimeType);
 
   const members = useMemo(() => (team ? teamMembersFromStructure(team) : []), [team]);
-  const resolveAvatar = useMemo(() => teamAvatarResolver(members, coachPortrait), [members]);
+  // The coaches' portraits are those the workspace keeps for its agents; a coach without one keeps the icon its team gave it.
+  const faces = useFaces(COACH_TEAM_ID);
+  const coachPortrait = useMemo(() => faceAvatarResolver(faces), [faces]);
+  const resolveAvatar = useMemo(() => teamAvatarResolver(members, coachPortrait), [members, coachPortrait]);
   const controller = useMemo(() => new PersonChat({ contextId: COACH_TEAM_ID }), []);
   const { events, connectionState } = useRunStream(streamUrl);
   const { members: statuses, running } = useExecutionStatuses(executionId, { controller });

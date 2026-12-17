@@ -4,13 +4,12 @@ import {
   useStreamResync, type AgentivityClient, type ChatHilGate, type ChatMessage,
 } from '@agentivity-labs/sdk-react';
 import { TEAM_ID, searchRow, text } from './agentivity';
-import { AGENTS, Face, agentNamed, avatarUrl } from './team';
+import { AGENTS, Face, agentNamed, avatarResolver, useTeamFaces } from './team';
 import { searchIdIn } from './searches';
 import { Back } from './ui';
 
 // The standard components the agents show (forms, choice cards, the report): the team uses no widget of its own.
 const widgets = buildArtifactsBundle();
-const portraitOf = (m: { displayName?: string }) => { const a = agentNamed(m.displayName); return a ? { imageUrl: avatarUrl(a), color: a.color } : undefined; };
 
 /** What was said in the conversation and is not in the chat yet, written into it, and the question waiting (a reopened conversation's stream is not replayed). */
 async function readBack(client: AgentivityClient, controller: ChatController, executionId: string) {
@@ -48,6 +47,8 @@ export function ShopChat({ executionId: given, first, back, started, openResults
   executionId?: string; first?: string; back: () => void; started?: (executionId: string) => void; openResults: (searchId: string) => void;
 }) {
   const client = useAgentivityClient();
+  const faces = useTeamFaces();
+  const portraitOf = useMemo(() => avatarResolver(faces), [faces]);
   const controller = useMemo(() => new ChatController({ contextId: TEAM_ID }), []);
   const [executionId, setExecutionId] = useState<string | undefined>(given || undefined);
   const [streamUrl, setStreamUrl] = useState<string>();

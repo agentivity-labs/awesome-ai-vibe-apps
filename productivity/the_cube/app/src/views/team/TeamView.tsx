@@ -1,8 +1,9 @@
-import { AGENTS, Face } from '../../lib/team';
+import { AGENTS, Face, faceOf, useTeamFaces } from '../../lib/team';
 import './team.css';
 
 /** The team: the five agents that answer, and the rules they work by. */
 export function TeamView() {
+  const faces = useTeamFaces();
   return (
     <div className="view-team">
       <div className="page">
@@ -16,16 +17,19 @@ export function TeamView() {
         <div className="page-body">
           <div className="section-label">Members</div>
           <div className="team-list">
-            {AGENTS.map((a) => (
-              <div className="team-row" key={a.key}>
-                <Face agent={a} size={40} />
-                <div className="team-info">
-                  <div className="team-name">{a.name}</div>
-                  <div className="team-email">{a.job}</div>
+            {AGENTS.map((a) => {
+              const face = faceOf(faces, a);
+              return (
+                <div className="team-row" key={a.key}>
+                  <Face agent={a} portrait={face?.portraitUrl} size={40} />
+                  <div className="team-info">
+                    <div className="team-name">{face?.name || a.name}</div>
+                    <div className="team-email">{face?.line || a.job}</div>
+                  </div>
+                  <div className="role-pill">{(face?.lead ?? a.lead) ? 'Talks with you' : 'Specialist'}</div>
                 </div>
-                <div className="role-pill">{a.lead ? 'Talks with you' : 'Specialist'}</div>
-              </div>
-            ))}
+              );
+            })}
           </div>
           <div className="section-label">How it works</div>
           <ul className="team-rules">

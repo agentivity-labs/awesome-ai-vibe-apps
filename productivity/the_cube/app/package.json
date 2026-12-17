@@ -11,7 +11,7 @@
     "load-data": "node ../scripts/load-data.mjs"
   },
   "dependencies": {
-    "@agentivity-labs/sdk-react": "^0.1.192",
+    "@agentivity-labs/sdk-react": "^0.1.193",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

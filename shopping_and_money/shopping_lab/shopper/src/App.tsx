@@ -17,6 +17,7 @@ import Product from './screens/Product';
 import Compare from './screens/Compare';
 import SavedScreen from './screens/SavedScreen';
 import TeamScreen from './screens/TeamScreen';
+import { TeamFaces } from './team';
 
 // No accounts: each phone is an anonymous visitor of the workspace, which this app's small server asks for with the key it keeps
 // (agentivity-key-server.ts). The page never sees the key.
@@ -27,7 +28,9 @@ const GUESTS = __AGENTIVITY_DEMO__;
 export default function App() {
   return (
     <AgentivityProvider baseUrl={BASE_URL || 'https://demo.invalid'} getDemoVisitor={GUESTS && !DEMO ? newVisitor : undefined} waitNotice={false}>
-      <Door />
+      <TeamFaces>
+        <Door />
+      </TeamFaces>
     </AgentivityProvider>
   );
 }

@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   ChatController, ChatDiscussion, ChatMessageBubble, ChatTeamProgress, TeamGraph, buildArtifactsBundle, retryWithBackoff, useAgentivityClient,
-  useExecutionStatuses, useRunStream, useStreamResync, useTeamProgress, type AgUiChatMember, type AgUiTeamMember, type AgentivityClient, type ChatHilGate,
+  useExecutionStatuses, useRunStream, useStreamResync, useTeamProgress, type AgUiTeamMember, type AgentivityClient, type ChatHilGate,
   type ChatMessage,
 } from '@agentivity-labs/sdk-react';
 import { DynamicBoard } from '../../widgets/DynamicBoard';
 import { CONNECTED, ME, TEAM_ID, myAnalyses, readBoard, type CubeAnalysis } from '../../lib/cube';
-import { agentNamed, avatarUrl } from '../../lib/team';
+import { agentNamed, avatarResolver, useTeamFaces } from '../../lib/team';
 import './analyze.css';
 
 const SUGGESTIONS = [
@@ -20,11 +20,6 @@ const SUGGESTIONS = [
 
 const KEPT = 'cube.execution';
 const widgets = buildArtifactsBundle();
-/** Each agent with its portrait and colour, in the chat, its team progress and the team graph. */
-const avatarOf = (m: AgUiChatMember | { displayName?: string }) => {
-  const a = agentNamed(m.displayName);
-  return a ? { imageUrl: avatarUrl(a), color: a.color } : undefined;
-};
 
 /** What the conversation kept and the chat does not show yet, written into it, and the question waiting, if any. */
 async function readBack(client: AgentivityClient, controller: ChatController, executionId: string) {
@@ -62,6 +57,8 @@ interface Props {
  */
 export function AnalyzeView({ open, onOpened, onSaved }: Props) {
   const client = useAgentivityClient();
+  const faces = useTeamFaces();
+  const avatarOf = useMemo(() => avatarResolver(faces), [faces]);
   const [round, setRound] = useState(0);
   const controller = useMemo(() => new ChatController({ contextId: TEAM_ID }), [round]); // eslint-disable-line react-hooks/exhaustive-deps
   const [executionId, setExecutionId] = useState<string | undefined>(() => sessionStorage.getItem(KEPT) ?? undefined);

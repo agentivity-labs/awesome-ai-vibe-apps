@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@agentivity-labs/sdk-react": "^0.1.190",
+    "@agentivity-labs/sdk-react": "^0.1.193",
     "lucide-react": "^0.469.0",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"

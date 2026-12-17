@@ -1,4 +1,7 @@
-/** The 5 agents of the theCube team, as the app shows them. Their names are the team's own. */
+import { faceAvatarResolver, findFace, useFaces, type AgUiChatMember, type AgentivityFace, type AgentivityFaces } from '@agentivity-labs/sdk-react';
+import { CONNECTED, TEAM_ID } from './cube';
+
+/** The 5 agents of the theCube team, as the app shows them when the workspace does not say (their colour and initials always). Their names are the team's own. */
 export interface Agent { key: string; name: string; short: string; initials: string; color: string; job: string; lead?: boolean }
 
 export const AGENTS: Agent[] = [
@@ -12,14 +15,24 @@ export const AGENTS: Agent[] = [
 const plain = (s = '') => s.toLowerCase().replace(/[^a-z]/g, '');
 /** Our agent for a member name as the workspace gives it. */
 export const agentNamed = (name?: string) => (name ? AGENTS.find((a) => plain(a.name) === plain(name)) : undefined);
-export const avatarUrl = (a: Agent) => `/img/avatars/${a.key}.webp`;
+/** Who works in the team, as the workspace keeps them (names, lines, portraits); undefined in the demo or until read. */
+export const useTeamFaces = (): AgentivityFaces | undefined => useFaces(CONNECTED ? TEAM_ID : undefined);
+/** The workspace's face of one of our agents, by its name. */
+export const faceOf = (faces: AgentivityFaces | undefined, agent: Agent): AgentivityFace | undefined => findFace(faces, { name: agent.name });
 
-/** An agent's portrait, with its initials on its colour underneath in case the image is missing. */
-export function Face({ agent, size = 28 }: { agent: Agent; size?: number }) {
+/** Each agent with its portrait from the workspace, on its colour, in the chat, its team progress and the team graph. */
+export const avatarResolver = (faces: AgentivityFaces | undefined) =>
+  faceAvatarResolver(faces, (m: AgUiChatMember) => {
+    const a = agentNamed(m.displayName);
+    return a ? { color: a.color, initials: a.initials } : undefined;
+  });
+
+/** An agent's portrait (the workspace's), with its initials on its colour underneath, shown when it has none or it is missing. */
+export function Face({ agent, portrait, size = 28 }: { agent: Agent; portrait?: string; size?: number }) {
   return (
     <span className="face" style={{ background: agent.color, width: size, height: size }} title={agent.name}>
       <span style={{ fontSize: Math.max(7, size * 0.36) }}>{agent.initials}</span>
-      <img src={avatarUrl(agent)} alt="" onError={(e) => e.currentTarget.remove()} />
+      {portrait && <img src={portrait} alt="" onError={(e) => e.currentTarget.remove()} />}
     </span>
   );
 }
