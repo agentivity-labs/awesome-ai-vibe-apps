@@ -5,3 +5,6 @@ dist
 .vscode/*
 .idea
 .claude/*
+
+# Local tooling, not part of the apps
+.claude/

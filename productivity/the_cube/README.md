@@ -2,7 +2,7 @@
 
 **Ask your data a question. A team of agents builds the analysis.** No dashboard to build in advance: for each question, 5 AI agents decide what to measure, query your company data with read-only SQL, check what the numbers say and draw the board that fits.
 
-[![theCube: ask your data a question, a team of agents builds the analysis](docs/cover.jpg)](https://www.agentivity.io/apps/the-cube/)
+<a href="https://www.agentivity.io/apps/the-cube/"><img src="docs/the-cube.gif" width="820" alt="theCube at work: a question about churn, the five agents at work, then the board they built"></a>
 
 **[See the app](https://www.agentivity.io/apps/the-cube/)** · **[Run it](#run-it)** · **[⭐ Star the repository](https://github.com/agentivity-labs/awesome-ai-vibe-apps)**
 
@@ -31,6 +31,7 @@ The app is in [`app/`](app/). There is no account: each browser is an anonymous 
 | ![A question about churn by segment, and the board the team built to answer it, with a radar of the segments](docs/analyze.jpg) | ![How it was computed: the SQL query behind each number](docs/sql.jpg) |
 | ![An anomaly board: a three-day spike in support tickets, and tickets by category and weekday](docs/anomaly.jpg) | ![A marketing board: the monthly split of spend by campaign, as stacked bars](docs/marketing.jpg) |
 | ![A trend board: the monthly recurring revenue bridge from June to December](docs/trend.jpg) | ![The Library: every analysis asked from this browser](docs/library.jpg) |
+| ![Data Sources: the four tables the team reads, with their real number of rows](docs/sources.jpg) | ![The Data Model: the tables, how they link and how strong each link is](docs/data-model.jpg) |
 
 ## What it shows
 
@@ -44,13 +45,13 @@ The app is in [`app/`](app/). There is no account: each browser is an anonymous 
 
 The agents come from the **theCube** Template:
 
-| Agent | Role |
-| --- | --- |
-| **Cube Lead** | Talks with you, hands the work to the specialists in order, and gives the answer with its dashboard. |
-| **Planner** | Turns the question into a plan: the domain, the board's shape and the numbers needed. |
-| **Data Analyst** | Gets every number with read-only SQL, and returns it with its query. |
-| **Insight Analyst** | Writes the headline and 2 to 4 insights, and checks each claim against the numbers. |
-| **Board Designer** | Builds the dashboard and saves it to the Library. |
+| | Agent | Role |
+| --- | --- | --- |
+| <img src="app/public/img/avatars/cube-lead.webp" width="56" alt="Cube Lead"> | **Cube Lead** | Talks with you, hands the work to the specialists in order, and gives the answer with its dashboard. |
+| <img src="app/public/img/avatars/planner.webp" width="56" alt="Planner"> | **Planner** | Turns the question into a plan: the domain, the board's shape and the numbers needed. |
+| <img src="app/public/img/avatars/data-analyst.webp" width="56" alt="Data Analyst"> | **Data Analyst** | Gets every number with read-only SQL, and returns it with its query. |
+| <img src="app/public/img/avatars/insight-analyst.webp" width="56" alt="Insight Analyst"> | **Insight Analyst** | Writes the headline and 2 to 4 insights, and checks each claim against the numbers. |
+| <img src="app/public/img/avatars/board-designer.webp" width="56" alt="Board Designer"> | **Board Designer** | Builds the dashboard and saves it to the Library. |
 
 ## Run it
 

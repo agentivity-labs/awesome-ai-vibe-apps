@@ -52,9 +52,9 @@ have an Agentivity workspace connected to an AI model. The SDK comes from npm wi
 
 ### 1. Import the coach team
 
-In your workspace, open **Templates > Import from file** and choose
-[`agentivity/momentum-coaches.template.json`](agentivity/momentum-coaches.template.json). It brings the five coaches and
-the catalogue of 32 exercises. The same Template is also on [Synergi](https://synergi.agentivity.io/templates/momentum-coaches).
+Open the [Momentum Coaches Template on Synergi](https://synergi.agentivity.io/templates/momentum-coaches) and download it.
+Then, in your workspace, open **Templates > Import from file** and choose it. It brings the five coaches and the catalogue
+of 32 exercises.
 
 Then open the team in the Studio and copy the ID at the top of its **Info** panel. Each workspace gives the imported
 team its own ID, so you copy it once, here. What it is and where to find it: [The ID of what the app starts](https://www.agentivity.io/docs/vibeapps/connect-a-vibeapp-to-a-hosted-workspace/#the-id-of-what-the-app-starts).
@@ -95,8 +95,6 @@ src/
   widgets/           The widgets the coaches answer with (plan week, food week, change card, choices…)
   figure/            The 3D exercise figure and its catalogue of poses
   plan.ts            The plan the team built, shared by the screens
-agentivity/
-  momentum-coaches.template.json   The coach team, to import into your workspace
 ```
 
 ## Licence

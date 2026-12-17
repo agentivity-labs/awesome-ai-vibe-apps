@@ -29,7 +29,7 @@ function Setup({ missing }: { missing: string }) {
             Momentum needs your Agentivity workspace and its coach team. <code>{missing}</code> is empty.
           </p>
           <ol style={{ margin: 0, paddingLeft: 20, lineHeight: 1.6, opacity: 0.9 }}>
-            <li>Import <code>agentivity/momentum-coaches.template.json</code> into your workspace.</li>
+            <li>Import the Momentum Coaches Template from Synergi into your workspace.</li>
             <li>Copy <code>.env.example</code> to <code>.env.local</code>, with the workspace URL and the team&apos;s ID.</li>
             <li>Stop <code>npm run dev</code> and start it again.</li>
           </ol>

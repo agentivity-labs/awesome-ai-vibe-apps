@@ -18,9 +18,8 @@ optimise them without touching the app's code.
 
 <br><br>
 
-<a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT-7c5cff" alt="MIT licence"></a>
-<a href="https://www.npmjs.com/package/@agentivity-labs/sdk-react"><img src="https://img.shields.io/npm/v/@agentivity-labs/sdk-react?label=React%20SDK&color=7c5cff" alt="React SDK on npm"></a>
-<a href="https://github.com/agentivity-labs/awesome-ai-vibe-apps/stargazers"><img src="https://img.shields.io/github/stars/agentivity-labs/awesome-ai-vibe-apps?style=social" alt="Stars"></a>
+<a href="LICENSE"><img src="docs/badges/licence-mit.svg" alt="MIT licence"></a>
+<a href="https://www.npmjs.com/package/@agentivity-labs/sdk-react"><img src="docs/badges/react-sdk.svg" alt="React SDK on npm"></a>
 
 **⭐ Star the repository to get each new app as it lands.**
 

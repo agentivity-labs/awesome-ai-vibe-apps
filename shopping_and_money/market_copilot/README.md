@@ -17,6 +17,10 @@ Built with the [Agentivity React SDK](https://github.com/agentivity-labs/agentiv
 | ![The Copilot screen: the plan drawn on the chart as a position, and the desk's answer in the chat](docs/copilot.jpg) | ![The report: the plan explained for people who are not analysts](docs/report.jpg) |
 | **A saved analysis: what happened, and the report** | **Start here: chart reading for beginners** |
 | ![A saved analysis with its outcome and its report](docs/analysis.jpg) | ![The Start here page: candles, trend, levels, the plan](docs/start-here.jpg) |
+| **Every saved plan, followed on the new candles** | **One desk per method** |
+| ![Analyses: every saved plan with its chart and where it stands, target reached or stopped](docs/analyses.jpg) | ![Desks: the technical desk and its five agents, and the desks to come](docs/desks.jpg) |
+| **The warning at launch** | |
+| ![The launch warning: Market Copilot is a concept, do not use it to trade](docs/warning.jpg) | |
 
 ## The screens
 
@@ -47,14 +51,14 @@ The app opens with a warning that it is a concept and not a tool to trade with. 
 
 The agents come from the **Market Copilot** Template:
 
-| Agent | Role |
-| --- | --- |
-| **Dispatcher** | Hands each message to the Copilot. |
-| **Copilot** | Talks to you, calls the specialists, writes the plan and saves it. |
-| **Market Reader** | Reads the candles through the analysis script: trend on three timeframes, levels, RSI, MACD, ATR. |
-| **Setup Builder** | Turns the reading into a plan: zone, signal, stop, target, reward/risk. |
-| **Scanner** | Looks at the other coins of the watchlist. |
-| **Skeptic** | Checks every claim against the numbers and says what could go wrong. |
+| | Agent | Role |
+| --- | --- | --- |
+| | **Dispatcher** | Hands each message to the Copilot. |
+| <img src="app/public/img/avatars/copilot.webp" width="56" alt="Copilot"> | **Copilot** | Talks to you, calls the specialists, writes the plan and saves it. |
+| <img src="app/public/img/avatars/market-reader.webp" width="56" alt="Market Reader"> | **Market Reader** | Reads the candles through the analysis script: trend on three timeframes, levels, RSI, MACD, ATR. |
+| <img src="app/public/img/avatars/setup-builder.webp" width="56" alt="Setup Builder"> | **Setup Builder** | Turns the reading into a plan: zone, signal, stop, target, reward/risk. |
+| <img src="app/public/img/avatars/scanner.webp" width="56" alt="Scanner"> | **Scanner** | Looks at the other coins of the watchlist. |
+| <img src="app/public/img/avatars/skeptic.webp" width="56" alt="Skeptic"> | **Skeptic** | Checks every claim against the numbers and says what could go wrong. |
 
 ## Run it
 
