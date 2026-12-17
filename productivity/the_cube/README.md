@@ -12,6 +12,10 @@ The app comes with sample data from a fictitious subscription company: 900 custo
 
 Built with the [Agentivity React SDK](https://github.com/agentivity-labs/agentivity_sdk_react). The team runs in an [Agentivity](https://github.com/agentivity-labs/agentivity) workspace.
 
+## A classic app, or an agentic app
+
+<img src="docs/comic.jpg" width="820" alt="A comic in two rows. The classic app: the old dashboard does not answer, the ticket waits in the data team's queue, and weeks later the question has changed. The agentic app: the manager asks why churn went up, the Planner picks what to measure, the Data Analyst gets every number with read-only SQL, the Insight Analyst rejects a claim the numbers do not back, and a new board arrives in minutes.">
+
 ## The screens
 
 The app is in [`app/`](app/). There is no account: each browser is an anonymous visitor with its own Library.

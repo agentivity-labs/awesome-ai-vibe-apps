@@ -22,6 +22,10 @@ Built with the [Agentivity React SDK](https://github.com/agentivity-labs/agentiv
 | **The warning at launch** | |
 | ![The launch warning: Market Copilot is a concept, do not use it to trade](docs/warning.jpg) | |
 
+## A classic app, or an agentic app
+
+<img src="docs/comic.jpg" width="820" alt="A comic in two rows. The classic app: a beginner alone with RSI and MACD jargon ends up guessing. The agentic app: the Market Reader reads three timeframes, the Setup Builder sets a zone, a stop and a target, the Skeptic rejects a claim the numbers do not back, and the Copilot explains the plan in plain words. A concept, not financial advice.">
+
 ## The screens
 
 The app is in [`app/`](app/). There is no account: each browser is an anonymous visitor with its own analyses.
