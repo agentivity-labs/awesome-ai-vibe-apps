@@ -148,7 +148,7 @@ export function AnalyzeView({ open, onOpened, onSaved }: Props) {
     setAnalysis(null);
     try {
       // The person's id goes with the question, so that the Lead saves the analysis for this browser's Library.
-      const session = await retryWithBackoff(() => client.runs.startExecution({ entityId: TEAM_ID, input: `[user: ${ME}] ${said}`, executionId, enableHil: true }));
+      const session = await retryWithBackoff(() => client.runs.startExecution({ entityId: TEAM_ID, input: said, executionId, enableHil: true, values: { person_id: { type: 'text', value: ME } } }));
       startedAt.current = Date.now();
       sessionStorage.setItem(KEPT, session.executionId);
       setExecutionId(session.executionId);
@@ -209,7 +209,7 @@ export function AnalyzeView({ open, onOpened, onSaved }: Props) {
     // The board itself, in whatever block the Lead wrote it, is drawn on the right: the chat keeps only its words.
     const words = (t: string) => t.replace(/```[\s\S]*?(```|$)/g, '').replace(/\n\s*\{[\s\S]*$/, '').trim();
     // The person's id, sent with the question for the Library, is not part of what they said.
-    const text = found ? found.said || found.headline : m.role === 'user' ? (m.text ?? '').replace(/^\[user: [^\]]*\]\s*/, '') : words(m.text ?? '');
+    const text = found ? found.said || found.headline : m.role === 'user' ? (m.text ?? '').replace(/^\[user: [^\]]*\]\s*/, '') /* conversations asked before the person's id went as a value */ : words(m.text ?? '');
     if (!text) return null;
     const bubble = <ChatMessageBubble message={{ ...m, text, blocks: undefined }} widgetRegistry={widgets} showSpeakerLabel resolveMemberAvatar={avatarOf} />;
     const lastQuestion = m.role === 'user' && nextUser < 0;
