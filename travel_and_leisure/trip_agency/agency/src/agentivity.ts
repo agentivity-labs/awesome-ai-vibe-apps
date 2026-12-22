@@ -21,19 +21,24 @@ export async function myConversations(c: AgentivityClient) {
   return page.executions.sort((a, b) => (b.updatedAt ?? b.createdAt ?? '').localeCompare(a.updatedAt ?? a.createdAt ?? ''));
 }
 
-/** What the team is told on every turn, as in the team's tests: who the client is, and today's date. */
-export const valuesFor = (clientId: string, clientName: string, adviserName: string) => ({
-  clientId: { type: 'text' as const, value: clientId },
-  clientName: { type: 'text' as const, value: clientName },
+/** What the team is told on every turn: today's date, and who speaks. */
+export const valuesFor = (adviserName: string) => ({
   today: { type: 'date' as const, value: today() },
   startedBy: { type: 'text' as const, value: `${adviserName} (travel adviser)` },
 });
 
 /**
- * The first line of a conversation names the client by their id, and the trip when it is about one already filed: the app finds
- * back which client and which trip a conversation works on from it ("For my client Elena Garcia (elena438078), trip #9: …").
+ * What the app gives the team beside the messages, never in them (its VibeApp Context): the client the conversation is for, and the
+ * trip when it is about one already filed. The team's tools file every row for this client; the app finds back which client and which
+ * trip a conversation works on from it.
  */
-export const firstLine = (client: Row, trip?: Row) => `For my client ${fullName(client)} (${text(client.clientId)})${trip ? `, trip #${trip.id} to ${text(trip.destination)}` : ''}: `;
+export const vibeAppFor = (clientId: string, clientName: string, trip?: Row) => ({
+  clientId: { type: 'text' as const, value: clientId },
+  clientName: { type: 'text' as const, value: clientName },
+  ...(trip ? { tripId: { type: 'text' as const, value: String(trip.id) } } : {}),
+});
+
+/** The client and the trip of a conversation started before the app gave them beside the messages: its first line named them. */
 export const marksOf = (said: string) => ({
   clientId: /\(([a-z]+\d{6})\)/.exec(said)?.[1],
   tripId: /trip #(\d+)/.exec(said)?.[1],
@@ -52,9 +57,10 @@ export async function conversationOf(c: AgentivityClient, executionId: string) {
 export async function startTrip(c: AgentivityClient, client: Row, adviserName: string, brief: string) {
   const started = await c.runs.startExecution({
     entityId: TEAM_ID,
-    input: firstLine(client) + brief.trim(),
+    input: brief.trim(),
     enableHil: true,
-    values: valuesFor(text(client.clientId), fullName(client), adviserName),
+    values: valuesFor(adviserName),
+    vibeApp: vibeAppFor(text(client.clientId), fullName(client)),
   });
   return started.executionId;
 }

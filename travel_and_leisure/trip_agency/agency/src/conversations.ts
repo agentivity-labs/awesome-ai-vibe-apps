@@ -2,7 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { useAgentivityClient, type AgentivityClient, type ExecutionListItem } from '@agentivity-labs/sdk-react';
 import { conversationOf, marksOf, myConversations, text, type Row } from './agentivity';
 
-/** A conversation with the team, with the client and the trip its first line names. */
+/** A conversation with the team, with the client and the trip the app gave it (or its first line named, before). */
 export type Convo = ExecutionListItem & { clientId?: string; tripId?: string };
 
 // The first line of a conversation never changes: read once.
@@ -19,10 +19,14 @@ async function firstOf(c: AgentivityClient, executionId: string) {
 
 export async function readConversations(c: AgentivityClient): Promise<Convo[]> {
   const list = (await myConversations(c)).slice(0, 30);
-  return Promise.all(list.map(async (e) => ({ ...e, ...marksOf(await firstOf(c, e.executionId)) })));
+  return Promise.all(list.map(async (e) => (e.vibeApp?.clientId
+    ? { ...e, clientId: given(e.vibeApp.clientId), tripId: e.vibeApp.tripId ? given(e.vibeApp.tripId) : undefined }
+    : { ...e, ...marksOf(await firstOf(c, e.executionId)) })));
 }
 
-/** The trip a conversation works on: the one its first line names, else the client's first trip filed after it started. */
+const given = (v: { value?: unknown }) => (v.value == null ? undefined : String(v.value));
+
+/** The trip a conversation works on: the one it was given, else the client's first trip filed after it started. */
 export function tripOf(trips: Row[] | undefined, cv: Convo) {
   const all = trips ?? [];
   if (cv.tripId) return all.find((t) => String(t.id) === cv.tripId);

@@ -3,7 +3,7 @@ import {
   ChatController, ChatDiscussion, buildArtifactsBundle, retryWithBackoff, useAgentivityClient, useExecutionStatuses, useRunStream,
   useStreamResync, type AgentivityClient, type ChatHilGate, type ChatMessage,
 } from '@agentivity-labs/sdk-react';
-import { TEAM_ID, firstLine, fullName, text, valuesFor, type Row } from './agentivity';
+import { TEAM_ID, fullName, text, valuesFor, vibeAppFor, type Row } from './agentivity';
 import { avatarResolver, useTeamFaces } from './ui';
 import type { Adviser } from './SignIn';
 
@@ -90,10 +90,11 @@ export function AdviserChat({ executionId: given, client: who, trip, me, started
       const clientId = who ? text(who.clientId) : text(trip?.clientId);
       const session = await retryWithBackoff(() => client.runs.startExecution({
         entityId: TEAM_ID,
-        input: executionId || !who ? said : firstLine(who, trip) + said,
+        input: said,
         executionId,
         enableHil: true,
-        values: valuesFor(clientId, who ? fullName(who) : clientId, me.name),
+        values: valuesFor(me.name),
+        vibeApp: vibeAppFor(clientId, who ? fullName(who) : clientId, trip),
       }));
       if (!executionId) started?.(session.executionId);
       setExecutionId(session.executionId);
