@@ -61,15 +61,15 @@ have an Agentivity workspace connected to an AI model. The SDK comes from npm wi
 
 ### 1. Import the team
 
-Open the [Shopping Lab Template on Synergi](https://synergi.agentivity.io/templates/shopping-lab), download it, then in your workspace open **Templates > Import from file** and choose it. It brings the nine agents, the team and its four data tables.
+Open the [Shopping Lab Template on Synergi](https://synergi.agentivity.io/templates/shopping-lab), download it, then in your workspace open **Templates > Import from file** and choose it. It brings the nine agents, the team and its five data tables.
 
 Then create one more data table, `shopping_saved`, for the products a shopper keeps, with the text columns `user`, `product id`, `search id`, `name`, `image address`, `best price`, `best store` and `saved at`.
 
-Copy the IDs of the team (the **Info** panel of the team in the Studio) and of the five tables. Each workspace gives what it imports its own IDs, so you copy them once, here. What an ID is and where to find it: [The ID of what the app starts](https://www.agentivity.io/docs/vibeapps/connect-a-vibeapp-to-a-hosted-workspace/#the-id-of-what-the-app-starts).
+Copy the IDs of the team (the **Info** panel of the team in the Studio) and of five tables: `shopping_searches`, `shopping_store_reports`, `shopping_products`, `shopping_comparison` and `shopping_saved` (the app does not read `shopping_candidates`, which only the team uses). Each workspace gives what it imports its own IDs, so you copy them once, here. What an ID is and where to find it: [The ID of what the app starts](https://www.agentivity.io/docs/vibeapps/connect-a-vibeapp-to-a-hosted-workspace/#the-id-of-what-the-app-starts).
 
 ### 2. Configure
 
-From `shopper/`, copy `.env.example` to `.env.local` and fill it in: the workspace address, the team, the five tables, and an **API key** (Administration › API keys) for *Visitors of a demo*, with the permissions *Run*, *Users* and *Assets*, opening the Shopping Lab team. The key stays on the app's small server (`agentivity-key-server.ts`, inside `npm run dev` and `npm run preview`). Never give a key a `VITE_` name: anything named so ends up in the browser.
+From `shopper/`, copy `.env.example` to `.env.local` and fill it in: the workspace address, the team, those five tables, and an **API key** (Administration › API keys) for *Visitors of a demo*, with the permissions *Run*, *Users* and *Assets*, opening the Shopping Lab team. The key stays on the app's small server (`agentivity-key-server.ts`, inside `npm run dev` and `npm run preview`). Never give a key a `VITE_` name: anything named so ends up in the browser.
 
 ### 3. Start
 

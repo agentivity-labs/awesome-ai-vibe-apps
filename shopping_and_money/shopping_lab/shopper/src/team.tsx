@@ -37,9 +37,10 @@ export const avatarResolver = (faces: AgentivityFaces | undefined) =>
     return a ? { color: a.color } : undefined;
   });
 
-/** An agent's portrait (the workspace's), with its initials on its colour underneath, shown when it has none or it is missing. */
+/** An agent's portrait (the workspace's; the app's own files in the demo, which has no workspace), with its initials on its colour underneath, shown when it has none or it is missing. */
 export function Face({ agent, size = 30, state }: { agent: Agent; size?: number; state?: 'done' | 'live' | 'wait' }) {
-  const portrait = useFaceOf(agent)?.portraitUrl;
+  const face = useFaceOf(agent);
+  const portrait = DEMO ? `/img/avatars/${agent.key}.webp` : face?.portraitUrl;
   return (
     <div className={`av ${state ?? ''}`} style={{ background: agent.color, width: size, height: size, borderRadius: Math.round(size * 0.3) }} title={agent.name}>
       <span>{agent.short}</span>

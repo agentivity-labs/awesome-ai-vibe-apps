@@ -1,5 +1,6 @@
 // Demo mode (?demo in the address, or VITE_DEMO=1): the app runs on made-up data, with no workspace and no sign-in.
 // Stores, brands, products and prices are made up; the photos are the app's own (credits in public/img/credits.json).
+// Each score is the sum of its axes times the search's weights_pct, rounded, as the product screen shows it: change one, change the other.
 import type { Row } from './agentivity';
 import type { Talk } from './searches';
 
@@ -23,31 +24,31 @@ const offer = (store: string, price: number, was?: number) => ({ [store.toLowerC
 const PRODUCTS: Row[] = [
   row(11, { search_id: '1', name: 'Aurel Quiet 700', brand: 'Aurel', best_store: 'brightcart', best_url: shop('Brightcart'), best_image_url: '/img/hp-graphite.webp',
     best_price: 219, best_was_price: 279, rating: 4.6, review_count: 3412, in_stock: true, must_have_met: 'yes', must_have_notes: 'Meets your 3 must-haves. Brightcart lists it at $219, down from $279.',
-    offers: { ...offer('Brightcart', 219, 279), ...offer('Marlow', 234) }, score: 92, rank: 1, badges: ['Best value'],
+    offers: { ...offer('Brightcart', 219, 279), ...offer('Marlow', 234) }, score: 91, rank: 1, badges: ['Best value'],
     axes: { match: 100, value: 92, reputation: 88, confidence: 100, savings: 54 },
     review_signals: { recurring_praise: ['Noise cancelling is strong on flights', 'Comfortable for hours'], recurring_complaints: ['The case is bulky'], warnings: [], trust: 'good' },
     specs_normalized: { battery: '32 h', weight: '254 g', noise_cancelling: 'Adaptive', two_devices: 'Yes', warranty: '2 years' } }),
   row(12, { search_id: '1', name: 'Sonra Air Max', brand: 'Sonra', best_store: 'marlow', best_url: shop('Marlow'), best_image_url: '/img/hp-white.webp',
     best_price: 249, rating: 4.7, review_count: 1906, in_stock: true, must_have_met: 'yes', must_have_notes: 'Meets your 3 must-haves.',
-    offers: offer('Marlow', 249), score: 88, rank: 2, badges: ['Best reviews'], axes: { match: 100, value: 80, reputation: 92, confidence: 100, savings: 0 },
+    offers: offer('Marlow', 249), score: 83, rank: 2, badges: ['Best reviews'], axes: { match: 100, value: 80, reputation: 92, confidence: 100, savings: 0 },
     review_signals: { recurring_praise: ['Very light', 'Clear calls'], recurring_complaints: ['Touch controls are sensitive'] },
     specs_normalized: { battery: '30 h', weight: '250 g', noise_cancelling: 'Adaptive', two_devices: 'Yes', warranty: '2 years' } }),
   row(13, { search_id: '1', name: 'Kova Studio NC', brand: 'Kova', best_store: 'marlow', best_url: shop('Marlow'), best_image_url: '/img/hp-sand.webp',
     best_price: 179, best_was_price: 199, rating: 4.3, review_count: 5120, in_stock: true, must_have_met: 'yes', must_have_notes: 'Meets your 3 must-haves; the cheapest.',
-    offers: { ...offer('Marlow', 179, 199), ...offer('Brightcart', 185) }, score: 81, rank: 3, badges: ['Lowest price'], axes: { match: 75, value: 100, reputation: 70, confidence: 100, savings: 25 },
+    offers: { ...offer('Marlow', 179, 199), ...offer('Brightcart', 185) }, score: 78, rank: 3, badges: ['Lowest price'], axes: { match: 75, value: 100, reputation: 70, confidence: 100, savings: 25 },
     review_signals: { recurring_praise: ['Long battery'], recurring_complaints: ['Heavier than most'] },
     specs_normalized: { battery: '40 h', weight: '290 g', noise_cancelling: 'Standard', two_devices: 'No', warranty: '1 year' } }),
   row(14, { search_id: '1', name: 'Pell On-Ear 2', brand: 'Pell', best_store: 'marlow', best_url: shop('Marlow'), best_image_url: '/img/hp-black.webp',
     best_price: 129, rating: 4.1, review_count: 880, in_stock: true, must_have_met: 'no', must_have_notes: 'On-ear, not over-ear.',
-    offers: offer('Marlow', 129), score: 64, rank: 4, badges: ['Partial match'], axes: { match: 40, value: 100, reputation: 62, confidence: 98, savings: 0 },
+    offers: offer('Marlow', 129), score: 61, rank: 4, badges: ['Partial match'], axes: { match: 40, value: 100, reputation: 62, confidence: 98, savings: 0 },
     specs_normalized: { battery: '35 h', weight: '180 g', noise_cancelling: 'Standard', two_devices: 'Yes', warranty: '1 year' } }),
   row(15, { search_id: '1', name: 'Vanta Pro X', brand: 'Vanta', best_image_url: '/img/hp-graphite.webp', best_price: 329, excluded_reason: 'not among the closest matches' }),
   row(21, { search_id: '2', name: 'Fjell Light Down', brand: 'Fjell', best_store: 'brightcart', best_url: shop('Brightcart'), best_image_url: '/img/jacket.webp',
     best_price: 149, best_was_price: 189, rating: 4.5, review_count: 1240, in_stock: true, must_have_met: 'yes', must_have_notes: 'Water resistant and packs into its pocket.',
-    offers: offer('Brightcart', 149, 189), score: 89, rank: 1, badges: ['Best value'], axes: { match: 100, value: 85, reputation: 86, confidence: 100, savings: 52 },
+    offers: offer('Brightcart', 149, 189), score: 90, rank: 1, badges: ['Best value'], axes: { match: 100, value: 85, reputation: 86, confidence: 100, savings: 52 },
     review_signals: { recurring_praise: ['Warm for its weight'], recurring_complaints: ['Runs a little small'] }, specs_normalized: { weight: '310 g', fill: 'Down 80/20', packable: 'Yes' } }),
   row(22, { search_id: '2', name: 'Tarn Shell Light', brand: 'Tarn', best_store: 'marlow', best_url: shop('Marlow'), best_image_url: '/img/jacket.webp',
-    best_price: 129, rating: 4.2, review_count: 410, in_stock: true, must_have_met: 'yes', score: 78, rank: 2, badges: ['Lowest price'],
+    best_price: 129, rating: 4.2, review_count: 410, in_stock: true, must_have_met: 'yes', score: 80, rank: 2, badges: ['Lowest price'],
     axes: { match: 90, value: 92, reputation: 68, confidence: 87, savings: 0 }, specs_normalized: { weight: '280 g', fill: 'Synthetic', packable: 'Yes' } }),
 ];
 
@@ -67,9 +68,9 @@ const REPORTS: Row[] = [
 ];
 
 let saved: Row[] = [
-  row(51, { user: DEMO_SHOPPER.email, product_id: 11, search_id: '1', name: 'Aurel Quiet 700', image_url: '/img/hp-graphite.webp', best_price: 219, currency: 'USD', best_store: 'Brightcart', score: 92, category: 'Headphones' }),
-  row(52, { user: DEMO_SHOPPER.email, product_id: 12, search_id: '1', name: 'Sonra Air Max', image_url: '/img/hp-white.webp', best_price: 249, currency: 'USD', best_store: 'Marlow', score: 88, category: 'Headphones' }),
-  row(53, { user: DEMO_SHOPPER.email, product_id: 21, search_id: '2', name: 'Fjell Light Down', image_url: '/img/jacket.webp', best_price: 149, currency: 'USD', best_store: 'Brightcart', score: 89, category: 'Clothes' }),
+  row(51, { user: DEMO_SHOPPER.email, product_id: 11, search_id: '1', name: 'Aurel Quiet 700', image_url: '/img/hp-graphite.webp', best_price: 219, currency: 'USD', best_store: 'Brightcart', score: 91, category: 'Headphones' }),
+  row(52, { user: DEMO_SHOPPER.email, product_id: 12, search_id: '1', name: 'Sonra Air Max', image_url: '/img/hp-white.webp', best_price: 249, currency: 'USD', best_store: 'Marlow', score: 83, category: 'Headphones' }),
+  row(53, { user: DEMO_SHOPPER.email, product_id: 21, search_id: '2', name: 'Fjell Light Down', image_url: '/img/jacket.webp', best_price: 149, currency: 'USD', best_store: 'Brightcart', score: 90, category: 'Clothes' }),
 ];
 
 export const demoTables = {
